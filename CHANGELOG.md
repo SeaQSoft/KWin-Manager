@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3.5
+- **Tool tips are no windows:** resting the mouse on a title bar button (e.g. "Close") no longer opens an empty tile that pushes the windows aside – tool tips, menus and pop-ups are left alone by tiling, magnet and snapping
+- **Live resize in tiling mode:** while you drag the edge of a tiled window, the other windows follow at once instead of after letting go
+- **Softer window magnet:** snaps from 10 px (was 16), holds with 24 px (was 48) and lets go after 0.12 s of pushing (was 0.6 s) – windows no longer stick to screen edges or jump into corners. Old default values are changed once, own values stay
+
 ## 2.3.4 – KSnapUnity
 - Renamed to **KSnapUnity** – *Snap Smarter. Work Better.* The script id stays `kdesnaplayout`, so updates keep your settings, layouts and keys
 - **Two modes:** mode 1 = snap bar and screen edges, mode 2 = automatic tiling. **Ctrl+Alt+A** switches (moved once from Ctrl+Alt+Space; a key you chose yourself stays)

@@ -17,7 +17,7 @@ Drag a window to the top edge and drop it onto a zone of the snap bar – or let
 ![KWin script](https://img.shields.io/badge/KWin-script-3daee9)
 ![Wayland & X11](https://img.shields.io/badge/Wayland%20%26%20X11-supported-41cd52)
 ![Languages](https://img.shields.io/badge/languages-62-7b5cff)
-![Version](https://img.shields.io/badge/version-2.3.4-informational)
+![Version](https://img.shields.io/badge/version-2.3.5-informational)
 
 [Video](#-watch-the-intro) · [Two modes](#-two-modes) · [Features](#-six-features) · [Automatic tiling](#-automatic-tiling) · [Shortcuts](#%EF%B8%8F-keyboard-shortcuts) · [Installation](#-installation) · [Settings](#%EF%B8%8F-settings) · [FAQ](#-troubleshooting--faq)
 
@@ -33,11 +33,7 @@ Drag a window to the top edge and drop it onto a zone of the snap bar – or let
 
 <div align="center">
 
-
-
-https://github.com/user-attachments/assets/038ec757-a4d0-4214-9e03-c99772405a82
-
-
+<a href="docs/video/ksnapunity-intro-en.mp4"><img src="docs/images/video-thumbnail.png" alt="Play the intro video" width="720"></a>
 
 <sub>45 seconds · snap bar, mode switch, automatic tiling, swapping and the settings editor</sub><br>
 <sub>🇩🇪 <a href="docs/video/ksnapunity-intro-de.mp4">German version</a></sub>
@@ -177,8 +173,8 @@ Default scheme `Ctrl`+`Alt` (a keypad scheme is included as well). All keys are 
 **Option C – terminal**
 
 ```bash
-kpackagetool6 --type KWin/Script --install ksnapunity-2.3.4.kwinscript   # first install
-kpackagetool6 --type KWin/Script --upgrade ksnapunity-2.3.4.kwinscript   # update
+kpackagetool6 --type KWin/Script --install ksnapunity-2.3.5.kwinscript   # first install
+kpackagetool6 --type KWin/Script --upgrade ksnapunity-2.3.5.kwinscript   # update
 kwriteconfig6 --file kwinrc --group Plugins --key kdesnaplayoutEnabled true
 qdbus6 org.kde.KWin /KWin reconfigure
 ```

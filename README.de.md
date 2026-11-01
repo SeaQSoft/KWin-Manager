@@ -17,7 +17,7 @@ Zieh ein Fenster an den oberen Rand und leg es auf einer Zone der Snap-Leiste ab
 ![KWin-Script](https://img.shields.io/badge/KWin-Script-3daee9)
 ![Wayland & X11](https://img.shields.io/badge/Wayland%20%26%20X11-unterst%C3%BCtzt-41cd52)
 ![Sprachen](https://img.shields.io/badge/Sprachen-62-7b5cff)
-![Version](https://img.shields.io/badge/Version-2.3.4-informational)
+![Version](https://img.shields.io/badge/Version-2.3.5-informational)
 
 [Video](#-das-intro-ansehen) · [Zwei Modi](#-zwei-modi) · [Funktionen](#-sechs-funktionen) · [Automatisch anordnen](#-automatisch-anordnen) · [Tastenkürzel](#%EF%B8%8F-tastenkürzel) · [Installation](#-installation) · [Einstellungen](#%EF%B8%8F-einstellungen) · [FAQ](#-probleme--faq)
 
@@ -33,11 +33,7 @@ Zieh ein Fenster an den oberen Rand und leg es auf einer Zone der Snap-Leiste ab
 
 <div align="center">
 
-
-
-https://github.com/user-attachments/assets/625b5630-7e4a-4024-bd61-137414b49925
-
-
+<a href="docs/video/ksnapunity-intro-de.mp4"><img src="docs/images/video-thumbnail-de.png" alt="Intro-Video abspielen" width="720"></a>
 
 <sub>45 Sekunden · Snap-Leiste, Moduswechsel, automatisches Anordnen, Tauschen und der Einstellungseditor</sub><br>
 <sub>🇬🇧 <a href="docs/video/ksnapunity-intro-en.mp4">Englische Version</a></sub>
@@ -177,8 +173,8 @@ Standard-Schema `Strg`+`Alt` (ein Ziffernblock-Schema ist ebenfalls dabei). Alle
 **Weg C – Terminal**
 
 ```bash
-kpackagetool6 --type KWin/Script --install ksnapunity-2.3.4.kwinscript   # erste Installation
-kpackagetool6 --type KWin/Script --upgrade ksnapunity-2.3.4.kwinscript   # Update
+kpackagetool6 --type KWin/Script --install ksnapunity-2.3.5.kwinscript   # erste Installation
+kpackagetool6 --type KWin/Script --upgrade ksnapunity-2.3.5.kwinscript   # Update
 kwriteconfig6 --file kwinrc --group Plugins --key kdesnaplayoutEnabled true
 qdbus6 org.kde.KWin /KWin reconfigure
 ```
