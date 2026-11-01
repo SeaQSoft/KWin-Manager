@@ -18,7 +18,7 @@ import "../code/tiling.js" as T
 Item {
     id: root
 
-    readonly property string version: "2.3.4"
+    readonly property string version: "2.3.5"
     readonly property string author: "SeaQ"
 
     // ------------------------------------------------------------------ modes
@@ -54,11 +54,11 @@ Item {
         previewAccent: true,
         edgeEnabled: true, edgeTop: 0, edgeSides: true, edgeBottom: true, edgeCorners: true,
         edgeSmart: true, edgePreview: true, edgeDistance: 4, edgeCornerSize: 20, edgeDelay: 60,
-        magnetEnabled: true, magnetDistance: 16, magnetWindows: true, magnetScreen: true,
-        magnetResize: true, magnetGap: false, magnetResist: 48,
+        magnetEnabled: true, magnetDistance: 10, magnetWindows: true, magnetScreen: true,
+        magnetResize: true, magnetGap: false, magnetResist: 24,
         stickyEnabled: true, stickyAligned: true, stickyShake: true, stickyDim: true,
         edgeFill: true, edgeFillDelay: 700, kdeEdgesOff: true, kdeSnapOff: true,
-        keysEnabled: true, keyScheme: "ctrlalt", keysVersion: 0,
+        keysEnabled: true, keyScheme: "ctrlalt", keysVersion: 0, tuneVersion: 0,
         tileEnabled: false, tileLayout: "tile", tileRatio: 55, tileMasters: 1, tileNewFirst: false,
         tileInsert: 0, tileFlip: false, tileSingleWidth: 100, tileSingleNoGap: false,
         tileRulesOn: false, tileRules: "[{\"n\":2,\"l\":\"columns\"},{\"n\":3,\"l\":\"tile\"},{\"n\":5,\"l\":\"grid\"}]",
@@ -140,12 +140,12 @@ Item {
 
         // window magnet: edges stick to other windows and the screen edge
         property bool magnetEnabled: true
-        property int magnetDistance: 16
+        property int magnetDistance: 10
         property bool magnetWindows: true
         property bool magnetScreen: true
         property bool magnetResize: true
         property bool magnetGap: false
-        property int magnetResist: 48        // px a window has to be pushed into another one
+        property int magnetResist: 24        // px a window has to be pushed into another one
         property bool stickyEnabled: true    // touching windows resize together
         property bool stickyAligned: true    // stacked windows keep their edges in line
         property bool stickyShake: true      // shake the mouse to let them go
@@ -157,6 +157,7 @@ Item {
 
         property bool keysEnabled: true
         property string keyScheme: "ctrlalt"   // last scheme applied in the editor
+        property int tuneVersion: 0            // 1: softer magnet defaults
         property int keysVersion: 0            // 2: mode key moved to Ctrl+Alt+A
 
         // automatic tiling
@@ -368,12 +369,30 @@ Item {
 
     // The script's own windows (settings editor, OSD) are
     // KWin-internal windows and must never be snapped, tiled or swapped.
+    // Tool tips (e.g. "Close" over the title bar buttons), menus, pop-ups
+    // and other short-lived helper windows are no app windows. KWin may
+    // report them as "normal", so look at every hint it gives.
+    function notAppWindow(w) {
+        try {
+            if (w.popupWindow || w.tooltip || w.notification || w.criticalNotification || w.onScreenDisplay
+                || w.appletPopup || w.splash || w.utility || w.menu || w.dropdownMenu || w.popupMenu
+                || w.comboBox || w.dndIcon || w.outline || w.specialWindow || w.desktopWindow || w.dock) return true;
+            if (w.closeable === false && w.minimizable === false) return true;
+        } catch (e) {}
+        return false;
+    }
+
     function isExcluded(w) {
+        if (notAppWindow(w)) return true;
         // our own windows (overlay, editor, OSD) are never
         // moved, tiled or magnetized – KWin may report them as normal windows
         try {
+            // KWin's own windows are not "managed" clients – the surest sign
+            if (w.managed === false) return true;
             if (String(w.resourceClass || "").toLowerCase().indexOf("kwin") === 0) return true;
-            return String(w.caption || "").indexOf("KSnapUnity") === 0;
+            // exact titles only – an app window may well be called "KSnapUnity – Dolphin"
+            const c = String(w.caption || "");
+            return c === "KSnapUnity" || c === String(layoutsDialog.title) || c === "KSnapUnity OSD";
         } catch (e) { return false; }
     }
 
@@ -501,7 +520,7 @@ Item {
 
     function magnetOptions() {
         return { distance: cfg.magnetDistance, windows: cfg.magnetWindows, screen: cfg.magnetScreen,
-                 gap: cfg.magnetGap ? cfg.windowGap : 0, resist: cfg.magnetResist };
+                 gap: cfg.magnetGap ? cfg.windowGap : 0, resist: cfg.magnetResist, holdMs: 120 };
     }
 
     // geometry KWin reports with the step; frameGeometry can lag behind on Wayland
@@ -542,6 +561,7 @@ Item {
                 } else lastMagnet = null;
             }
             if (stickyLinks.length) stickyStep(w, cur);
+            else if (tiler.isTiled(w)) tiler.liveResize(w, cur);
         }
     }
 
@@ -1602,7 +1622,17 @@ Item {
             try { cfg.sync(); } catch (e) {}
         } });
     }
-    Timer { id: migrateTimer; interval: 2500; onTriggered: root.migrateKeys() }
+    Timer { id: migrateTimer; interval: 2500; onTriggered: { root.migrateTune(); root.migrateKeys(); } }
+
+    // Once: the magnet held too hard. Old default values get the new softer
+    // ones; values you set yourself stay.
+    function migrateTune() {
+        if (cfg.tuneVersion >= 1) return;
+        if (cfg.magnetDistance === 16) cfg.magnetDistance = 10;
+        if (cfg.magnetResist === 48) cfg.magnetResist = 24;
+        cfg.tuneVersion = 1;
+        try { cfg.sync(); } catch (e) {}
+    }
 
     function writeQuickSoon() { quickWriteTimer.restart(); }
     Timer { id: quickWriteTimer; interval: 400; onTriggered: root.writeQuick() }

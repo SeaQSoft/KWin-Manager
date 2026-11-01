@@ -35,6 +35,7 @@ Item {
             if (!w.normalWindow || w.transient || w.minimized || w.fullScreen) return false;
             if (w.resizeable === false) return false;
             if (w.skipTaskbar) return false;
+            if (app.notAppWindow(w)) return false;
             const apps = floatApps();
             if (apps.length) {
                 const rc = String(w.resourceClass || "").toLowerCase(), rn = String(w.resourceName || "").toLowerCase();
@@ -342,10 +343,8 @@ Item {
         app.showOsd(I.tr("Main windows: %1", cfg.tileMasters));
     }
 
-    // after a hand resize: keep the new main size, put the others back
-    function resized(w, r) {
-        if (!isTiled(w)) return;
-        const list = windowsOn(outputKey(w));
+    // the main size a hand resize asks for (ratio 0.15–0.85), or null
+    function mainRatio(w, r, list) {
         const idx = list.indexOf(w);
         const kind = layoutFor(list.length);
         const a = areaFor(w), o = options(kind);
@@ -359,11 +358,47 @@ Item {
                                     : { x: a.x + o.margin, y: r.y, width: r.x - o.gap - (a.x + o.margin), height: r.height };
             }
         } else if (kind === "centered" && idx === 0) main = r;
-        if (main && list.length > 1) {
-            const ratio = T.ratioFrom(kind, main, a, o);
-            if (ratio !== null) { cfg.tileRatio = Math.round(ratio * 100); app.saveSettings(); }
-        }
+        if (!main || list.length < 2) return null;
+        return T.ratioFrom(kind, main, a, o);
+    }
+
+    // after a hand resize: keep the new main size, put the others back
+    function resized(w, r) {
+        liveTimer.stop(); livePending = null;
+        if (!isTiled(w)) return;
+        const ratio = mainRatio(w, r, windowsOn(outputKey(w)));
+        if (ratio !== null) { cfg.tileRatio = Math.round(ratio * 100); app.saveSettings(); }
         schedule();
+    }
+
+    // while an edge is dragged the other windows follow right away,
+    // at most once per frame and without the glide
+    property var livePending: null
+    function liveResize(w, r) {
+        if (!isTiled(w)) return;
+        livePending = { w: w, r: r };
+        if (!liveTimer.running) liveTimer.start();
+    }
+    Timer { id: liveTimer; interval: 16; onTriggered: tiler.liveApply() }
+    function liveApply() {
+        const p = livePending; livePending = null;
+        if (!p || !isTiled(p.w)) return;
+        const list = windowsOn(outputKey(p.w));
+        const ratio = mainRatio(p.w, p.r, list);
+        if (ratio === null) return;
+        const kind = layoutFor(list.length);
+        const o = options(kind); o.ratio = ratio;
+        const rects = T.arrange(kind, list.length, areaFor(p.w), o);
+        applying = true;
+        for (let j = 0; j < list.length; j++) {
+            const o2 = list[j], r = rects[j];
+            if (o2 === p.w || !r) continue;
+            const rc = Qt.rect(Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height));
+            delete anims[key(o2)];
+            placed[key(o2)] = { x: rc.x, y: rc.y, width: rc.width, height: rc.height };
+            try { if (!app.sameRect(o2.frameGeometry, rc)) o2.frameGeometry = rc; } catch (e) {}
+        }
+        applying = false;
     }
 
     onActiveChanged: if (active) { adoptAll(); retile(); } else { finishAnims(); placed = ({}); laidOut = ({}); }

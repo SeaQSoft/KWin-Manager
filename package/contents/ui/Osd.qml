@@ -4,6 +4,7 @@ import org.kde.plasma.core as PlasmaCore
 // Short message on the screen, e.g. the active mode or the new tiling layout.
 PlasmaCore.Dialog {
     id: dlg
+    title: "KSnapUnity OSD"     // our own window: never snapped or tiled
     property var app
     property string text: ""
     location: PlasmaCore.Types.Floating
