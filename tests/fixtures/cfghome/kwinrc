@@ -1,0 +1,7 @@
+[org.kde.kdecoration2]
+ButtonsOnLeft=MS
+ButtonsOnRight=HIAX
+
+[Script-kwinmanager]
+OpenCounter=2
+ThemeMode=0
