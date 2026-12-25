@@ -9,17 +9,17 @@
         "Description": "2 modes, 6 features: smart snapping and automatic tiling.",
         "EnabledByDefault": false,
         "Icon": "preferences-system-windows",
-        "Id": "kdesnaplayout",
+        "Id": "kwinmanager",
         "License": "GPL-3.0-or-later",
-        "Name": "KSnapUnity",
-        "Version": "2.3.5",
+        "Name": "KWin Manager",
+        "Version": "2.5.0",
         "Description[de]": "2 Modi, 6 Funktionen: smartes Einrasten und automatisches Anordnen.",
-        "Website": "https://github.com/SeaQSoft/KSnapUnity",
-        "BugReportUrl": "https://github.com/SeaQSoft/KSnapUnity/issues"
+        "Website": "https://gitlab.com/seaqstudio/kwinmanager",
+        "BugReportUrl": "https://gitlab.com/seaqstudio/kwinmanager/-/issues"
     },
     "KPackageStructure": "KWin/Script",
     "X-Plasma-API": "declarativescript",
     "X-Plasma-MainScript": "ui/main.qml",
     "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted",
-    "X-KWin-Config-TranslationDomain": "kdesnaplayout"
+    "X-KWin-Config-TranslationDomain": "kwinmanager"
 }
