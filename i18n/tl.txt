@@ -23,11 +23,11 @@ Tip
 Mga inirerekomendang value
 Mga kulay, laki at hugis ng snap bar.
 Preview
-Color scheme
+Scheme ng kulay
 System
 Maliwanag
 Madilim
-Accent color
+Kulay ng accent
 Gamitin ang accent color ng system
 Sariling kulay
 Laki at hugis
@@ -122,16 +122,11 @@ Mga preview
 Ipakita ang mga preview sa accent color
 May sariling mga aksyon sa gilid ng screen at sariling pag-snap ng window ang KDE. Kung naka-on dito ang parehong feature, i-off ang sa KDE: System Settings → Window Management → Screen Edges, at Window Behavior → Movement.
 Itulak ang window sa gilid o sulok ng screen at pupunuin nito ang bahaging iyon. Gumagana kahit may snap bar o wala.
-Fullscreen
-Itaas na kalahati
-Off
+Naka-off
 Mga gilid at sulok
 Gamitin ang mga gilid ng screen
-Hiwalay sa snap bar. Bawat gilid ay puwedeng i-on nang hiwalay.
+Hiwalay sa snap bar.
 Itaas na gilid
-Kaliwa at kanang gilid: kalahati ng screen
-Ibabang gilid: ibabang kalahati
-Mga sulok: kapat ng screen
 Matalinong pagpuno
 Umangkop sa mga window na naka-snap na
 Kung may window na sa ibaba, ang itaas na gilid ay nagbibigay ng itaas na kalahati sa halip na mag-maximize. Hindi rin tinatakpan ng kalahati at kapat ang mga naka-snap na window.
@@ -186,7 +181,7 @@ I-snap sa kanang dalawang ikatlo
 I-maximize o ibalik
 Igitna ang window
 Ibalik ang laki bago mag-snap
-Snap bar on/off
+I-on/i-off ang snap bar
 Mga gilid ng screen on/off
 Magnet ng window on/off
 Subukan ang snap bar
@@ -279,8 +274,6 @@ Spiral papasok
 I-minimize
 Live na preview
 Naka-off
-Itaas na gilid: buong screen
-Itaas na gilid: itaas na kalahati
 Itaas na gilid: i-maximize
 I-drag ang window sa gilid…
 Kaliwang gilid: kaliwang kalahati
@@ -307,28 +300,18 @@ Naka-off ang snap bar at mga gilid – mode 2 lang ang tumatakbo at walang ginag
 Lumipat ng mode
 Walang key
 Palitan ang key
-KSnapUnity – Editor ng mga setting
+KWin Manager – Editor ng mga setting
 Aktibong mode
 Snap bar at mga gilid ng screen
 I-click o pindutin ang %1 para lumipat ng mode.
 Isang mode lang ang naka-on.
 Nagpapalitan ng puwesto ang dalawang window: ihulog ang isa sa isa pa, o gamit ang key.
-Naka-pause ang sariling pag-maximize at pag-tile ng KDE sa mga gilid – kasama ang outline nito – habang tumatakbo ang KSnapUnity, para isang preview lang ang lumabas. Hindi nagbabago ang mga setting ng KDE: i-off ito, i-disable o alisin ang KSnapUnity at babalik ang kilos ng KDE.
-Kaya isang magnet lang ang humihila sa window. Hindi nagbabago ang mga setting ng KDE: i-off ito, i-disable o alisin ang KSnapUnity at babalik ang pag-snap ng KDE.
-Snap Smarter. Work Better.
-K para sa KWin · Snap para sa mas matalinong pag-snap · Unity para sa lahat sa iisang sistema
-Unified
-Lahat ng feature ng window sa iisang sistema.
-Natural
-Natural at madaling maunawaang kilos ng window.
-Intelligent
-Matalinong pag-aayos at pagtukoy.
-Mga snap layout at awtomatikong pag-tile.
-Your Workflow
-Akma sa paraan ng iyong pagtatrabaho.
+Naka-pause ang sariling pag-maximize at pag-tile ng KDE sa mga gilid – kasama ang outline nito – habang tumatakbo ang KWin Manager, para isang preview lang ang lumabas. Hindi nagbabago ang mga setting ng KDE: i-off ito, i-disable o alisin ang KWin Manager at babalik ang kilos ng KDE.
+Kaya isang magnet lang ang humihila sa window. Hindi nagbabago ang mga setting ng KDE: i-off ito, i-disable o alisin ang KWin Manager at babalik ang pag-snap ng KDE.
+Mas matalinong pagdikit. Mas mahusay na trabaho.
 Tumatakbo ang pag-snap at awtomatikong pag-tile bilang dalawang mode – isang shortcut ang nagpapalit sa pagitan nila.
-Suportahan ang KSnapUnity
-Kung gusto mo ang KSnapUnity, puwede mong suportahan ang pag-develop nito – salamat!
+Suportahan ang KWin Manager
+Kung gusto mo ang KWin Manager, puwede mong suportahan ang pag-develop nito – salamat!
 Sariling mga layout
 Bawat layout na gagawin mo sa pahinang Mga layout ay puwede ring mag-ayos ng mga window – lumalabas ito sa itaas. Ang window 1 ay napupunta sa zone 1 at iba pa; ang sobrang window ay naghahati sa huling zone. Kapag mas kaunti ang window kaysa zone, ginagamit ang „Pangunahin at patong“ para walang butas.
 Buksan ang tagabuo ng layout
@@ -363,9 +346,9 @@ Walang ibang bukas na window
 I-drag ang window sa isa pa para palitan sila. Kapag binitawan sa snap bar o gilid ng screen, malaya itong lulutang; ibinabalik ito ng „Palutangin ang window“. Ang mga puwang ay mula sa pahinang Pangkalahatan.
 Nagpapalitan ng puwesto ang dalawang window – ihulog ang isa sa isa pa o gamitin ang mga key.
 Pangunahing switch para sa pag-drag at mga key.
-I-drag ang window sa gitna ng isa pa – nagpapakita ang preview ng dalawang arrow – at bitawan. Sa awtomatikong pag-tile, kahit saan sa ibabaw ng isa pang window ay puwede.
+Bitawan ang isang window sa ibabaw ng isa pa at magpapalit sila ng puwesto.
 Mga pangunahing window: %1
-KSnapUnity: %1
+KWin Manager: %1
 Naka-on ang awtomatikong pag-tile
 Naka-off ang awtomatikong pag-tile
 Buksan ang editor ng mga setting
@@ -379,3 +362,177 @@ Lumipat ng mode gamit ang:
 Palitan ang key sa editor ng mga setting. Kailangan ng dalawang mode ang awtomatikong pag-tile at ang snap bar o mga gilid ng screen.
 Mabilisang setting
 Mga kulay ng snap bar:
+Preview ng pagpapalit
+Habang hinihila, umiilaw ang puwesto ng kabilang window.
+I-snap sa mga sulok ng screen
+Naka-off: dumidikit ang window sa isang gilid lang ng screen sa bawat pagkakataon at hindi kailanman hinihila sa sulok.
+Gamitin ang sariling tile ng KWin (eksperimental)
+Ang KWin mismo ang gumagalaw sa mga katabi kapag hinila mo ang isang gilid – sabay-sabay. Pareho ang puwang sa mga gilid ng screen, hindi dumudulas ang mga window. Babalik ang sarili mong ayos ng tile (Meta+T) kapag tumigil ang pag-tile. Ang “Isa-isa” at isang mas makitid na nag-iisang window ay mananatili sa dating paraan.
+Sariling sensitivity sa mode 1
+Itakda kung gaano dapat matakpan ng window ang isa pa. Naka-off: tulad ng sa mode 2.
+Pagpapatong
+Gaano karami sa kabilang window ang dapat matakpan bago magpalit.
+Lumulutang na ngayon ang %1.
+Ngayon lang
+Palagi para sa app na ito
+I-animate ang pagpapalit
+Dumudulas ang dalawang window sa bagong puwesto, pareho sa mode 1 at mode 2. Ang tagal ay gaya ng sa awtomatikong pag-tile (0 ms: walang animation).
+Gawa ni SeaQ. Walang kaugnayan sa KDE.
+Pinalitan ng KWin Manager ang %1. Nailipat ang iyong mga setting.
+Galaw
+I-animate ang mga window
+Maayos na dumudulas at nagbabago ng laki ang mga window kapag dumidikit, nagpapalit o inaayos.
+Hindi naka-install ang KWin Manager Glide. Dumudulas pa rin ang mga window sa awtomatikong pag-aayos at pagpapalit, pero hindi kapag dumidikit.
+Naka-install ang KWin Manager Glide pero naka-off.
+I-on ang epekto
+Tumatalon ang sariling epekto ng pag-maximize ng KDE sa mga window na buong taas. Kaya ng KWin Manager Glide na i-animate ang pag-maximize sa halip nito.
+Hayaang i-animate ng Glide ang pag-maximize
+Pamili ng window
+Pagkatapos dumikit, ipinapakita ng bakanteng lugar ang iba mong window. I-click ang isa para punuin ang lugar, o i-drag ito sa isang sulok para punuin lang ang isang bahagi.
+Ipakita ang pamili ng window
+Pagkatapos dumikit gamit ang bar o gilid ng screen.
+Ipakita pagkatapos dumikit gamit ang keyboard
+Pati kapag idinikit ang window gamit ang shortcut.
+Naka-pause habang inaayos ng awtomatikong pag-aayos ang mga window: doon may sariling puwesto ang bawat window.
+I-click ang isang window: pinupuno nito ang bakanteng lugar. I-drag ito sa itaas o ibabang bahagi (kaliwa o kanan kung malapad): pinupuno nito ang kalahating iyon, hanggang sa ikawalo ng screen. Kung isa na lang ang natira, kusa nitong pinupuno ang natitira; kung higit pa, lilitaw ulit ang pamili. Pumipili ang mga arrow key, naglalagay ang Enter, nagsasara ang Esc. Isinasara ng X ang window gaya ng dati.
+I-hold para ipatong
+Mode 1: hawakan sandali ang isang window sa ibabaw ng iba at ipapatong ito sa halip na ipagpalit.
+Bitawan nang mas mabilis at magpapalit ang mga window.
+Ipakita pagkatapos mag-maximize
+Kalahati ang sinasakop ng pamili. Ang window na pinili roon ay nagpapadala sa naka-maximize sa kabilang kalahati.
+Kanan
+Kaliwa
+Ibaba
+Ganap na sabay
+Ang KWin mismo ang naglilipat sa mga katabing window, sa parehong frame. Gumagana sa mga nakadikit na window kapag kalahati ng puwang ang panlabas na margin; kung hindi, sumusunod ang mga katabi gaya ng dati.
+Tungkol
+Advanced
+Awtomatikong nakakakuha ng puwesto ang bawat window.
+Iyong mga layout
+Nakukuha ng window 1 ang zone 1 at iba pa; magkakasama ang mga sobrang window sa huling zone. Kapag mas kaunti ang window kaysa sa zone, ginagamit ang “Pangunahin at patong” para walang butas.
+I-edit ang mga layout
+Pangunahing window
+Laki ng pangunahin
+Para sa “Pangunahin at patong”.
+Panig ng pangunahin
+Mga tuntunin ng layout, iisang window, eksperimental
+Iisang window
+Eksperimental
+Naka-pause
+Naka-on
+Pareho para sa lahat ng feature.
+Sa pagitan ng mga window
+Hanggang gilid ng screen
+Mga window
+Ibalik ang laki kapag hinila palayo
+Mga preview sa accent color
+Naka-off: neutral na frame.
+Idikit
+Ilipat at ayusin ang mga window gamit ang keyboard.
+Pangkalahatang-tanaw
+Piliin kung paano inaayos ang iyong mga window.
+Ikaw ang naglalagay ng window. Dumidikit ang mga ito sa puwesto.
+Kusang nag-aayos ang mga window.
+Naka-off ang pag-aayos. I-on ito para magamit ang dalawang mode.
+Naka-off ang snap bar at ang mga gilid ng screen. I-on ang isa para magamit ang dalawang mode.
+Baguhin…
+I-on o i-off ang isang feature sa itaas ng pahina nito.
+I-drag ang window pataas at pumili ng puwesto.
+Itulak ang window sa gilid o sulok.
+Pagkatapos dumikit, punuin ang bakanteng lugar ng iba mong window.
+Dumidikit ang mga window sa isa't isa at sa screen.
+Nagpapalit ng puwesto ang dalawang window.
+Naka-off ang %1. I-on ito para mabago ang mga setting na ito.
+Naka-pause sa mode na Pagdikit.
+Naka-pause sa mode na Pag-aayos.
+I-on
+Lumipat sa Pag-aayos
+Lumipat sa Pagdikit
+Snap Bar
+Mga gilid ng screen
+Dalawang mode
+Magnet ng window
+Pagpalitin ang mga window
+Setup
+Na-reset ang %1
+Naibalik ang mga default
+Mga default
+Itulak ang window sa gilid o sulok para ilagay ito.
+Iakma sa paligid ng mga window
+I-hold para palakihin
+Ipakita kung saan lalapag ang window
+I-pause ang mga gilid ng screen ng KDE
+Iniiwasan ang dobleng reaksyon. Hindi nagbabago ang iyong mga setting ng KDE.
+Layo, antala, laki ng sulok
+Layo sa gilid
+Antala sa gilid
+Gaano katagal itutulak bago ito tumugon.
+I-reset ang %1
+Maghanap
+Walang resulta
+Subukan sa screen
+Hitsura
+Estilo
+Gamitin ang accent color ng system
+I-off muna ang kulay ng system.
+Laki
+Ipakita ang mga pangalan
+Mga pangalan ng layout at zone sa bar.
+%1 sa bar
+Pag-uugali
+Maliit na hawakan muna
+Bumubukas ang bar kapag lumapit ka.
+Layo ng hawakan
+Kung saan lumilitaw ang hawakan.
+Hugis, pagbukas, pagsara, animasyon
+Hugis
+Lapad ng layout
+Lahat
+Opacity
+Pagbukas
+Layo mula sa itaas
+Kung saan bumubukas ang bar.
+Aktibong lapad
+Bahagi ng itaas na gilid na tumutugon.
+Antala
+Pagsara
+Layo bago magsara
+Gaano kalayo puwedeng lumayo ang window.
+Antala ng pagsara
+Makinis
+Pag-fade
+Layo ng pagdulas
+Tagal ng pagbukas
+Tagal ng pagsara
+I-drag para magpalit
+Ibagsak ang window sa isa pa
+I-highlight ang kabilang window
+Pareho para sa lahat ng feature.
+Pagsasapawan sa mode na Pagdikit
+Sariling pagsasapawan
+Naka-off: gaya ng sa mode na Pag-aayos.
+Kailangang pagsasapawan
+Gaano karami ang dapat matakpan bago magpalit ang mga window.
+I-edit ang mga shortcut
+I-undo
+Dumikit sa
+Ibang window
+Panatilihin ang puwang ng window
+Ginagamit ang puwang mula sa Pangkalahatan: %1 px.
+Mga sulok
+Lakas
+Gaano kalapit dapat ang gilid para dumikit.
+Pagtutol sa pagsasapawan
+Pinipigil ang window bago nito matakpan ang iba.
+Kaugnay na pagbabago ng laki
+Gumagana kahit naka-off ang window magnet.
+Panatilihing nakahanay ang mga gilid
+Iling para bitawan
+Iling ang mouse para baguhin ang laki ng iisang window lang.
+Palabuin ang ibang window
+I-pause ang pagdikit ng window ng KDE
+Panig
+Kurba
+Mga app na hindi kasama
+Walang animation
+Mga klase ng window na hindi ginagalaw ng KWin Manager Glide, hinihiwalay ng kuwit.

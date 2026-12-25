@@ -14,7 +14,7 @@ Layouts
 Info & Hilfe
 Aktiv
 Fenster an den oberen Bildschirmrand ziehen und auf einer Zone ablegen.
-Andocken
+Einrasten
 Ursprüngliche Größe beim Herausziehen wiederherstellen
 Abstände
 Abstand zwischen Fenstern
@@ -113,7 +113,7 @@ Bildschirmkanten
 Mehrere Wege
 Fenster-Magnet
 Tastenkürzel
-Kürzel
+Tastenkürzel
 Funktionen
 Fenster gegen eine Kante oder Ecke drücken: maximieren, Hälften, Viertel.
 Fenster haften aneinander und an den Bildschirmrändern.
@@ -122,16 +122,11 @@ Vorschauen
 Vorschauen in der Akzentfarbe zeigen
 KDE hat eigene Bildschirmkanten-Aktionen und ein eigenes Fenster-Einrasten. Wenn hier dieselbe Funktion an ist, schalte die von KDE aus: Systemeinstellungen → Fensterverwaltung → Bildschirmränder sowie Fensterverhalten → Verschieben.
 Drück ein Fenster gegen eine Kante oder Ecke des Bildschirms, und es füllt diesen Teil aus. Funktioniert mit oder ohne Snap-Leiste.
-Vollbild
-Obere Hälfte
 Aus
 Kanten und Ecken
 Bildschirmkanten verwenden
-Unabhängig von der Snap-Leiste. Jede Kante lässt sich einzeln schalten.
+Unabhängig von der Snap-Leiste.
 Obere Kante
-Linke und rechte Kante: halber Bildschirm
-Untere Kante: untere Hälfte
-Ecken: Viertel des Bildschirms
 Intelligentes Füllen
 An bereits eingerastete Fenster anpassen
 Liegt unten schon ein Fenster, gibt die obere Kante die obere Hälfte statt zu maximieren. Auch Hälften und Viertel lassen eingerastete Fenster frei.
@@ -239,7 +234,7 @@ Jedes Fenster bekommt seinen Platz von selbst, wie bei einem Kachel-Fenstermanag
 Ein Fenster stoppt an der Kante eines anderen, auch wenn du es schnell bewegst. Schüttle die Maus oder drück einen Moment weiter, um es zu lösen. 0 = Fenster dürfen sich frei überlappen.
 Schüttle beim Größe-Ändern die Maus schnell hin und her, und die anderen Fenster springen zurück. Ein schneller Zug in eine Richtung löst nie.
 Jedes Fenster bekommt seinen Platz auf dem Bildschirm von selbst. Neue Fenster reihen sich ein, geschlossene machen Platz für die anderen.
-Anordnung
+Anordnen
 Fenster automatisch anordnen
 Aus: Fenster bleiben, wo du sie hinlegst. Die anderen Funktionen gehen in beiden Fällen.
 Layout
@@ -279,8 +274,6 @@ Dwindle
 Minimieren
 Live-Vorschau
 Ausgeschaltet
-Oberer Rand: Vollbild
-Oberer Rand: obere Hälfte
 Oberer Rand: maximieren
 Zieh ein Fenster gegen einen Rand …
 Linker Rand: linke Hälfte
@@ -307,28 +300,18 @@ Snap-Leiste und Bildschirmkanten sind aus – nur Modus 2 läuft, und das Modus-
 Modus wechseln
 Keine Taste
 Taste ändern
-KSnapUnity – Einstellungseditor
+KWin Manager – Einstellungseditor
 Aktiver Modus
 Snap-Leiste und Bildschirmkanten
 Klick oder drück %1, um den Modus zu wechseln.
 Nur ein Modus ist eingeschaltet.
 Zwei Fenster tauschen die Plätze: eins auf das andere ziehen oder per Taste.
-KDEs eigenes Maximieren und Kacheln an den Bildschirmkanten – mit seinem Umriss – pausiert, solange KSnapUnity läuft, damit nur eine Vorschau erscheint. Deine KDE-Einstellungen bleiben unverändert: Schalte das aus, deaktiviere oder entferne KSnapUnity, und KDEs eigenes Verhalten ist zurück.
-So zieht nur ein Magnet an einem Fenster. Deine KDE-Einstellungen bleiben unverändert: Schalte das aus, deaktiviere oder entferne KSnapUnity, und KDEs eigenes Einrasten ist zurück.
-Snap Smarter. Work Better.
-K für KWin · Snap für smarteres Einrasten · Unity für alles in einem System
-Unified
-Alle Fensterfunktionen in einem System.
-Natural
-Intuitives, natürliches Fensterverhalten.
-Intelligent
-Kluges Anordnen und Erkennen.
-Snap-Layouts und automatisches Anordnen.
-Your Workflow
-Passt sich deiner Arbeitsweise an.
+KDEs eigenes Maximieren und Kacheln an den Bildschirmkanten – mit seinem Umriss – pausiert, solange KWin Manager läuft, damit nur eine Vorschau erscheint. Deine KDE-Einstellungen bleiben unverändert: Schalte das aus, deaktiviere oder entferne KWin Manager, und KDEs eigenes Verhalten ist zurück.
+So zieht nur ein Magnet an einem Fenster. Deine KDE-Einstellungen bleiben unverändert: Schalte das aus, deaktiviere oder entferne KWin Manager, und KDEs eigenes Einrasten ist zurück.
+Klüger einrasten. Besser arbeiten.
 Einrasten und automatisches Anordnen laufen als zwei Modi – ein Tastenkürzel wechselt zwischen ihnen.
-KSnapUnity unterstützen
-Wenn dir KSnapUnity gefällt, kannst du die Entwicklung unterstützen – danke!
+KWin Manager unterstützen
+Wenn dir KWin Manager gefällt, kannst du die Entwicklung unterstützen – danke!
 Eigene Layouts
 Jedes Layout, das du auf der Seite Layouts baust, kann auch Fenster anordnen – es erscheint oben. Fenster 1 kommt in Zone 1 und so weiter; weitere Fenster teilen sich die letzte Zone. Mit weniger Fenstern als Zonen wird „Haupt und Stapel“ benutzt, damit keine Löcher entstehen.
 Layout-Baukasten öffnen
@@ -363,9 +346,9 @@ Kein anderes Fenster offen
 Zieh ein Fenster auf ein anderes, um sie zu tauschen. Lässt du es auf der Snap-Leiste oder einem Bildschirmrand los, schwebt es frei; „Fenster schweben lassen“ holt es zurück. Die Abstände kommen von der Seite Allgemein.
 Zwei Fenster tauschen die Plätze – eins auf das andere ziehen oder die Tasten nutzen.
 Hauptschalter für das Ziehen und die Tasten.
-Zieh ein Fenster über die Mitte eines anderen – die Vorschau zeigt zwei Pfeile – und lass los. Beim automatischen Anordnen genügt irgendwo über dem anderen Fenster.
+Lass ein Fenster über einem anderen los – die beiden tauschen die Plätze.
 Hauptfenster: %1
-KSnapUnity: %1
+KWin Manager: %1
 Automatisch anordnen an
 Automatisch anordnen aus
 Einstellungseditor öffnen
@@ -379,3 +362,177 @@ Modus wechseln mit:
 Die Taste änderst du im Einstellungseditor. Beide Modi brauchen das automatische Anordnen und die Snap-Leiste oder die Bildschirmkanten.
 Quick-Einstellungen
 Farben der Snap-Leiste:
+Vorschau beim Tauschen
+Beim Ziehen leuchtet der Platz des anderen Fensters auf.
+In Bildschirmecken einrasten
+Aus: Ein Fenster haftet immer nur an einer Bildschirmkante und wird nie in eine Ecke gezogen.
+KWins eigene Kacheln verwenden (experimentell)
+KWin zieht die Nachbarn selbst mit, wenn du eine Kante ziehst – gleichzeitig. Der Abstand ist am Bildschirmrand gleich groß, Fenster gleiten nicht. Deine eigene Kachel-Aufteilung (Meta+T) kommt zurück, sobald das Anordnen endet. „Eins nach dem anderen“ und ein schmaleres Einzelfenster bleiben beim bisherigen Weg.
+Eigene Empfindlichkeit in Modus 1
+Lege fest, wie weit ein Fenster das andere bedecken muss. Aus: wie in Modus 2.
+Überdeckung
+So viel vom anderen Fenster muss bedeckt sein, bevor getauscht wird.
+%1 schwebt jetzt.
+Nur dieses Mal
+Immer für diese App
+Fenstertausch animieren
+Beide Fenster gleiten an ihren neuen Platz, in Modus 1 und Modus 2 gleich. Die Dauer ist die vom automatischen Anordnen (0 ms: keine Animation).
+Gemacht von SeaQ. Nicht mit KDE verbunden.
+%1 wurde durch KWin Manager ersetzt. Deine Einstellungen wurden übernommen.
+Bewegung
+Fenster animieren
+Fenster gleiten und ändern ihre Größe weich, wenn sie einrasten, tauschen oder angeordnet werden.
+KWin Manager Glide ist nicht installiert. Beim automatischen Anordnen und Tauschen gleiten Fenster trotzdem, beim Einrasten nicht.
+KWin Manager Glide ist installiert, aber ausgeschaltet.
+Effekt einschalten
+KDEs eigener Maximieren-Effekt springt bei Fenstern mit voller Höhe. KWin Manager Glide kann das Maximieren stattdessen animieren.
+Maximieren mit Glide animieren
+Fensterauswahl
+Nach dem Einrasten zeigt der freie Platz deine anderen Fenster. Klick eins an, um den Platz zu füllen, oder zieh es in eine Ecke, um nur einen Teil zu füllen.
+Fensterauswahl zeigen
+Nach dem Einrasten über die Snap-Leiste oder eine Bildschirmkante.
+Auch nach Tastenkürzeln zeigen
+Auch wenn ein Fenster mit einem Tastenkürzel einrastet.
+Pausiert, solange das automatische Anordnen läuft: Dort hat jedes Fenster seinen Platz.
+Klick ein Fenster an: Es füllt den freien Platz. Zieh es in den oberen oder unteren Teil (bei breitem Platz links oder rechts): Es füllt diese Hälfte, bis hinunter zu einem Achtel des Bildschirms. Ein letztes Fenster füllt den Rest von selbst, bei mehreren erscheint die Auswahl erneut. Pfeiltasten wählen, Enter setzt ein, Esc schließt. Das X schließt ein Fenster ganz normal.
+Halten zum Drüberlegen
+Modus 1: Hältst du ein Fenster einen Moment über ein anderes, wird es darübergelegt statt getauscht.
+Lässt du schneller los, tauschen die Fenster.
+Auch nach dem Maximieren zeigen
+Die Auswahl nimmt eine Hälfte ein. Wählst du dort ein Fenster, kommt das maximierte in die andere Hälfte.
+Rechts
+Links
+Unten
+Vollständig synchron
+KWin bewegt die anliegenden Fenster selbst, im selben Bild. Gilt für eingerastete Fenster, wenn der Randabstand halb so groß ist wie der Fensterabstand; sonst folgen die Nachbarn wie bisher.
+Über
+Erweitert
+Jedes Fenster bekommt automatisch seinen Platz.
+Deine Layouts
+Fenster 1 bekommt Zone 1 und so weiter; weitere Fenster teilen sich die letzte Zone. Bei weniger Fenstern als Zonen wird „Haupt und Stapel“ genommen, damit keine Lücken entstehen.
+Layouts bearbeiten
+Hauptfenster
+Hauptgröße
+Für „Haupt und Stapel“.
+Hauptseite
+Layout-Regeln, einzelnes Fenster, experimentell
+Einzelnes Fenster
+Experimentell
+Pausiert
+An
+Gilt für alle Funktionen.
+Zwischen Fenstern
+Zum Bildschirmrand
+Fenster
+Größe beim Wegziehen wiederherstellen
+Vorschauen in Akzentfarbe
+Aus: neutraler Rahmen.
+Einrasten
+Fenster mit der Tastatur verschieben und anordnen.
+Übersicht
+Wähle, wie deine Fenster angeordnet werden.
+Du platzierst die Fenster. Sie rasten an ihrem Platz ein.
+Fenster ordnen sich selbst an.
+Anordnen ist aus. Schalte es ein, um beide Modi zu nutzen.
+Snap-Leiste und Bildschirmkanten sind aus. Schalte eins davon ein, um beide Modi zu nutzen.
+Ändern …
+Eine Funktion schaltest du oben auf ihrer Seite ein oder aus.
+Zieh ein Fenster nach oben und wähl einen Platz.
+Drück ein Fenster an eine Kante oder Ecke.
+Nach dem Einrasten den freien Platz mit deinen anderen Fenstern füllen.
+Fenster haften aneinander und am Bildschirm.
+Zwei Fenster tauschen die Plätze.
+%1 ist aus. Schalte es ein, um diese Einstellungen zu ändern.
+Im Modus Einrasten pausiert.
+Im Modus Anordnen pausiert.
+Einschalten
+Zu Anordnen wechseln
+Zu Einrasten wechseln
+Snap-Leiste
+Bildschirmkanten
+Beide Modi
+Fenster-Magnet
+Fenster tauschen
+Einrichtung
+%1 zurückgesetzt
+Standardwerte wiederhergestellt
+Standardwerte
+Drück ein Fenster an eine Kante oder Ecke, um es zu platzieren.
+Um Fenster herum einpassen
+Halten zum Vergrößern
+Zeigen, wo das Fenster landet
+KDE-Bildschirmkanten pausieren
+Verhindert doppelte Reaktionen. Deine KDE-Einstellungen bleiben unverändert.
+Abstand, Verzögerung, Eckgröße
+Kantenabstand
+Kantenverzögerung
+Wie lange du drücken musst, bis es reagiert.
+%1 zurücksetzen
+Suchen
+Keine Treffer
+Auf dem Bildschirm testen
+Aussehen
+Stil
+Akzentfarbe des Systems nutzen
+Schalte zuerst die Systemfarbe aus.
+Größe
+Namen zeigen
+Layout- und Zonennamen in der Leiste.
+%1 in der Leiste
+Verhalten
+Zuerst ein kleiner Griff
+Die Leiste öffnet sich, wenn du näher kommst.
+Abstand für den Griff
+Wo der Griff erscheint.
+Form, Öffnen, Schließen, Animation
+Form
+Layout-Breite
+Alle
+Deckkraft
+Öffnen
+Abstand von oben
+Wo sich die Leiste öffnet.
+Aktive Breite
+Teil der oberen Kante, der reagiert.
+Verzögerung
+Schließen
+Abstand zum Schließen
+Wie weit sich das Fenster entfernen darf.
+Verzögerung beim Schließen
+Gleitend
+Überblenden
+Gleitweg
+Dauer beim Öffnen
+Dauer beim Schließen
+Zum Tauschen ziehen
+Fenster auf ein anderes ziehen
+Das andere Fenster hervorheben
+Gilt für alle Funktionen.
+Überdeckung im Modus Einrasten
+Eigene Überdeckung
+Aus: wie im Modus Anordnen.
+Nötige Überdeckung
+Wie viel verdeckt sein muss, bevor Fenster tauschen.
+Tastenkürzel bearbeiten
+Rückgängig
+Haften an
+Anderen Fenstern
+Fensterabstand halten
+Nutzt den Abstand aus Allgemein: %1 px.
+Ecken
+Stärke
+Wie nah eine Kante sein muss, um zu haften.
+Widerstand gegen Überdecken
+Hält ein Fenster an, bevor es ein anderes verdeckt.
+Gemeinsame Größenänderung
+Funktioniert auch, wenn der Fenster-Magnet aus ist.
+Kanten bündig halten
+Schütteln zum Lösen
+Schüttel die Maus, um nur ein Fenster zu verändern.
+Andere Fenster ausblenden
+KDE-Fenstereinrasten pausieren
+Seite
+Kurve
+Ausgenommene Programme
+Nicht animiert
+Fensterklassen, die KWin Manager Glide in Ruhe lässt, durch Kommas getrennt.

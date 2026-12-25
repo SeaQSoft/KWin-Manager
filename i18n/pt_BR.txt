@@ -122,16 +122,11 @@ Prévias
 Mostrar as prévias na cor de destaque
 O KDE tem suas próprias ações de borda da tela e seu próprio encaixe de janelas. Se a mesma função estiver ligada aqui, desligue a do KDE: Configurações do sistema → Gerenciamento de janelas → Bordas da tela, e Comportamento das janelas → Movimento.
 Empurre uma janela contra uma borda ou um canto da tela e ela preenche essa parte. Funciona com ou sem a barra de encaixe.
-Tela cheia
-Metade de cima
 Desligado
 Bordas e cantos
 Usar as bordas da tela
-Independente da barra de encaixe. Cada borda pode ser ligada separadamente.
+Independente da barra de encaixe.
 Borda superior
-Bordas esquerda e direita: metade da tela
-Borda inferior: metade de baixo
-Cantos: um quarto da tela
 Preenchimento inteligente
 Ajustar às janelas já encaixadas
 Se houver uma janela embaixo, a borda superior dá a metade de cima em vez de maximizar. Metades e quartos também deixam livres as janelas encaixadas.
@@ -279,8 +274,6 @@ Espiral para dentro
 Minimizar
 Prévia ao vivo
 Desligado
-Borda superior: tela cheia
-Borda superior: metade superior
 Borda superior: maximizar
 Arraste uma janela contra uma borda…
 Borda esquerda: metade esquerda
@@ -307,28 +300,18 @@ A barra e as bordas estão desligadas – só o modo 2 funciona e o atalho de mo
 Mudar de modo
 Sem tecla
 Mudar tecla
-KSnapUnity – Editor de configurações
+KWin Manager – Editor de configurações
 Modo ativo
 Barra de encaixe e bordas da tela
 Clique ou pressione %1 para mudar de modo.
 Só um modo está ligado.
 Duas janelas trocam de lugar: solte uma sobre a outra, ou com uma tecla.
-O maximizar e o mosaico próprios do KDE nas bordas – com seu contorno – ficam pausados enquanto o KSnapUnity funciona, para aparecer só uma prévia. Suas configurações do KDE não mudam: desligue isto, desative ou remova o KSnapUnity e o comportamento do KDE volta.
-Assim só um ímã puxa uma janela. Suas configurações do KDE não mudam: desligue isto, desative ou remova o KSnapUnity e o encaixe do KDE volta.
-Snap Smarter. Work Better.
-K de KWin · Snap de encaixe mais esperto · Unity de tudo em um só sistema
-Unified
-Todos os recursos de janelas em um só sistema.
-Natural
-Comportamento de janelas intuitivo e natural.
-Intelligent
-Organização e detecção inteligentes.
-Layouts de encaixe e mosaico automático.
-Your Workflow
-Combina com o seu jeito de trabalhar.
+O maximizar e o mosaico próprios do KDE nas bordas – com seu contorno – ficam pausados enquanto o KWin Manager funciona, para aparecer só uma prévia. Suas configurações do KDE não mudam: desligue isto, desative ou remova o KWin Manager e o comportamento do KDE volta.
+Assim só um ímã puxa uma janela. Suas configurações do KDE não mudam: desligue isto, desative ou remova o KWin Manager e o encaixe do KDE volta.
+Encaixe melhor. Trabalhe melhor.
 Encaixe e mosaico automático funcionam como dois modos – um atalho alterna entre eles.
-Apoie o KSnapUnity
-Se você gosta do KSnapUnity, pode apoiar o desenvolvimento – obrigado!
+Apoie o KWin Manager
+Se você gosta do KWin Manager, pode apoiar o desenvolvimento – obrigado!
 Layouts próprios
 Cada layout que você cria na página Layouts também pode organizar janelas – ele aparece acima. A janela 1 fica com a zona 1 e assim por diante; janelas extras dividem a última zona. Com menos janelas que zonas usa-se “Principal e pilha”, para não ficar buraco.
 Abrir o criador de layouts
@@ -363,9 +346,9 @@ Nenhuma outra janela aberta
 Arraste uma janela sobre outra para trocá-las. Solta na barra ou numa borda da tela, ela flutua livre; “Deixar a janela flutuar” a traz de volta. Os espaços vêm da página Geral.
 Duas janelas trocam de lugar – solte uma sobre a outra ou use as teclas.
 Chave principal para arrastar e para as teclas.
-Arraste uma janela sobre o centro de outra – a prévia mostra duas setas – e solte. Com o mosaico automático qualquer ponto sobre a outra janela serve.
+Solte uma janela sobre outra e as duas trocam de lugar.
 Janelas principais: %1
-KSnapUnity: %1
+KWin Manager: %1
 Mosaico automático ligado
 Mosaico automático desligado
 Abrir o editor de configurações
@@ -379,3 +362,177 @@ Mudar de modo com:
 A tecla é alterada no editor de configurações. Os dois modos precisam do mosaico automático e da barra ou das bordas da tela.
 Configurações rápidas
 Cores da barra:
+Pré-visualização da troca
+Ao arrastar, o lugar da outra janela se acende.
+Encaixar nos cantos da tela
+Desligado: uma janela gruda em apenas uma borda da tela por vez e nunca é puxada para um canto.
+Usar os mosaicos próprios do KWin (experimental)
+O KWin move as vizinhas sozinho quando você arrasta uma borda, ao mesmo tempo. O espaço é igual nas bordas da tela e as janelas não deslizam. Seu próprio layout de mosaicos (Meta+T) volta quando o mosaico termina. “Uma por vez” e uma janela única mais estreita continuam do jeito antigo.
+Sensibilidade própria no modo 1
+Defina quanto uma janela precisa cobrir a outra. Desligado: igual ao modo 2.
+Sobreposição
+Quanto da outra janela precisa estar coberto antes da troca.
+%1 agora está flutuando.
+Só desta vez
+Sempre para este aplicativo
+Animar a troca
+As duas janelas deslizam para o novo lugar, do mesmo jeito no modo 1 e no modo 2. A duração é a do mosaico automático (0 ms: sem animação).
+Feito por SeaQ. Sem vínculo com o KDE.
+%1 foi substituído pelo KWin Manager. Suas configurações foram mantidas.
+Movimento
+Animar janelas
+As janelas deslizam e mudam de tamanho suavemente ao encaixar, trocar ou organizar.
+O KWin Manager Glide não está instalado. As janelas ainda deslizam na organização automática e nas trocas, mas não ao encaixar.
+O KWin Manager Glide está instalado, mas desativado.
+Ativar efeito
+O efeito de maximizar do KDE pula com janelas de altura total. O KWin Manager Glide pode animar a maximização no lugar dele.
+Deixar o Glide animar a maximização
+Seletor de janelas
+Depois de encaixar, o espaço livre mostra suas outras janelas. Clique em uma para preencher o espaço ou arraste-a para um canto para preencher só uma parte.
+Mostrar o seletor de janelas
+Depois de encaixar com a barra ou uma borda da tela.
+Mostrar depois de encaixar pelo teclado
+Também quando uma janela é encaixada com um atalho de teclado.
+Em pausa enquanto a organização automática arruma as janelas: lá cada janela tem seu lugar.
+Clique em uma janela: ela preenche o espaço livre. Arraste-a para a parte de cima ou de baixo (esquerda ou direita em um espaço largo): ela preenche essa metade, até um oitavo da tela. Se sobrar uma janela, ela preenche o resto sozinha; se sobrarem várias, o seletor aparece de novo. As setas escolhem, Enter coloca, Esc fecha. O X fecha uma janela normalmente.
+Segurar para sobrepor
+Modo 1: segure uma janela por um momento sobre outra e ela fica por cima em vez de trocar.
+Solte mais rápido e as janelas trocam.
+Mostrar depois de maximizar
+O seletor ocupa uma metade. Uma janela escolhida ali manda a maximizada para a outra metade.
+Direita
+Esquerda
+Embaixo
+Totalmente sincronizado
+O próprio KWin move as janelas vizinhas, no mesmo quadro. Funciona para janelas encaixadas quando a margem externa é metade do espaçamento; caso contrário as vizinhas seguem como antes.
+Sobre
+Avançado
+Cada janela recebe seu lugar automaticamente.
+Seus layouts
+A janela 1 recebe a zona 1 e assim por diante; janelas a mais dividem a última zona. Com menos janelas do que zonas usa-se “Principal e pilha”, para não sobrar buracos.
+Editar layouts
+Janela principal
+Tamanho principal
+Para “Principal e pilha”.
+Lado principal
+Regras de layout, janela única, experimental
+Janela única
+Experimental
+Em pausa
+Ligado
+Comum a todos os recursos.
+Entre janelas
+Até a borda da tela
+Janelas
+Restaurar o tamanho ao arrastar para longe
+Prévias na cor de destaque
+Desligado: moldura neutra.
+Encaixar
+Mova e organize janelas com o teclado.
+Visão geral
+Escolha como suas janelas são organizadas.
+Você posiciona as janelas. Elas se encaixam no lugar.
+As janelas se organizam sozinhas.
+A organização está desligada. Ligue-a para usar os dois modos.
+A barra de encaixe e as bordas da tela estão desligadas. Ligue uma para usar os dois modos.
+Alterar…
+Ligue ou desligue um recurso no topo da página dele.
+Arraste uma janela para cima e escolha um lugar.
+Empurre uma janela contra uma borda ou um canto.
+Depois de encaixar, preencha o espaço livre com suas outras janelas.
+As janelas grudam umas nas outras e na tela.
+Duas janelas trocam de lugar.
+%1 está desligado. Ligue-o para mudar estas configurações.
+Em pausa no modo Encaixe.
+Em pausa no modo Organização.
+Ligar
+Mudar para Organização
+Mudar para Encaixe
+Barra de encaixe
+Bordas da tela
+Ambos os modos
+Ímã de janelas
+Trocar janelas
+Configuração
+%1 redefinido
+Padrões restaurados
+Restaurar padrões
+Empurre uma janela contra uma borda ou um canto para posicioná-la.
+Ajustar ao redor das janelas
+Segurar para expandir
+Mostrar onde a janela vai ficar
+Pausar as bordas de tela do KDE
+Evita reações duplas. Suas configurações do KDE não mudam.
+Distância, atraso, tamanho dos cantos
+Distância da borda
+Atraso na borda
+Quanto tempo empurrar antes de reagir.
+Redefinir %1
+Pesquisar
+Nenhum resultado
+Testar na tela
+Aparência
+Estilo
+Usar a cor de destaque do sistema
+Desative primeiro a cor do sistema.
+Tamanho
+Mostrar nomes
+Nomes de layouts e zonas na barra.
+%1 na barra
+Comportamento
+Primeiro uma pequena alça
+A barra abre quando você se aproxima.
+Distância da alça
+Onde a alça aparece.
+Forma, abertura, fechamento, animação
+Forma
+Largura dos layouts
+Todos
+Opacidade
+Abertura
+Distância do topo
+Onde a barra abre.
+Largura ativa
+Parte da borda superior que reage.
+Atraso
+Fechamento
+Distância para fechar
+Até onde a janela pode se afastar.
+Atraso ao fechar
+Suave
+Esmaecer
+Distância de deslize
+Duração da abertura
+Duração do fechamento
+Arrastar para trocar
+Soltar uma janela sobre outra
+Destacar a outra janela
+Comum a todos os recursos.
+Sobreposição no modo Encaixe
+Sobreposição própria
+Desligado: igual ao modo Organização.
+Sobreposição necessária
+Quanto precisa ficar coberto antes de as janelas trocarem.
+Editar atalhos
+Desfazer
+Grudar em
+Outras janelas
+Manter o espaçamento
+Usa o espaçamento de Geral: %1 px.
+Cantos
+Força
+Quão perto uma borda precisa estar para grudar.
+Resistência à sobreposição
+Para uma janela antes que cubra outra.
+Redimensionamento vinculado
+Funciona mesmo com o ímã de janelas desligado.
+Manter as bordas alinhadas
+Sacudir para soltar
+Sacuda o mouse para redimensionar só uma janela.
+Esmaecer as outras janelas
+Pausar o encaixe de janelas do KDE
+Lado
+Curva
+Aplicativos excluídos
+Sem animação
+Classes de janela que o KWin Manager Glide não anima, separadas por vírgulas.

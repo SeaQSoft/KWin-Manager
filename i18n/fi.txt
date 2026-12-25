@@ -122,16 +122,11 @@ Esikatselut
 Näytä esikatselut korostusvärillä
 KDE:llä on omat näytön reunan toiminnot ja oma ikkunoiden kiinnitys. Jos sama ominaisuus on täällä päällä, poista KDE:n oma käytöstä: Järjestelmäasetukset → Ikkunanhallinta → Näytön reunat sekä Ikkunoiden toiminta → Siirtäminen.
 Paina ikkuna näytön reunaa tai kulmaa vasten, niin se täyttää sen osan. Toimii kiinnityspalkin kanssa tai ilman.
-Koko näyttö
-Yläpuolisko
 Pois
 Reunat ja kulmat
 Käytä näytön reunoja
-Kiinnityspalkista riippumaton. Jokaisen reunan voi kytkeä erikseen.
+Kiinnityspalkista riippumaton.
 Yläreuna
-Vasen ja oikea reuna: puolet näytöstä
-Alareuna: alapuolisko
-Kulmat: neljännes näytöstä
 Älykäs täyttö
 Sovita jo kiinnitettyjen ikkunoiden ympärille
 Jos alhaalla on jo ikkuna, yläreuna antaa yläpuoliskon suurentamisen sijaan. Myös puolikkaat ja neljännekset jättävät kiinnitetyt ikkunat näkyviin.
@@ -279,8 +274,6 @@ Sisäänpäin kiertyvä
 Pienennä
 Esikatselu livenä
 Pois päältä
-Yläreuna: koko näyttö
-Yläreuna: yläpuolisko
 Yläreuna: suurenna
 Vedä ikkuna reunaa vasten…
 Vasen reuna: vasen puolisko
@@ -307,28 +300,18 @@ Palkki ja reunat ovat pois päältä – vain tila 2 toimii, eikä tilan pikanä
 Vaihda tilaa
 Ei näppäintä
 Vaihda näppäin
-KSnapUnity – asetuseditori
+KWin Manager – asetuseditori
 Aktiivinen tila
 Kiinnityspalkki ja näytön reunat
 Napsauta tai paina %1 vaihtaaksesi tilaa.
 Vain yksi tila on päällä.
 Kaksi ikkunaa vaihtaa paikkaa: pudota toinen toisen päälle tai näppäimellä.
-KDE:n oma suurennus ja ruudutus reunoilla – ääriviivoineen – on tauolla KSnapUnityn toimiessa, jotta näkyy vain yksi esikatselu. KDE-asetuksesi eivät muutu: kytke tämä pois, poista KSnapUnity käytöstä tai poista se, niin KDE:n oma toiminta palaa.
-Näin ikkunaa vetää vain yksi magneetti. KDE-asetuksesi eivät muutu: kytke tämä pois, poista KSnapUnity käytöstä tai poista se, niin KDE:n kiinnitys palaa.
-Snap Smarter. Work Better.
-K niin kuin KWin · Snap niin kuin fiksumpi kiinnitys · Unity niin kuin kaikki yhdessä järjestelmässä
-Unified
-Kaikki ikkunatoiminnot yhdessä järjestelmässä.
-Natural
-Intuitiivinen, luonteva ikkunoiden käytös.
-Intelligent
-Älykäs järjestely ja tunnistus.
-Kiinnitysasettelut ja automaattinen ruudutus.
-Your Workflow
-Sopii tapaasi työskennellä.
+KDE:n oma suurennus ja ruudutus reunoilla – ääriviivoineen – on tauolla KWin Managerin toimiessa, jotta näkyy vain yksi esikatselu. KDE-asetuksesi eivät muutu: kytke tämä pois, poista KWin Manager käytöstä tai poista se, niin KDE:n oma toiminta palaa.
+Näin ikkunaa vetää vain yksi magneetti. KDE-asetuksesi eivät muutu: kytke tämä pois, poista KWin Manager käytöstä tai poista se, niin KDE:n kiinnitys palaa.
+Kiinnitä fiksummin. Työskentele paremmin.
 Kiinnitys ja automaattinen ruudutus toimivat kahtena tilana – yksi pikanäppäin vaihtaa niiden välillä.
-Tue KSnapUnitya
-Jos pidät KSnapUnitysta, voit tukea sen kehitystä – kiitos!
+Tue KWin Manageria
+Jos pidät KWin Managerista, voit tukea sen kehitystä – kiitos!
 Omat asettelut
 Jokainen Asettelut-sivulla tekemäsi asettelu osaa myös järjestää ikkunoita – se näkyy yllä. Ikkuna 1 saa alueen 1 ja niin edelleen; ylimääräiset jakavat viimeisen alueen. Jos ikkunoita on vähemmän kuin alueita, käytetään asettelua ”Pää ja pino”, jotta aukkoja ei jää.
 Avaa asettelujen rakentaja
@@ -363,9 +346,9 @@ Muita ikkunoita ei ole auki
 Vedä ikkuna toisen päälle vaihtaaksesi ne. Palkille tai näytön reunalle pudotettuna se kelluu vapaasti; ”Anna ikkunan kellua” tuo sen takaisin. Välit tulevat Yleiset-sivulta.
 Kaksi ikkunaa vaihtaa paikkaa – pudota toinen toisen päälle tai käytä näppäimiä.
 Pääkytkin vetämiselle ja näppäimille.
-Vedä ikkuna toisen keskelle – esikatselu näyttää kaksi nuolta – ja päästä irti. Automaattisessa ruudutuksessa riittää mikä tahansa kohta toisen ikkunan päällä.
+Pudota ikkuna toisen päälle, niin ne vaihtavat paikkaa.
 Pääikkunoita: %1
-KSnapUnity: %1
+KWin Manager: %1
 Automaattinen ruudutus päällä
 Automaattinen ruudutus pois
 Avaa asetuseditori
@@ -379,3 +362,177 @@ Vaihda tilaa näppäimellä:
 Näppäimen voit vaihtaa asetuseditorissa. Molemmat tilat tarvitsevat automaattisen ruudutuksen ja palkin tai näytön reunat.
 Pika-asetukset
 Palkin värit:
+Näytä vaihdon esikatselu
+Vedettäessä toisen ikkunan paikka syttyy.
+Kiinnitä näytön kulmiin
+Pois: ikkuna tarttuu vain yhteen näytön reunaan kerrallaan eikä sitä vedetä koskaan kulmaan.
+Käytä KWinin omia ruutuja (kokeellinen)
+KWin siirtää naapurit itse, kun vedät reunaa – samanaikaisesti. Väli on sama näytön reunoilla, ikkunat eivät liu’u. Oma ruutujakosi (Meta+T) palaa, kun ruudutus loppuu. ”Yksi kerrallaan” ja kapeampi yksittäinen ikkuna toimivat vanhaan tapaan.
+Oma herkkyys tilassa 1
+Päätä, kuinka paljon ikkunan pitää peittää toinen. Pois: kuten tilassa 2.
+Päällekkäisyys
+Kuinka paljon toisesta ikkunasta pitää olla peitettynä ennen vaihtoa.
+%1 kelluu nyt.
+Vain tämän kerran
+Aina tälle sovellukselle
+Animoi vaihto
+Molemmat ikkunat liukuvat uusille paikoilleen, samalla tavalla tiloissa 1 ja 2. Kesto on sama kuin automaattisessa ruudutuksessa (0 ms: ei animaatiota).
+Tehnyt SeaQ. Ei yhteydessä KDE:hen.
+%1 korvattiin KWin Managerilla. Asetuksesi siirrettiin.
+Liike
+Animoi ikkunat
+Ikkunat liukuvat ja muuttavat kokoaan pehmeästi, kun ne kiinnittyvät, vaihtavat paikkaa tai järjestyvät.
+KWin Manager Glide ei ole asennettu. Ikkunat liukuvat silti automaattisessa järjestelyssä ja paikanvaihdossa, mutta eivät kiinnittyessä.
+KWin Manager Glide on asennettu mutta pois päältä.
+Ota tehoste käyttöön
+KDE:n oma suurennustehoste hyppää täyskorkeissa ikkunoissa. KWin Manager Glide voi animoida suurentamisen sen sijaan.
+Anna Gliden animoida suurentaminen
+Ikkunanvalitsin
+Kiinnityksen jälkeen vapaa tila näyttää muut ikkunasi. Napsauta yhtä täyttääksesi tilan tai vedä se kulmaan täyttääksesi vain osan.
+Näytä ikkunanvalitsin
+Kiinnityksen jälkeen palkilla tai näytön reunalla.
+Näytä näppäimistökiinnityksen jälkeen
+Myös kun ikkuna kiinnitetään pikanäppäimellä.
+Tauolla, kun automaattinen järjestely asettelee ikkunat: siellä jokaisella ikkunalla on paikkansa.
+Napsauta ikkunaa: se täyttää vapaan tilan. Vedä se ylä- tai alaosaan (leveässä tilassa vasemmalle tai oikealle): se täyttää sen puolikkaan, aina kahdeksasosaan näytöstä asti. Jos jäljellä on yksi ikkuna, se täyttää loput itse; jos useampia, valitsin näkyy uudelleen. Nuolinäppäimet valitsevat, Enter sijoittaa, Esc sulkee. X sulkee ikkunan tavalliseen tapaan.
+Pidä asettaaksesi päälle
+Tila 1: pidä ikkunaa hetki toisen päällä, niin se asetetaan päälle vaihtamisen sijaan.
+Päästä nopeammin irti, niin ikkunat vaihtavat paikkaa.
+Näytä suurentamisen jälkeen
+Valitsin vie toisen puolikkaan. Siinä valittu ikkuna siirtää suurennetun toiselle puolikkaalle.
+Oikea
+Vasen
+Ala
+Täysin tahdissa
+KWin siirtää viereiset ikkunat itse, samassa kuvassa. Toimii kiinnitetyille ikkunoille, kun ulkomarginaali on puolet välistä; muuten naapurit seuraavat kuten ennen.
+Tietoja
+Lisäasetukset
+Jokainen ikkuna saa paikkansa automaattisesti.
+Omat asettelusi
+Ikkuna 1 saa alueen 1 ja niin edelleen; ylimääräiset ikkunat jakavat viimeisen alueen. Kun ikkunoita on vähemmän kuin alueita, käytetään asettelua ”Pää ja pino”, jotta aukkoja ei jää.
+Muokkaa asetteluja
+Pääikkuna
+Pääkoko
+Asettelulle ”Pää ja pino”.
+Pääpuoli
+Asettelusäännöt, yksittäinen ikkuna, kokeellinen
+Yksittäinen ikkuna
+Kokeellinen
+Tauolla
+Päällä
+Yhteinen kaikille ominaisuuksille.
+Ikkunoiden välillä
+Näytön reunaan
+Ikkunat
+Palauta koko, kun ikkuna vedetään pois
+Esikatselut korostusvärillä
+Pois: neutraali kehys.
+Kiinnitä
+Siirrä ja järjestä ikkunoita näppäimistöllä.
+Yleiskatsaus
+Valitse, miten ikkunasi järjestetään.
+Sinä sijoitat ikkunat. Ne kiinnittyvät paikalleen.
+Ikkunat järjestyvät itse.
+Järjestely on pois päältä. Ota se käyttöön käyttääksesi molempia tiloja.
+Kiinnityspalkki ja näytön reunat ovat pois päältä. Ota yksi käyttöön käyttääksesi molempia tiloja.
+Muuta…
+Ota ominaisuus käyttöön tai pois sen sivun yläreunasta.
+Vedä ikkuna ylös ja valitse paikka.
+Paina ikkuna reunaa tai kulmaa vasten.
+Täytä kiinnityksen jälkeen vapaa tila muilla ikkunoillasi.
+Ikkunat tarttuvat toisiinsa ja näyttöön.
+Kaksi ikkunaa vaihtaa paikkaa.
+%1 on pois päältä. Ota se käyttöön muuttaaksesi näitä asetuksia.
+Tauolla Kiinnitys-tilassa.
+Tauolla Järjestely-tilassa.
+Ota käyttöön
+Vaihda Järjestelyyn
+Vaihda Kiinnitykseen
+Kiinnityspalkki
+Näytön reunat
+Molemmat tilat
+Ikkunamagneetti
+Vaihda ikkunoiden paikkaa
+Asetukset
+%1 palautettu
+Oletukset palautettu
+Palauta oletukset
+Paina ikkuna reunaa tai kulmaa vasten sijoittaaksesi sen.
+Sovita ikkunoiden ympärille
+Pidä laajentaaksesi
+Näytä, mihin ikkuna päätyy
+Keskeytä KDE:n näytön reunat
+Estää kaksinkertaiset reaktiot. KDE-asetuksesi pysyvät ennallaan.
+Etäisyys, viive, kulman koko
+Reunaetäisyys
+Reunaviive
+Kuinka kauan painaa, ennen kuin se reagoi.
+Palauta %1
+Hae
+Ei tuloksia
+Kokeile näytöllä
+Ulkoasu
+Tyyli
+Käytä järjestelmän korostusväriä
+Poista ensin järjestelmän väri käytöstä.
+Koko
+Näytä nimet
+Asettelujen ja alueiden nimet palkissa.
+%1 palkissa
+Toiminta
+Ensin pieni kahva
+Palkki aukeaa, kun tulet lähemmäs.
+Kahvan etäisyys
+Missä kahva näkyy.
+Muoto, avaus, sulkeminen, animaatio
+Muoto
+Asettelun leveys
+Kaikki
+Peittävyys
+Avaus
+Etäisyys yläreunasta
+Missä palkki aukeaa.
+Aktiivinen leveys
+Yläreunan osa, joka reagoi.
+Viive
+Sulkeminen
+Sulkemisetäisyys
+Kuinka kauas ikkuna saa siirtyä.
+Sulkemisviive
+Pehmeä
+Häivytys
+Liukumismatka
+Avautumisaika
+Sulkeutumisaika
+Vedä vaihtaaksesi
+Pudota ikkuna toisen päälle
+Korosta toinen ikkuna
+Yhteinen kaikille ominaisuuksille.
+Päällekkäisyys Kiinnitys-tilassa
+Oma päällekkäisyys
+Pois: sama kuin Järjestely-tilassa.
+Vaadittu päällekkäisyys
+Kuinka paljon täytyy peittyä, ennen kuin ikkunat vaihtavat.
+Muokkaa pikanäppäimiä
+Kumoa
+Tartu
+Muihin ikkunoihin
+Säilytä ikkunaväli
+Käyttää väliä Yleisistä: %1 px.
+Kulmat
+Voimakkuus
+Kuinka lähellä reunan täytyy olla tarttuakseen.
+Päällekkäisyyden vastus
+Pysäyttää ikkunan ennen kuin se peittää toisen.
+Linkitetty koonmuutos
+Toimii myös, kun ikkunamagneetti on pois päältä.
+Pidä reunat linjassa
+Ravista irrottaaksesi
+Ravista hiirtä muuttaaksesi vain yhden ikkunan kokoa.
+Himmennä muut ikkunat
+Keskeytä KDE:n ikkunoiden kiinnitys
+Puoli
+Käyrä
+Pois jätetyt sovellukset
+Ei animointia
+Ikkunaluokat, joihin KWin Manager Glide ei koske, pilkuilla erotettuina.

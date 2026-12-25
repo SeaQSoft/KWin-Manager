@@ -122,16 +122,11 @@ Vistes prèvies
 Mostra les vistes prèvies amb el color d’èmfasi
 El KDE té les seves pròpies accions de vora de pantalla i el seu propi ajust de finestres. Si la mateixa funció és activa aquí, desactiveu la del KDE: Arranjament del sistema → Gestió de finestres → Vores de la pantalla, i Comportament de les finestres → Moviment.
 Empenyeu una finestra contra una vora o un cantó de la pantalla i n’omplirà aquesta part. Funciona amb la barra d’ajust o sense.
-Pantalla completa
-Meitat superior
 Desactivat
 Vores i cantons
 Usa les vores de la pantalla
-Independent de la barra d’ajust. Cada vora s’activa per separat.
+Independent de la barra d’ajust.
 Vora superior
-Vores esquerra i dreta: mitja pantalla
-Vora inferior: meitat inferior
-Cantons: un quart de la pantalla
 Ompliment intel·ligent
 Adapta’t a les finestres ja ajustades
 Si ja hi ha una finestra a baix, la vora superior dona la meitat superior en lloc de maximitzar. Les meitats i els quarts també deixen lliures les finestres ajustades.
@@ -279,8 +274,6 @@ Espiral interior
 Minimitza
 Previsualització en directe
 Desactivat
-Vora superior: pantalla completa
-Vora superior: meitat superior
 Vora superior: maximitza
 Arrossega una finestra cap a una vora…
 Vora esquerra: meitat esquerra
@@ -307,28 +300,18 @@ La barra i les vores estan desactivades – només funciona el mode 2 i la drece
 Canvia el mode
 Sense tecla
 Canvia la tecla
-KSnapUnity – Editor de configuració
+KWin Manager – Editor de configuració
 Mode actiu
 Barra d’ajust i vores de la pantalla
 Fes clic o prem %1 per canviar el mode.
 Només hi ha un mode activat.
 Dues finestres intercanvien el lloc: deixa’n anar una sobre l’altra, o amb tecla.
-El maximitzar i el mosaic propis de KDE a les vores – amb el seu contorn – es posen en pausa mentre funciona KSnapUnity, perquè només hi hagi una previsualització. La configuració de KDE no canvia: desactiva això, desactiva o elimina KSnapUnity i el comportament de KDE torna.
-Així només un imant estira la finestra. La configuració de KDE no canvia: desactiva això, desactiva o elimina KSnapUnity i l’ajust de KDE torna.
-Snap Smarter. Work Better.
-K de KWin · Snap d’ajust més intel·ligent · Unity de tot en un sol sistema
-Unified
-Totes les funcions de finestres en un sol sistema.
-Natural
-Comportament intuïtiu i natural de les finestres.
-Intelligent
-Disposició i detecció intel·ligents.
-Disposicions d’ajust i mosaic automàtic.
-Your Workflow
-S’adapta a la teva manera de treballar.
+El maximitzar i el mosaic propis de KDE a les vores – amb el seu contorn – es posen en pausa mentre funciona KWin Manager, perquè només hi hagi una previsualització. La configuració de KDE no canvia: desactiva això, desactiva o elimina KWin Manager i el comportament de KDE torna.
+Així només un imant estira la finestra. La configuració de KDE no canvia: desactiva això, desactiva o elimina KWin Manager i l’ajust de KDE torna.
+Encaixa millor. Treballa millor.
 L’ajust i el mosaic automàtic funcionen com a dos modes – una drecera canvia entre ells.
-Dona suport a KSnapUnity
-Si t’agrada KSnapUnity, pots donar suport al seu desenvolupament – gràcies!
+Dona suport a KWin Manager
+Si t’agrada KWin Manager, pots donar suport al seu desenvolupament – gràcies!
 Disposicions pròpies
 Cada disposició que creïs a la pàgina Disposicions també pot ordenar finestres – apareix a dalt. La finestra 1 ocupa la zona 1 i així successivament; les finestres de més comparteixen l’última zona. Amb menys finestres que zones s’usa «Principal i pila», perquè no quedin forats.
 Obre el constructor de disposicions
@@ -363,9 +346,9 @@ No hi ha cap altra finestra oberta
 Arrossega una finestra sobre una altra per intercanviar-les. Si la deixes a la barra o a una vora, flota lliurement; «Deixa surar la finestra» la torna. Els espais venen de la pàgina General.
 Dues finestres intercanvien el lloc – deixa’n anar una sobre l’altra o usa les tecles.
 Interruptor principal per arrossegar i les tecles.
-Arrossega una finestra sobre el centre d’una altra – la previsualització mostra dues fletxes – i deixa-la anar. Amb el mosaic automàtic n’hi ha prou amb qualsevol punt de l’altra finestra.
+Deixeu anar una finestra damunt d’una altra i les dues intercanvien el lloc.
 Finestres principals: %1
-KSnapUnity: %1
+KWin Manager: %1
 Mosaic automàtic activat
 Mosaic automàtic desactivat
 Obre l’editor de configuració
@@ -379,3 +362,177 @@ Canvia el mode amb:
 La tecla es canvia a l’editor de configuració. Tots dos modes necessiten el mosaic automàtic i la barra o les vores de la pantalla.
 Configuració ràpida
 Colors de la barra:
+Previsualització de l’intercanvi
+En arrossegar, s’il·lumina el lloc de l’altra finestra.
+Ajusta a les cantonades de la pantalla
+Desactivat: una finestra només s’enganxa a una vora de la pantalla alhora i mai no s’estira cap a una cantonada.
+Utilitza els mosaics propis del KWin (experimental)
+El KWin mou les veïnes ell mateix quan arrossegueu una vora, alhora. L’espai és igual a les vores de la pantalla i les finestres no llisquen. La vostra disposició de mosaics (Meta+T) torna quan s’atura el mosaic. «Una cada vegada» i una sola finestra més estreta continuen com abans.
+Sensibilitat pròpia en el mode 1
+Decidiu fins a quin punt una finestra ha de cobrir l’altra. Desactivat: igual que el mode 2.
+Superposició
+Quant de l’altra finestra s’ha de cobrir abans d’intercanviar-les.
+Ara %1 flota.
+Només aquesta vegada
+Sempre per a aquesta aplicació
+Anima l’intercanvi
+Les dues finestres llisquen al seu nou lloc, igual en el mode 1 i en el mode 2. La durada és la del mosaic automàtic (0 ms: sense animació).
+Fet per SeaQ. Sense relació amb KDE.
+%1 s'ha substituït per KWin Manager. S'han conservat els vostres paràmetres.
+Moviment
+Anima les finestres
+Les finestres llisquen i canvien de mida suaument en encaixar, intercanviar o ordenar-se.
+KWin Manager Glide no està instal·lat. Les finestres continuen lliscant en el mosaic automàtic i en intercanviar-se, però no en encaixar.
+KWin Manager Glide està instal·lat però desactivat.
+Activa l'efecte
+L'efecte de maximitzar de KDE salta amb finestres d'alçada completa. KWin Manager Glide pot animar la maximització en lloc seu.
+Deixa que Glide animi la maximització
+Selector de finestres
+Després d'encaixar, l'espai lliure mostra les altres finestres. Feu-ne clic a una per omplir-lo o arrossegueu-la a un cantó per omplir-ne només una part.
+Mostra el selector de finestres
+Després d'encaixar amb la barra o una vora de la pantalla.
+Mostra després d'encaixar amb el teclat
+També quan una finestra s'encaixa amb una drecera de teclat.
+En pausa mentre el mosaic automàtic ordena les finestres: allà cada finestra té el seu lloc.
+Feu clic a una finestra: omple l'espai lliure. Arrossegueu-la a la part de dalt o de baix (esquerra o dreta en un espai ample): omple aquella meitat, fins a un vuitè de la pantalla. Si en queda una, omple la resta sola; si en queden més, el selector torna a aparèixer. Les fletxes trien, Retorn col·loca, Esc tanca. La X tanca una finestra normalment.
+Mantén per superposar
+Mode 1: manteniu una finestra un moment sobre una altra i es posa a sobre en lloc d'intercanviar-se.
+Deixeu-la anar més de pressa i les finestres s'intercanvien.
+Mostra després de maximitzar
+El selector ocupa una meitat. Una finestra triada allà envia la maximitzada a l'altra meitat.
+Dreta
+Esquerra
+A baix
+Totalment sincronitzat
+El mateix KWin mou les finestres veïnes, en el mateix fotograma. Funciona amb finestres encaixades quan el marge exterior és la meitat de l'espai; si no, les veïnes segueixen com abans.
+Quant a
+Avançat
+Cada finestra rep el seu lloc automàticament.
+Les vostres disposicions
+La finestra 1 rep la zona 1 i així successivament; les finestres de més comparteixen l'última zona. Amb menys finestres que zones s'usa «Principal i pila», perquè no quedin forats.
+Edita les disposicions
+Finestra principal
+Mida principal
+Per a «Principal i pila».
+Costat principal
+Regles de disposició, finestra única, experimental
+Finestra única
+Experimental
+En pausa
+Actiu
+Comú a totes les funcions.
+Entre finestres
+Fins a la vora de la pantalla
+Finestres
+Restaura la mida en apartar-la
+Previsualitzacions en color d'accent
+Desactivat: marc neutre.
+Encaixa
+Moveu i ordeneu finestres amb el teclat.
+Resum
+Trieu com s'ordenen les finestres.
+Vosaltres col·loqueu les finestres. S'encaixen al seu lloc.
+Les finestres s'ordenen soles.
+El mosaic està desactivat. Activeu-lo per usar els dos modes.
+La barra d'encaix i les vores de pantalla estan desactivades. Activeu-ne una per usar els dos modes.
+Canvia…
+Activeu o desactiveu una funció a dalt de la seva pàgina.
+Arrossegueu una finestra cap amunt i trieu un lloc.
+Empenyeu una finestra contra una vora o un cantó.
+Després d'encaixar, ompliu l'espai lliure amb les altres finestres.
+Les finestres s'enganxen entre elles i a la pantalla.
+Dues finestres intercanvien el lloc.
+%1 està desactivat. Activeu-lo per canviar aquests paràmetres.
+En pausa en el mode Encaix.
+En pausa en el mode Mosaic.
+Activa
+Canvia a Mosaic
+Canvia a Encaix
+Barra d’ajust
+Vores de la pantalla
+Tots dos modes
+Imant de finestres
+Intercanvia les finestres
+Configuració
+%1 restablert
+Valors per defecte restaurats
+Valors per defecte
+Empenyeu una finestra contra una vora o un cantó per col·locar-la.
+Ajusta al voltant de les finestres
+Mantén per ampliar
+Mostra on queda la finestra
+Pausa les vores de pantalla de KDE
+Evita reaccions dobles. Els paràmetres de KDE no canvien.
+Distància, retard, mida dels cantons
+Distància a la vora
+Retard a la vora
+Quanta estona cal empènyer abans que reaccioni.
+Restableix %1
+Cerca
+Cap resultat
+Prova a la pantalla
+Aspecte
+Estil
+Usa el color d'accent del sistema
+Desactiveu primer el color del sistema.
+Mida
+Mostra els noms
+Noms de disposicions i zones a la barra.
+%1 a la barra
+Comportament
+Primer una nansa petita
+La barra s'obre quan us hi apropeu.
+Distància de la nansa
+On apareix la nansa.
+Forma, obertura, tancament, animació
+Forma
+Amplada de les disposicions
+Totes
+Opacitat
+Obertura
+Distància des de dalt
+On s'obre la barra.
+Amplada activa
+Part de la vora superior que reacciona.
+Retard
+Tancament
+Distància per tancar
+Fins on es pot allunyar la finestra.
+Retard en tancar
+Suau
+Esvaïment
+Distància de lliscament
+Durada d'obertura
+Durada de tancament
+Arrossega per intercanviar
+Deixar una finestra sobre una altra
+Ressalta l'altra finestra
+Comú a totes les funcions.
+Solapament en el mode Encaix
+Solapament propi
+Desactivat: com en el mode Mosaic.
+Solapament necessari
+Quant ha de quedar cobert abans que les finestres s'intercanviïn.
+Edita les dreceres
+Desfés
+Enganxa a
+Altres finestres
+Mantén l'espai entre finestres
+Usa l'espai de General: %1 px.
+Cantons
+Força
+Com d'a prop ha d'estar una vora per enganxar-se.
+Resistència al solapament
+Atura una finestra abans que en tapi una altra.
+Canvi de mida enllaçat
+Funciona encara que l'imant de finestres estigui desactivat.
+Mantén les vores alineades
+Sacseja per deixar anar
+Sacsegeu el ratolí per canviar la mida d'una sola finestra.
+Esvaeix les altres finestres
+Pausa l'encaix de finestres de KDE
+Costat
+Corba
+Aplicacions excloses
+Sense animació
+Classes de finestra que KWin Manager Glide no anima, separades per comes.

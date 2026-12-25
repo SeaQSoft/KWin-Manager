@@ -122,16 +122,11 @@ Forskoðanir
 Sýna forskoðanir í áherslulitnum
 KDE hefur sínar eigin skjábrúnaaðgerðir og sína eigin gluggafestingu. Ef sami eiginleiki er virkur hér, slökktu á KDE-útgáfunni: Kerfisstillingar → Gluggastjórnun → Skjábrúnir, og Hegðun glugga → Færsla.
 Ýttu glugga að brún eða horni skjásins og hann fyllir þann hluta. Virkar með eða án festistikunnar.
-Heilskjár
-Efri helmingur
 Af
 Brúnir og horn
 Nota skjábrúnir
-Óháð festistikunni. Hverja brún má kveikja á sér.
+Óháð festistikunni.
 Efri brún
-Vinstri og hægri brún: hálfur skjár
-Neðri brún: neðri helmingur
-Horn: fjórðungur skjásins
 Snjöll fylling
 Laga sig að gluggum sem þegar eru festir
 Ef gluggi er þegar neðst gefur efri brúnin efri helminginn í stað þess að hámarka. Helmingar og fjórðungar skilja festa glugga líka eftir lausa.
@@ -279,8 +274,6 @@ Spírall inn á við
 Lágmarka
 Bein forskoðun
 Slökkt
-Efri brún: allur skjárinn
-Efri brún: efri helmingur
 Efri brún: hámarka
 Dragðu glugga að brún…
 Vinstri brún: vinstri helmingur
@@ -307,28 +300,18 @@ Slökkt er á festistiku og brúnum – aðeins hamur 2 keyrir og hamflýtilykil
 Skipta um ham
 Enginn lykill
 Breyta lykli
-KSnapUnity – Stillingaritill
+KWin Manager – Stillingaritill
 Virkur hamur
 Festistika og skjábrúnir
 Smelltu eða ýttu á %1 til að skipta um ham.
 Aðeins einn hamur er virkur.
 Tveir gluggar skipta um stað: slepptu öðrum á hinn, eða með lykli.
-Eigin hámörkun og flísalögn KDE við brúnirnar – með útlínu – gerir hlé meðan KSnapUnity keyrir, svo aðeins ein forskoðun birtist. KDE-stillingarnar breytast ekki: slökktu á þessu, gerðu KSnapUnity óvirkt eða fjarlægðu það og hegðun KDE kemur aftur.
-Þannig togar aðeins einn segull í glugga. KDE-stillingarnar breytast ekki: slökktu á þessu, gerðu KSnapUnity óvirkt eða fjarlægðu það og festing KDE kemur aftur.
-Snap Smarter. Work Better.
-K fyrir KWin · Snap fyrir snjallari festingu · Unity fyrir allt í einu kerfi
-Unified
-Allir gluggaeiginleikar í einu kerfi.
-Natural
-Eðlileg, innsæ hegðun glugga.
-Intelligent
-Snjöll röðun og greining.
-Festiuppsetningar og sjálfvirk flísalögn.
-Your Workflow
-Lagar sig að vinnulagi þínu.
+Eigin hámörkun og flísalögn KDE við brúnirnar – með útlínu – gerir hlé meðan KWin Manager keyrir, svo aðeins ein forskoðun birtist. KDE-stillingarnar breytast ekki: slökktu á þessu, gerðu KWin Manager óvirkt eða fjarlægðu það og hegðun KDE kemur aftur.
+Þannig togar aðeins einn segull í glugga. KDE-stillingarnar breytast ekki: slökktu á þessu, gerðu KWin Manager óvirkt eða fjarlægðu það og festing KDE kemur aftur.
+Festu snjallar. Vinndu betur.
 Festing og sjálfvirk flísalögn keyra sem tveir hamir – einn flýtilykill skiptir á milli.
-Styddu KSnapUnity
-Ef þér líkar KSnapUnity geturðu stutt þróunina – takk!
+Styddu KWin Manager
+Ef þér líkar KWin Manager geturðu stutt þróunina – takk!
 Eigin uppsetningar
 Hver uppsetning sem þú býrð til á síðunni Uppsetningar getur líka raðað gluggum – hún birtist að ofan. Gluggi 1 fær svæði 1 og svo framvegis; fleiri gluggar deila síðasta svæðinu. Með færri gluggum en svæðum er „Aðal og stafli“ notað svo engin göt verði.
 Opna uppsetningasmiðinn
@@ -363,9 +346,9 @@ Enginn annar gluggi opinn
 Dragðu glugga á annan til að víxla þeim. Sé honum sleppt á festistikuna eða skjábrún flýtur hann frjáls; „Láta gluggann svífa“ sækir hann aftur. Bilin koma af síðunni Almennt.
 Tveir gluggar skipta um stað – slepptu öðrum á hinn eða notaðu lyklana.
 Aðalrofi fyrir drátt og lyklana.
-Dragðu glugga yfir miðju annars – forskoðunin sýnir tvær örvar – og slepptu. Með sjálfvirkri flísalögn dugar hvar sem er yfir hinum glugganum.
+Slepptu glugga yfir öðrum og þeir tveir skipta um stað.
 Aðalgluggar: %1
-KSnapUnity: %1
+KWin Manager: %1
 Sjálfvirk flísalögn á
 Sjálfvirk flísalögn af
 Opna stillingaritilinn
@@ -379,3 +362,177 @@ Skipta um ham með:
 Lyklinum breytirðu í stillingaritlinum. Báðir hamir þurfa sjálfvirka flísalögn og festistiku eða skjábrúnir.
 Flýtistillingar
 Litir festistikunnar:
+Forskoðun við víxlun
+Á meðan dregið er lýsist staður hins gluggans upp.
+Festa í horn skjásins
+Slökkt: gluggi festist aðeins við eina skjábrún í einu og er aldrei dreginn inn í horn.
+Nota eigin flísar KWin (tilraun)
+KWin færir nágrannana sjálft þegar þú dregur brún – samtímis. Bilið er jafnt við skjábrúnirnar, gluggar renna ekki. Þín eigin flísauppsetning (Meta+T) kemur aftur þegar flísalögn lýkur. „Einn í einu“ og mjórri stakur gluggi halda gömlu aðferðinni.
+Eigið næmi í ham 1
+Ákveddu hversu mikið gluggi þarf að hylja hinn. Slökkt: eins og í ham 2.
+Skörun
+Svona mikið af hinum glugganum þarf að vera hulið áður en víxlað er.
+%1 flýtur núna.
+Aðeins í þetta sinn
+Alltaf fyrir þetta forrit
+Hreyfimynd við víxlun
+Báðir gluggar renna á nýja staðinn, eins í ham 1 og ham 2. Tíminn er sá sami og við sjálfvirka flísalögn (0 ms: engin hreyfing).
+Gert af SeaQ. Ekki tengt KDE.
+%1 var skipt út fyrir KWin Manager. Stillingarnar þínar voru teknar yfir.
+Hreyfing
+Hreyfa glugga
+Gluggar renna og breyta stærð mjúklega þegar þeir festast, skipta um stað eða raðast.
+KWin Manager Glide er ekki uppsett. Gluggar renna samt í sjálfvirkri röðun og við skipti, en ekki þegar þeir festast.
+KWin Manager Glide er uppsett en slökkt á því.
+Kveikja á áhrifum
+Eigin hámörkunaráhrif KDE hoppa með glugga í fullri hæð. KWin Manager Glide getur hreyft hámörkunina í staðinn.
+Láta Glide hreyfa hámörkun
+Gluggaval
+Eftir festingu sýnir lausa svæðið hina gluggana þína. Smelltu á einn til að fylla svæðið, eða dragðu hann í horn til að fylla bara hluta.
+Sýna gluggaval
+Eftir festingu með stikunni eða skjábrún.
+Sýna eftir festingu með lyklaborði
+Líka þegar gluggi er festur með flýtilykli.
+Í bið meðan sjálfvirk röðun raðar gluggunum: þar hefur hver gluggi sinn stað.
+Smelltu á glugga: hann fyllir lausa svæðið. Dragðu hann í efri eða neðri hlutann (vinstri eða hægri á breiðu svæði): hann fyllir þann helming, niður í áttunda hluta skjásins. Ef einn gluggi er eftir fyllir hann restina sjálfur; ef fleiri eru eftir birtist valið aftur. Örvalyklar velja, Enter setur, Esc lokar. X lokar glugga á venjulegan hátt.
+Halda til að leggja yfir
+Hamur 1: haltu glugga augnablik yfir öðrum og hann er lagður ofan á í stað þess að skipta.
+Slepptu fyrr og gluggarnir skipta um stað.
+Sýna eftir hámörkun
+Valið tekur annan helminginn. Gluggi sem valinn er þar sendir hámarkaða gluggann í hinn helminginn.
+Hægri
+Vinstri
+Neðst
+Alveg samstillt
+KWin færir sjálft aðliggjandi glugga, í sama ramma. Virkar fyrir festa glugga þegar ytri spássía er helmingur bilsins; annars fylgja nágrannarnir eins og áður.
+Um
+Ítarlegt
+Hver gluggi fær sinn stað sjálfkrafa.
+Þínar uppsetningar
+Gluggi 1 fær svæði 1 og svo framvegis; fleiri gluggar deila síðasta svæðinu. Með færri gluggum en svæðum er „Aðal og stafli“ notað svo engin göt myndist.
+Breyta uppsetningum
+Aðalgluggi
+Aðalstærð
+Fyrir „Aðal og stafli“.
+Aðalhlið
+Uppsetningarreglur, stakur gluggi, tilraun
+Stakur gluggi
+Tilraun
+Í bið
+Kveikt
+Sameiginlegt öllum eiginleikum.
+Milli glugga
+Að skjábrún
+Gluggar
+Endurheimta stærð þegar dregið er burt
+Forskoðanir í áherslulit
+Slökkt: hlutlaus rammi.
+Festa
+Færa og raða gluggum með lyklaborðinu.
+Yfirlit
+Veldu hvernig gluggunum þínum er raðað.
+Þú setur gluggana. Þeir festast á sinn stað.
+Gluggarnir raða sér sjálfir.
+Slökkt er á röðun. Kveiktu á henni til að nota báða hamina.
+Slökkt er á festistikunni og skjábrúnum. Kveiktu á öðru hvoru til að nota báða hamina.
+Breyta…
+Kveiktu eða slökktu á eiginleika efst á síðu hans.
+Dragðu glugga upp og veldu stað.
+Ýttu glugga að brún eða horni.
+Fylltu eftir festingu lausa svæðið með hinum gluggunum.
+Gluggar loða hver við annan og við skjáinn.
+Tveir gluggar skipta um stað.
+Slökkt er á %1. Kveiktu á því til að breyta þessum stillingum.
+Í bið í hamnum Festing.
+Í bið í hamnum Röðun.
+Kveikja
+Skipta yfir í Röðun
+Skipta yfir í Festingu
+Festistika
+Skjábrúnir
+Báðir hamir
+Gluggasegull
+Víxla gluggum
+Uppsetning
+%1 endurstillt
+Sjálfgefin gildi endurheimt
+Sjálfgefin gildi
+Ýttu glugga að brún eða horni til að staðsetja hann.
+Laga sig að gluggum
+Halda til að stækka
+Sýna hvar glugginn lendir
+Gera hlé á skjábrúnum KDE
+Kemur í veg fyrir tvöföld viðbrögð. KDE-stillingarnar þínar haldast óbreyttar.
+Fjarlægð, töf, hornastærð
+Fjarlægð að brún
+Töf við brún
+Hve lengi á að ýta áður en það bregst við.
+Endurstilla %1
+Leita
+Engar niðurstöður
+Prófa á skjánum
+Útlit
+Stíll
+Nota áherslulit kerfisins
+Slökktu fyrst á kerfislitnum.
+Stærð
+Sýna heiti
+Heiti uppsetninga og svæða í stikunni.
+%1 í stikunni
+Hegðun
+Fyrst lítið handfang
+Stikan opnast þegar þú nálgast.
+Fjarlægð handfangs
+Hvar handfangið birtist.
+Lögun, opnun, lokun, hreyfimynd
+Lögun
+Breidd uppsetninga
+Allar
+Ógegnsæi
+Opnun
+Fjarlægð frá toppi
+Hvar stikan opnast.
+Virk breidd
+Sá hluti efri brúnar sem bregst við.
+Töf
+Lokun
+Fjarlægð til lokunar
+Hve langt glugginn má fara burt.
+Töf við lokun
+Mjúkt
+Dofna
+Rennifjarlægð
+Opnunartími
+Lokunartími
+Draga til að skipta
+Sleppa glugga á annan
+Auðkenna hinn gluggann
+Sameiginlegt öllum eiginleikum.
+Skörun í hamnum Festing
+Eigin skörun
+Slökkt: eins og í hamnum Röðun.
+Nauðsynleg skörun
+Hve mikið þarf að hylja áður en gluggarnir skipta.
+Breyta flýtilyklum
+Afturkalla
+Loða við
+Aðra glugga
+Halda bili milli glugga
+Notar bilið úr Almennt: %1 px.
+Horn
+Styrkur
+Hve nálægt brún þarf að vera til að loða.
+Viðnám gegn skörun
+Stöðvar glugga áður en hann hylur annan.
+Tengd stærðarbreyting
+Virkar líka þegar slökkt er á gluggasegli.
+Halda brúnum í línu
+Hrista til að losa
+Hristu músina til að breyta stærð aðeins eins glugga.
+Dekkja aðra glugga
+Gera hlé á gluggafestingu KDE
+Hlið
+Ferill
+Undanskilin forrit
+Engin hreyfing
+Gluggaflokkar sem KWin Manager Glide lætur í friði, aðskildir með kommum.

@@ -122,16 +122,11 @@ Pratonton
 Tunjukkan pratonton dalam warna aksen
 KDE ada tindakan tepi skrin sendiri dan pelekapan tetingkap sendiri. Jika ciri yang sama hidup di sini, matikan ciri KDE: Tetapan Sistem → Pengurusan Tetingkap → Tepi Skrin, dan Kelakuan Tetingkap → Pergerakan.
 Tolak tetingkap ke tepi atau penjuru skrin dan ia mengisi bahagian itu. Berfungsi dengan atau tanpa bar lekap.
-Skrin penuh
-Separuh atas
 Mati
 Tepi dan penjuru
 Guna tepi skrin
-Bebas daripada bar lekap. Setiap tepi boleh dihidupkan sendiri.
+Bebas daripada bar lekap.
 Tepi atas
-Tepi kiri dan kanan: separuh skrin
-Tepi bawah: separuh bawah
-Penjuru: suku skrin
 Isian pintar
 Sesuaikan dengan tetingkap yang sudah dilekap
 Jika sudah ada tetingkap di bawah, tepi atas memberi separuh atas dan bukan memaksimumkan. Separuh dan suku juga membiarkan tetingkap yang dilekap kekal kelihatan.
@@ -279,8 +274,6 @@ Lingkaran ke dalam
 Minimumkan
 Pratonton langsung
 Dimatikan
-Tepi atas: skrin penuh
-Tepi atas: separuh atas
 Tepi atas: maksimumkan
 Seret tetingkap ke tepi…
 Tepi kiri: separuh kiri
@@ -307,28 +300,18 @@ Bar lekap dan tepi skrin dimatikan – hanya mod 2 berjalan dan pintasan mod tid
 Tukar mod
 Tiada kekunci
 Tukar kekunci
-KSnapUnity – Penyunting tetapan
+KWin Manager – Penyunting tetapan
 Mod aktif
 Bar lekap dan tepi skrin
 Klik atau tekan %1 untuk menukar mod.
 Hanya satu mod dihidupkan.
 Dua tetingkap bertukar tempat: jatuhkan satu ke atas yang lain, atau dengan kekunci.
-Pemaksimuman dan tata ubin KDE sendiri di tepi skrin – dengan garis luarnya – dijeda semasa KSnapUnity berjalan, supaya hanya satu pratonton muncul. Tetapan KDE anda tidak berubah: matikan ini, nyahdayakan atau buang KSnapUnity dan tingkah laku KDE kembali.
-Jadi hanya satu magnet menarik tetingkap. Tetapan KDE anda tidak berubah: matikan ini, nyahdayakan atau buang KSnapUnity dan lekapan KDE kembali.
-Snap Smarter. Work Better.
-K untuk KWin · Snap untuk lekapan lebih bijak · Unity untuk semuanya dalam satu sistem
-Unified
-Semua ciri tetingkap dalam satu sistem.
-Natural
-Tingkah laku tetingkap yang intuitif dan semula jadi.
-Intelligent
-Penyusunan dan pengesanan pintar.
-Susun atur lekap dan tata ubin otomatis.
-Your Workflow
-Sesuai dengan cara anda bekerja.
+Pemaksimuman dan tata ubin KDE sendiri di tepi skrin – dengan garis luarnya – dijeda semasa KWin Manager berjalan, supaya hanya satu pratonton muncul. Tetapan KDE anda tidak berubah: matikan ini, nyahdayakan atau buang KWin Manager dan tingkah laku KDE kembali.
+Jadi hanya satu magnet menarik tetingkap. Tetapan KDE anda tidak berubah: matikan ini, nyahdayakan atau buang KWin Manager dan lekapan KDE kembali.
+Lekat lebih bijak. Bekerja lebih baik.
 Lekapan dan tata ubin otomatis berjalan sebagai dua mod – satu pintasan menukar antara keduanya.
-Sokong KSnapUnity
-Jika anda suka KSnapUnity, anda boleh menyokong pembangunannya – terima kasih!
+Sokong KWin Manager
+Jika anda suka KWin Manager, anda boleh menyokong pembangunannya – terima kasih!
 Susun atur sendiri
 Setiap susun atur yang anda bina di halaman Susun atur juga boleh menyusun tetingkap – ia muncul di atas. Tetingkap 1 mendapat zon 1 dan seterusnya; tetingkap tambahan berkongsi zon terakhir. Jika tetingkap kurang daripada zon, „Utama dan tumpukan“ digunakan supaya tiada lubang.
 Buka pembina susun atur
@@ -363,9 +346,9 @@ Tiada tetingkap lain yang terbuka
 Seret tetingkap ke atas yang lain untuk menukarnya. Jika dilepaskan pada bar atau tepi skrin, ia terapung bebas; „Biarkan tetingkap melayang“ mengembalikannya. Jarak datang dari halaman Umum.
 Dua tetingkap bertukar tempat – jatuhkan satu ke atas yang lain atau guna kekunci.
 Suis utama untuk seretan dan kekunci.
-Seret tetingkap ke atas tengah tetingkap lain – pratonton menunjukkan dua anak panah – dan lepaskan. Dengan tata ubin otomatis, di mana-mana atas tetingkap lain sudah memadai.
+Lepaskan tetingkap di atas tetingkap lain dan kedua-duanya bertukar tempat.
 Tetingkap utama: %1
-KSnapUnity: %1
+KWin Manager: %1
 Tata ubin otomatis hidup
 Tata ubin otomatis mati
 Buka penyunting tetapan
@@ -379,3 +362,177 @@ Tukar mod dengan:
 Kekunci ditukar dalam penyunting tetapan. Kedua-dua mod memerlukan tata ubin otomatis dan bar lekap atau tepi skrin.
 Tetapan pantas
 Warna bar lekap:
+Pratonton pertukaran
+Semasa menyeret, tempat tetingkap lain menyala.
+Lekat ke sudut skrin
+Mati: tetingkap hanya melekat pada satu tepi skrin pada satu masa dan tidak pernah ditarik ke sudut.
+Guna jubin KWin sendiri (eksperimen)
+KWin menggerakkan jiran sendiri apabila anda menyeret tepi – serentak. Jaraknya sama di tepi skrin, tetingkap tidak meluncur. Susun atur jubin anda sendiri (Meta+T) kembali apabila penyusunan berhenti. “Satu per satu” dan satu tetingkap yang lebih sempit kekal dengan cara lama.
+Kepekaan sendiri dalam mod 1
+Tentukan sejauh mana tetingkap mesti menutup yang lain. Mati: sama seperti mod 2.
+Pertindihan
+Berapa banyak tetingkap lain mesti ditutup sebelum ditukar.
+%1 kini terapung.
+Kali ini sahaja
+Sentiasa untuk aplikasi ini
+Animasikan pertukaran
+Kedua-dua tetingkap meluncur ke tempat baharu, sama dalam mod 1 dan mod 2. Tempohnya sama seperti penyusunan automatik (0 ms: tiada animasi).
+Dibuat oleh SeaQ. Tiada kaitan dengan KDE.
+%1 telah digantikan oleh KWin Manager. Tetapan anda telah diambil alih.
+Gerakan
+Animasikan tetingkap
+Tetingkap meluncur dan bertukar saiz dengan lancar semasa melekat, bertukar tempat atau disusun.
+KWin Manager Glide tidak dipasang. Tetingkap masih meluncur semasa susunan automatik dan pertukaran, tetapi tidak semasa melekat.
+KWin Manager Glide dipasang tetapi dimatikan.
+Hidupkan kesan
+Kesan memaksimumkan KDE sendiri melompat pada tetingkap setinggi penuh. KWin Manager Glide boleh menganimasikan pemaksimuman sebagai ganti.
+Biar Glide menganimasikan pemaksimuman
+Pemilih tetingkap
+Selepas melekat, ruang kosong menunjukkan tetingkap anda yang lain. Klik satu untuk mengisi ruang, atau seret ke sudut untuk mengisi sebahagian sahaja.
+Tunjukkan pemilih tetingkap
+Selepas melekat dengan bar atau tepi skrin.
+Tunjukkan selepas melekat dengan papan kekunci
+Juga apabila tetingkap dilekatkan dengan pintasan papan kekunci.
+Dijeda semasa susunan automatik menyusun tetingkap: di sana setiap tetingkap ada tempatnya.
+Klik tetingkap: ia mengisi ruang kosong. Seret ke bahagian atas atau bawah (kiri atau kanan dalam ruang lebar): ia mengisi separuh itu, hingga satu perlapan skrin. Jika tinggal satu tetingkap, ia mengisi bakinya sendiri; jika lebih, pemilih muncul semula. Kekunci anak panah memilih, Enter meletakkan, Esc menutup. X menutup tetingkap seperti biasa.
+Tahan untuk meletak di atas
+Mod 1: tahan tetingkap seketika di atas tetingkap lain dan ia diletakkan di atasnya dan bukan ditukar.
+Lepaskan lebih cepat dan tetingkap bertukar tempat.
+Tunjukkan selepas memaksimumkan
+Pemilih mengambil separuh. Tetingkap yang dipilih di situ menghantar tetingkap yang dimaksimumkan ke separuh lagi.
+Kanan
+Kiri
+Bawah
+Segerak sepenuhnya
+KWin sendiri mengalihkan tetingkap bersebelahan, dalam bingkai yang sama. Berfungsi untuk tetingkap yang melekat apabila jidar luar ialah separuh jarak; jika tidak, jiran mengikut seperti dahulu.
+Perihal
+Lanjutan
+Setiap tetingkap mendapat tempatnya secara automatik.
+Susun atur anda
+Tetingkap 1 mendapat zon 1 dan seterusnya; tetingkap tambahan berkongsi zon terakhir. Jika tetingkap kurang daripada zon, “Utama dan timbunan” digunakan supaya tiada lubang.
+Sunting susun atur
+Tetingkap utama
+Saiz utama
+Untuk “Utama dan timbunan”.
+Sisi utama
+Peraturan susun atur, tetingkap tunggal, eksperimen
+Tetingkap tunggal
+Eksperimen
+Dijeda
+Hidup
+Dikongsi oleh semua ciri.
+Antara tetingkap
+Ke tepi skrin
+Tetingkap
+Pulihkan saiz apabila diseret pergi
+Pratonton dalam warna aksen
+Mati: bingkai neutral.
+Lekat
+Alih dan susun tetingkap dengan papan kekunci.
+Gambaran keseluruhan
+Pilih cara tetingkap anda disusun.
+Anda meletakkan tetingkap. Ia melekat di tempatnya.
+Tetingkap menyusun diri sendiri.
+Susunan dimatikan. Hidupkan untuk menggunakan kedua-dua mod.
+Bar lekat dan tepi skrin dimatikan. Hidupkan satu untuk menggunakan kedua-dua mod.
+Tukar…
+Hidupkan atau matikan ciri di bahagian atas halamannya.
+Seret tetingkap ke atas dan pilih tempat.
+Tolak tetingkap ke tepi atau sudut.
+Selepas melekat, isi ruang kosong dengan tetingkap anda yang lain.
+Tetingkap melekat antara satu sama lain dan pada skrin.
+Dua tetingkap bertukar tempat.
+%1 dimatikan. Hidupkan untuk menukar tetapan ini.
+Dijeda dalam mod Lekat.
+Dijeda dalam mod Susunan.
+Hidupkan
+Tukar ke Susunan
+Tukar ke Lekat
+Bar lekap
+Tepi skrin
+Kedua-dua mod
+Magnet tetingkap
+Tukar tetingkap
+Persediaan
+%1 ditetapkan semula
+Lalai dipulihkan
+Pulihkan lalai
+Tolak tetingkap ke tepi atau sudut untuk meletakkannya.
+Muatkan di sekeliling tetingkap
+Tahan untuk mengembang
+Tunjukkan tempat tetingkap mendarat
+Jeda tepi skrin KDE
+Mengelak tindak balas berganda. Tetapan KDE anda kekal tidak berubah.
+Jarak, lengah, saiz sudut
+Jarak tepi
+Lengah tepi
+Berapa lama menolak sebelum ia bertindak balas.
+Tetap semula %1
+Cari
+Tiada hasil
+Uji pada skrin
+Rupa
+Gaya
+Guna warna aksen sistem
+Matikan warna sistem dahulu.
+Saiz
+Tunjukkan nama
+Nama susun atur dan zon dalam bar.
+%1 dalam bar
+Kelakuan
+Pemegang kecil dahulu
+Bar terbuka apabila anda mendekat.
+Jarak pemegang
+Tempat pemegang muncul.
+Bentuk, buka, tutup, animasi
+Bentuk
+Lebar susun atur
+Semua
+Kelegapan
+Buka
+Jarak dari atas
+Tempat bar terbuka.
+Lebar aktif
+Bahagian tepi atas yang bertindak balas.
+Lengah
+Tutup
+Jarak untuk menutup
+Sejauh mana tetingkap boleh beralih.
+Lengah tutup
+Lancar
+Pudar
+Jarak luncur
+Tempoh buka
+Tempoh tutup
+Seret untuk bertukar
+Lepaskan tetingkap ke tetingkap lain
+Serlahkan tetingkap lain
+Dikongsi oleh semua ciri.
+Tindihan dalam mod Lekat
+Tindihan sendiri
+Mati: sama seperti mod Susunan.
+Tindihan diperlukan
+Berapa banyak perlu ditutup sebelum tetingkap bertukar.
+Sunting pintasan
+Buat asal
+Lekat pada
+Tetingkap lain
+Kekalkan jarak tetingkap
+Guna jarak daripada Umum: %1 px.
+Sudut
+Kekuatan
+Sedekat mana tepi mesti berada untuk melekat.
+Rintangan tindihan
+Menghentikan tetingkap sebelum ia menutup tetingkap lain.
+Ubah saiz terpaut
+Berfungsi walaupun magnet tetingkap dimatikan.
+Kekalkan tepi sejajar
+Goncang untuk lepas
+Goncangkan tetikus untuk mengubah saiz satu tetingkap sahaja.
+Malapkan tetingkap lain
+Jeda pelekatan tetingkap KDE
+Sisi
+Lengkung
+Aplikasi dikecualikan
+Tanpa animasi
+Kelas tetingkap yang dibiarkan oleh KWin Manager Glide, dipisahkan dengan koma.

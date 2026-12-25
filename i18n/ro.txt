@@ -122,16 +122,11 @@ Previzualizări
 Arată previzualizările în culoarea de accent
 KDE are propriile acțiuni pentru marginile ecranului și propria aliniere a ferestrelor. Dacă aceeași funcție este pornită aici, oprește-o pe cea din KDE: Configurări de sistem → Gestionarea ferestrelor → Marginile ecranului, și Comportamentul ferestrelor → Mutare.
 Împinge o fereastră spre o margine sau un colț al ecranului și va umple acea parte. Merge cu sau fără bara de fixare.
-Ecran complet
-Jumătatea de sus
 Oprit
 Margini și colțuri
 Folosește marginile ecranului
-Independent de bara de fixare. Fiecare margine se pornește separat.
+Independent de bara de fixare.
 Marginea de sus
-Marginile stângă și dreaptă: jumătate de ecran
-Marginea de jos: jumătatea de jos
-Colțuri: un sfert din ecran
 Umplere inteligentă
 Adaptează-te la ferestrele deja fixate
 Dacă jos există deja o fereastră, marginea de sus dă jumătatea de sus în loc să maximizeze. Și jumătățile și sferturile lasă libere ferestrele fixate.
@@ -279,8 +274,6 @@ Spirală spre interior
 Minimizează
 Previzualizare în direct
 Oprit
-Marginea de sus: ecran complet
-Marginea de sus: jumătatea de sus
 Marginea de sus: maximizează
 Trage o fereastră spre o margine…
 Marginea stângă: jumătatea stângă
@@ -307,28 +300,18 @@ Bara și marginile sunt oprite – rulează doar modul 2, iar scurtătura de mod
 Schimbă modul
 Fără tastă
 Schimbă tasta
-KSnapUnity – Editor de setări
+KWin Manager – Editor de setări
 Mod activ
 Bara de fixare și marginile ecranului
 Fă clic sau apasă %1 pentru a schimba modul.
 Doar un mod este pornit.
 Două ferestre își schimbă locurile: lasă una peste cealaltă, sau cu o tastă.
-Maximizarea și aranjarea proprii KDE la margini – cu conturul lor – sunt în pauză cât timp rulează KSnapUnity, ca să apară o singură previzualizare. Setările KDE nu se schimbă: oprește asta, dezactivează sau elimină KSnapUnity și comportamentul KDE revine.
-Astfel un singur magnet trage o fereastră. Setările KDE nu se schimbă: oprește asta, dezactivează sau elimină KSnapUnity și fixarea KDE revine.
-Snap Smarter. Work Better.
-K de la KWin · Snap pentru o fixare mai isteață · Unity pentru totul într-un singur sistem
-Unified
-Toate funcțiile ferestrelor într-un singur sistem.
-Natural
-Comportament intuitiv și natural al ferestrelor.
-Intelligent
-Aranjare și recunoaștere inteligente.
-Aranjamente de fixare și aranjare automată.
-Your Workflow
-Se potrivește felului în care lucrezi.
+Maximizarea și aranjarea proprii KDE la margini – cu conturul lor – sunt în pauză cât timp rulează KWin Manager, ca să apară o singură previzualizare. Setările KDE nu se schimbă: oprește asta, dezactivează sau elimină KWin Manager și comportamentul KDE revine.
+Astfel un singur magnet trage o fereastră. Setările KDE nu se schimbă: oprește asta, dezactivează sau elimină KWin Manager și fixarea KDE revine.
+Lipește mai inteligent. Lucrează mai bine.
 Fixarea și aranjarea automată funcționează ca două moduri – o scurtătură comută între ele.
-Susține KSnapUnity
-Dacă îți place KSnapUnity, poți susține dezvoltarea – mulțumim!
+Susține KWin Manager
+Dacă îți place KWin Manager, poți susține dezvoltarea – mulțumim!
 Aranjamente proprii
 Fiecare aranjament construit pe pagina Aranjamente poate și așeza ferestre – apare mai sus. Fereastra 1 primește zona 1 și așa mai departe; ferestrele în plus împart ultima zonă. Cu mai puține ferestre decât zone se folosește „Principală și stivă”, ca să nu rămână găuri.
 Deschide constructorul de aranjamente
@@ -363,9 +346,9 @@ Nicio altă fereastră deschisă
 Trage o fereastră peste alta ca să le schimbi. Lăsată pe bară sau pe o margine, plutește liber; „Lasă fereastra să plutească” o aduce înapoi. Spațiile vin din pagina General.
 Două ferestre își schimbă locurile – lasă una peste cealaltă sau folosește tastele.
 Comutator principal pentru tragere și taste.
-Trage o fereastră peste mijlocul alteia – previzualizarea arată două săgeți – și dă drumul. La aranjarea automată ajunge oriunde peste cealaltă fereastră.
+Eliberează o fereastră deasupra alteia și cele două își schimbă locurile.
 Ferestre principale: %1
-KSnapUnity: %1
+KWin Manager: %1
 Aranjare automată pornită
 Aranjare automată oprită
 Deschide editorul de setări
@@ -379,3 +362,177 @@ Schimbă modul cu:
 Tasta se schimbă în editorul de setări. Ambele moduri au nevoie de aranjarea automată și de bară sau de marginile ecranului.
 Setări rapide
 Culorile barei:
+Previzualizarea schimbului
+În timpul tragerii, locul celeilalte ferestre se luminează.
+Ancorare în colțurile ecranului
+Dezactivat: o fereastră se lipește de o singură margine a ecranului odată și nu este trasă niciodată într-un colț.
+Folosește plăcile proprii KWin (experimental)
+KWin mută singur vecinele când tragi de o margine, sincron. Spațiul este același la marginile ecranului, ferestrele nu alunecă. Propria ta aranjare în plăci (Meta+T) revine când aranjarea se oprește. „Câte una” și o singură fereastră mai îngustă rămân ca înainte.
+Sensibilitate proprie în modul 1
+Stabilește cât de mult trebuie o fereastră să o acopere pe cealaltă. Dezactivat: ca în modul 2.
+Suprapunere
+Cât din cealaltă fereastră trebuie acoperit înainte de schimb.
+%1 plutește acum.
+Doar de data aceasta
+Întotdeauna pentru această aplicație
+Animează schimbul
+Ambele ferestre alunecă la noul loc, la fel în modul 1 și în modul 2. Durata este cea a aranjării automate (0 ms: fără animație).
+Creat de SeaQ. Nu este afiliat cu KDE.
+%1 a fost înlocuit de KWin Manager. Setările tale au fost preluate.
+Mișcare
+Animează ferestrele
+Ferestrele alunecă și își schimbă mărimea lin când se lipesc, se schimbă sau se aranjează.
+KWin Manager Glide nu este instalat. Ferestrele alunecă în continuare la aranjarea automată și la schimbare, dar nu la lipire.
+KWin Manager Glide este instalat, dar dezactivat.
+Activează efectul
+Efectul de maximizare al KDE sare la ferestrele pe toată înălțimea. KWin Manager Glide poate anima maximizarea în locul lui.
+Lasă Glide să animeze maximizarea
+Selector de ferestre
+După lipire, spațiul liber arată celelalte ferestre. Dă clic pe una ca să umple spațiul sau trage-o într-un colț ca să umple doar o parte.
+Arată selectorul de ferestre
+După lipire cu bara sau cu o margine a ecranului.
+Arată după lipirea de la tastatură
+Și când o fereastră este lipită cu o scurtătură de tastatură.
+În pauză cât timp aranjarea automată ordonează ferestrele: acolo fiecare fereastră își are locul.
+Dă clic pe o fereastră: umple spațiul liber. Trage-o în partea de sus sau de jos (la stânga sau la dreapta într-un spațiu lat): umple acea jumătate, până la o optime din ecran. Dacă rămâne o fereastră, umple singură restul; dacă rămân mai multe, selectorul apare din nou. Săgețile aleg, Enter plasează, Esc închide. X închide o fereastră în mod obișnuit.
+Ține apăsat ca să o pui deasupra
+Modul 1: ține o fereastră o clipă peste alta și este pusă deasupra în loc să se schimbe.
+Eliberează mai repede și ferestrele se schimbă.
+Arată după maximizare
+Selectorul ocupă o jumătate. O fereastră aleasă acolo trimite fereastra maximizată în cealaltă jumătate.
+Dreapta
+Stânga
+Jos
+Complet sincronizat
+KWin mută singur ferestrele vecine, în același cadru. Funcționează pentru ferestrele lipite când marginea exterioară este jumătate din spațiu; altfel vecinele urmează ca înainte.
+Despre
+Avansat
+Fiecare fereastră își primește locul automat.
+Aranjamentele tale
+Fereastra 1 primește zona 1 și așa mai departe; ferestrele în plus împart ultima zonă. Cu mai puține ferestre decât zone se folosește „Principală și stivă”, ca să nu rămână goluri.
+Editează aranjamentele
+Fereastra principală
+Mărime principală
+Pentru „Principală și stivă”.
+Latura principală
+Reguli de aranjare, fereastră unică, experimental
+Fereastră unică
+Experimental
+În pauză
+Activat
+Comun pentru toate funcțiile.
+Între ferestre
+Până la marginea ecranului
+Ferestre
+Restabilește mărimea la tragerea în afară
+Previzualizări în culoarea de accent
+Dezactivat: cadru neutru.
+Lipire
+Mută și aranjează ferestrele de la tastatură.
+Prezentare generală
+Alege cum sunt aranjate ferestrele.
+Tu așezi ferestrele. Ele se lipesc la locul lor.
+Ferestrele se aranjează singure.
+Aranjarea este dezactivată. Activeaz-o ca să folosești ambele moduri.
+Bara de lipire și marginile ecranului sunt dezactivate. Activează una ca să folosești ambele moduri.
+Schimbă…
+Activează sau dezactivează o funcție în partea de sus a paginii ei.
+Trage o fereastră în sus și alege un loc.
+Împinge o fereastră spre o margine sau un colț.
+După lipire, umple spațiul liber cu celelalte ferestre.
+Ferestrele se lipesc între ele și de ecran.
+Două ferestre își schimbă locul.
+%1 este dezactivat. Activează-l ca să modifici aceste setări.
+În pauză în modul Lipire.
+În pauză în modul Aranjare.
+Activează
+Treci la Aranjare
+Treci la Lipire
+Bara de fixare
+Marginile ecranului
+Ambele moduri
+Magnetul ferestrelor
+Schimbarea ferestrelor
+Configurare
+%1 resetat
+Valori implicite restabilite
+Valori implicite
+Împinge o fereastră spre o margine sau un colț ca să o plasezi.
+Potrivește în jurul ferestrelor
+Ține apăsat ca să extinzi
+Arată unde ajunge fereastra
+Pune în pauză marginile ecranului KDE
+Evită reacțiile duble. Setările KDE rămân neschimbate.
+Distanță, întârziere, mărimea colțurilor
+Distanța de margine
+Întârziere la margine
+Cât timp să împingi înainte să reacționeze.
+Resetează %1
+Caută
+Niciun rezultat
+Testează pe ecran
+Aspect
+Stil
+Folosește culoarea de accent a sistemului
+Dezactivează mai întâi culoarea sistemului.
+Mărime
+Arată numele
+Numele aranjamentelor și zonelor în bară.
+%1 în bară
+Comportament
+Mai întâi un mâner mic
+Bara se deschide când te apropii.
+Distanța mânerului
+Unde apare mânerul.
+Formă, deschidere, închidere, animație
+Formă
+Lățimea aranjamentelor
+Toate
+Opacitate
+Deschidere
+Distanța de sus
+Unde se deschide bara.
+Lățime activă
+Partea marginii de sus care reacționează.
+Întârziere
+Închidere
+Distanța de închidere
+Cât de departe se poate îndepărta fereastra.
+Întârziere la închidere
+Lin
+Estompare
+Distanța de alunecare
+Durata deschiderii
+Durata închiderii
+Trage ca să schimbi
+Lasă o fereastră peste alta
+Evidențiază cealaltă fereastră
+Comun pentru toate funcțiile.
+Suprapunere în modul Lipire
+Suprapunere proprie
+Dezactivat: ca în modul Aranjare.
+Suprapunere necesară
+Cât trebuie acoperit înainte ca ferestrele să se schimbe.
+Editează scurtăturile
+Anulează
+Lipește-te de
+Alte ferestre
+Păstrează spațiul dintre ferestre
+Folosește spațiul din General: %1 px.
+Colțuri
+Putere
+Cât de aproape trebuie să fie o margine ca să se lipească.
+Rezistență la suprapunere
+Oprește o fereastră înainte să acopere alta.
+Redimensionare legată
+Funcționează și când magnetul ferestrelor este dezactivat.
+Păstrează marginile aliniate
+Scutură ca să eliberezi
+Scutură mausul ca să redimensionezi doar o fereastră.
+Estompează celelalte ferestre
+Pune în pauză lipirea ferestrelor KDE
+Latură
+Curbă
+Aplicații excluse
+Fără animație
+Clase de ferestre pe care KWin Manager Glide nu le animă, separate prin virgulă.

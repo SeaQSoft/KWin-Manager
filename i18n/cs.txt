@@ -122,16 +122,11 @@ Náhledy
 Zobrazovat náhledy v barvě zvýraznění
 KDE má vlastní akce okrajů obrazovky a vlastní přichytávání oken. Pokud je zde zapnutá stejná funkce, vypněte tu v KDE: Nastavení systému → Správa oken → Okraje obrazovky a Chování oken → Přesun.
 Přitlačte okno k okraji nebo rohu obrazovky a vyplní tuto část. Funguje s lištou přichytávání i bez ní.
-Celá obrazovka
-Horní polovina
 Vypnuto
 Okraje a rohy
 Používat okraje obrazovky
-Nezávislé na liště přichytávání. Každý okraj lze zapnout samostatně.
+Nezávislé na liště přichytávání.
 Horní okraj
-Levý a pravý okraj: polovina obrazovky
-Dolní okraj: dolní polovina
-Rohy: čtvrtina obrazovky
 Chytré vyplnění
 Přizpůsobit se již přichyceným oknům
 Je-li dole už okno, horní okraj dá horní polovinu místo maximalizace. Poloviny a čtvrtiny také nechají přichycená okna volná.
@@ -279,8 +274,6 @@ Spirála dovnitř
 Minimalizovat
 Živý náhled
 Vypnuto
-Horní okraj: celá obrazovka
-Horní okraj: horní polovina
 Horní okraj: maximalizovat
 Táhněte okno k okraji…
 Levý okraj: levá polovina
@@ -307,28 +300,18 @@ Lišta a okraje obrazovky jsou vypnuté – běží jen režim 2 a zkratka reži
 Přepnout režim
 Žádná klávesa
 Změnit klávesu
-KSnapUnity – editor nastavení
+KWin Manager – editor nastavení
 Aktivní režim
 Lišta přichytávání a okraje obrazovky
 Klikněte nebo stiskněte %1 pro přepnutí režimu.
 Zapnutý je jen jeden režim.
 Dvě okna si vymění místa: pusťte jedno na druhé, nebo klávesou.
-Vlastní maximalizace a dlaždicování KDE na okrajích – s obrysem – se pozastaví, dokud běží KSnapUnity, aby byl jen jeden náhled. Nastavení KDE se nemění: vypněte to, deaktivujte nebo odeberte KSnapUnity a chování KDE se vrátí.
-Okno tak táhne jen jeden magnet. Nastavení KDE se nemění: vypněte to, deaktivujte nebo odeberte KSnapUnity a přichytávání KDE se vrátí.
-Snap Smarter. Work Better.
-K jako KWin · Snap jako chytřejší přichytávání · Unity jako vše v jednom systému
-Unified
-Všechny funkce oken v jednom systému.
-Natural
-Intuitivní, přirozené chování oken.
-Intelligent
-Chytré uspořádání a rozpoznávání.
-Rozvržení přichytávání a automatické dlaždicování.
-Your Workflow
-Přizpůsobí se vašemu způsobu práce.
+Vlastní maximalizace a dlaždicování KDE na okrajích – s obrysem – se pozastaví, dokud běží KWin Manager, aby byl jen jeden náhled. Nastavení KDE se nemění: vypněte to, deaktivujte nebo odeberte KWin Manager a chování KDE se vrátí.
+Okno tak táhne jen jeden magnet. Nastavení KDE se nemění: vypněte to, deaktivujte nebo odeberte KWin Manager a přichytávání KDE se vrátí.
+Přichytávej chytřeji. Pracuj lépe.
 Přichytávání a automatické dlaždicování běží jako dva režimy – jedna zkratka mezi nimi přepíná.
-Podpořte KSnapUnity
-Pokud se vám KSnapUnity líbí, můžete podpořit jeho vývoj – děkujeme!
+Podpořte KWin Manager
+Pokud se vám KWin Manager líbí, můžete podpořit jeho vývoj – děkujeme!
 Vlastní rozvržení
 Každé rozvržení ze stránky Rozvržení umí i uspořádat okna – objeví se nahoře. Okno 1 dostane zónu 1 atd.; další okna sdílí poslední zónu. Při menším počtu oken než zón se použije „Hlavní a zásobník“, aby nevznikly díry.
 Otevřít tvůrce rozvržení
@@ -363,9 +346,9 @@ Vyberte…
 Přetáhněte okno na jiné a prohodí se. Puštěné na lištu nebo okraj obrazovky volně pluje; „Nechat okno plavat“ ho vrátí. Mezery jsou na stránce Obecné.
 Dvě okna si vymění místa – pusťte jedno na druhé nebo použijte klávesy.
 Hlavní vypínač pro tažení a klávesy.
-Přetáhněte okno nad střed jiného – náhled ukáže dvě šipky – a pusťte. U automatického dlaždicování stačí kdekoli nad druhým oknem.
+Pusťte okno nad jiným a obě si vymění místa.
 Hlavní okna: %1
-KSnapUnity: %1
+KWin Manager: %1
 Automatické dlaždicování zapnuto
 Automatické dlaždicování vypnuto
 Otevřít editor nastavení
@@ -379,3 +362,177 @@ Přepnout režim pomocí:
 Klávesu změníte v editoru nastavení. Oba režimy potřebují automatické dlaždicování a lištu nebo okraje obrazovky.
 Rychlé nastavení
 Barvy lišty:
+Náhled prohození
+Při tažení se rozsvítí místo druhého okna.
+Přichytávat do rohů obrazovky
+Vypnuto: okno se přichytí vždy jen k jednomu okraji obrazovky a nikdy není vtaženo do rohu.
+Používat vlastní dlaždice KWinu (experimentální)
+KWin sám posouvá sousední okna, když táhnete okraj – současně. Mezera je u okrajů obrazovky stejná, okna neklouzají. Vaše vlastní rozložení dlaždic (Meta+T) se vrátí, když dlaždicování skončí. „Jedno po druhém“ a užší samostatné okno zůstávají postaru.
+Vlastní citlivost v režimu 1
+Určete, jak moc musí okno zakrýt to druhé. Vypnuto: jako v režimu 2.
+Překrytí
+Kolik z druhého okna musí být zakryto, než se prohodí.
+%1 nyní plave.
+Jen tentokrát
+Vždy pro tuto aplikaci
+Animovat prohození
+Obě okna plynule přejedou na nové místo, stejně v režimu 1 i 2. Délka je stejná jako u automatického dlaždicování (0 ms: bez animace).
+Vytvořil SeaQ. Nesouvisí s KDE.
+%1 byl nahrazen programem KWin Manager. Tvá nastavení byla převzata.
+Pohyb
+Animovat okna
+Okna plynule kloužou a mění velikost při přichycení, výměně nebo uspořádání.
+KWin Manager Glide není nainstalován. Okna dál kloužou při automatickém dláždění a výměně, ale ne při přichycení.
+KWin Manager Glide je nainstalován, ale vypnutý.
+Zapnout efekt
+Vlastní efekt maximalizace KDE poskakuje u oken v plné výšce. KWin Manager Glide může místo něj animovat maximalizaci.
+Nechat Glide animovat maximalizaci
+Výběr oken
+Po přichycení ukáže volné místo tvá ostatní okna. Klepni na jedno a vyplní místo, nebo ho přetáhni do rohu a vyplní jen část.
+Zobrazit výběr oken
+Po přichycení lištou nebo okrajem obrazovky.
+Zobrazit po přichycení klávesnicí
+Také když se okno přichytí klávesovou zkratkou.
+Pozastaveno, dokud automatické dláždění uspořádává okna: tam má každé okno své místo.
+Klepni na okno: vyplní volné místo. Přetáhni ho do horní nebo dolní části (u širokého místa doleva nebo doprava): vyplní tu polovinu, až do osminy obrazovky. Zbývá-li jedno okno, vyplní zbytek samo; zbývá-li jich víc, výběr se objeví znovu. Šipky vybírají, Enter umístí, Esc zavře. X zavře okno obvyklým způsobem.
+Podržet pro položení přes
+Režim 1: podrž okno chvíli nad jiným a položí se navrch místo výměny.
+Pusť dřív a okna se vymění.
+Zobrazit po maximalizaci
+Výběr zabere jednu polovinu. Okno vybrané tam pošle maximalizované do druhé poloviny.
+Vpravo
+Vlevo
+Dole
+Plně synchronně
+KWin sám posouvá sousední okna, ve stejném snímku. Funguje pro přichycená okna, když je vnější okraj polovinou mezery; jinak sousedé následují jako dříve.
+O aplikaci
+Pokročilé
+Každé okno dostane své místo automaticky.
+Tvá rozvržení
+Okno 1 dostane zónu 1 a tak dál; další okna sdílejí poslední zónu. Je-li oken méně než zón, použije se „Hlavní a zásobník“, aby nevznikly mezery.
+Upravit rozvržení
+Hlavní okno
+Hlavní velikost
+Pro „Hlavní a zásobník“.
+Hlavní strana
+Pravidla rozvržení, jediné okno, experimentální
+Jediné okno
+Experimentální
+Pozastaveno
+Zapnuto
+Společné pro všechny funkce.
+Mezi okny
+K okraji obrazovky
+Okna
+Obnovit velikost při odtažení
+Náhledy v barvě zvýraznění
+Vypnuto: neutrální rámeček.
+Přichytit
+Přesouvej a uspořádávej okna klávesnicí.
+Přehled
+Zvol, jak se okna uspořádají.
+Okna umisťuješ ty. Přichytí se na místo.
+Okna se uspořádají sama.
+Dláždění je vypnuté. Zapni ho, abys mohl používat oba režimy.
+Lišta přichycení a okraje obrazovky jsou vypnuté. Zapni jedno z nich, abys mohl používat oba režimy.
+Změnit…
+Funkci zapneš nebo vypneš nahoře na její stránce.
+Přetáhni okno nahoru a vyber místo.
+Přitlač okno k okraji nebo rohu.
+Po přichycení vyplň volné místo ostatními okny.
+Okna se lepí k sobě i k obrazovce.
+Dvě okna si vymění místa.
+%1 je vypnuto. Zapni ho, abys mohl tato nastavení změnit.
+Pozastaveno v režimu Přichycení.
+Pozastaveno v režimu Dláždění.
+Zapnout
+Přepnout na Dláždění
+Přepnout na Přichycení
+Lišta přichytávání
+Okraje obrazovky
+Oba režimy
+Magnet oken
+Prohodit okna
+Nastavení
+%1 obnoveno
+Výchozí hodnoty obnoveny
+Výchozí hodnoty
+Přitlač okno k okraji nebo rohu, abys ho umístil.
+Přizpůsobit kolem oken
+Podržet pro zvětšení
+Ukázat, kam okno dopadne
+Pozastavit okraje obrazovky KDE
+Zabraňuje dvojitým reakcím. Nastavení KDE zůstanou beze změny.
+Vzdálenost, zpoždění, velikost rohů
+Vzdálenost od okraje
+Zpoždění okraje
+Jak dlouho tlačit, než to zareaguje.
+Obnovit %1
+Hledat
+Žádné výsledky
+Vyzkoušet na obrazovce
+Vzhled
+Styl
+Použít systémovou barvu zvýraznění
+Nejdřív vypni systémovou barvu.
+Velikost
+Zobrazit názvy
+Názvy rozvržení a zón v liště.
+%1 v liště
+Chování
+Nejdřív malá úchytka
+Lišta se otevře, když se přiblížíš.
+Vzdálenost úchytky
+Kde se úchytka objeví.
+Tvar, otevírání, zavírání, animace
+Tvar
+Šířka rozvržení
+Vše
+Krytí
+Otevírání
+Vzdálenost od horního okraje
+Kde se lišta otevře.
+Aktivní šířka
+Část horního okraje, která reaguje.
+Zpoždění
+Zavírání
+Vzdálenost pro zavření
+Jak daleko se okno smí vzdálit.
+Zpoždění zavření
+Plynulé
+Prolínání
+Vzdálenost posunu
+Doba otevření
+Doba zavření
+Přetažením vyměnit
+Pustit okno na jiné
+Zvýraznit druhé okno
+Společné pro všechny funkce.
+Překryv v režimu Přichycení
+Vlastní překryv
+Vypnuto: stejně jako v režimu Dláždění.
+Potřebný překryv
+Jak velká část musí být zakrytá, než se okna vymění.
+Upravit zkratky
+Zpět
+Přilepit k
+Jiným oknům
+Zachovat mezeru mezi okny
+Použije mezeru z Obecných: %1 px.
+Rohy
+Síla
+Jak blízko musí být okraj, aby se přilepil.
+Odpor proti překrytí
+Zastaví okno dřív, než zakryje jiné.
+Propojená změna velikosti
+Funguje i při vypnutém magnetu oken.
+Držet okraje zarovnané
+Zatřást pro uvolnění
+Zatřes myší a změníš velikost jen jednoho okna.
+Ztlumit ostatní okna
+Pozastavit přichytávání oken KDE
+Strana
+Křivka
+Vynechané aplikace
+Bez animace
+Třídy oken, které KWin Manager Glide nechá být, oddělené čárkami.

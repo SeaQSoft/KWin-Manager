@@ -122,16 +122,11 @@ Previews
 Uri l-previews bil-kulur tal-enfasi
 KDE għandu l-azzjonijiet tiegħu għat-truf tal-iskrin u l-qbid tat-twieqi tiegħu. Jekk l-istess funzjoni hija mixgħula hawn, itfi dik ta’ KDE: Settings tas-Sistema → Ġestjoni tat-Twieqi → Truf tal-Iskrin, u Imġiba tat-Twieqi → Ċaqliq.
 Imbotta tieqa ma’ tarf jew kantuniera tal-iskrin u timla dik il-parti. Taħdem bl-istrixxa jew mingħajrha.
-Skrin sħiħ
-Nofs ta’ fuq
 Mitfi
 Truf u kantunieri
 Uża t-truf tal-iskrin
-Indipendenti mill-istrixxa. Kull tarf jinxtegħel għalih.
+Indipendenti mill-istrixxa.
 Tarf ta’ fuq
-Tarf tax-xellug u tal-lemin: nofs l-iskrin
-Tarf t’isfel: nofs t’isfel
-Kantunieri: kwart tal-iskrin
 Mili intelliġenti
 Adatta għat-twieqi diġà maqbuda
 Jekk diġà hemm tieqa isfel, it-tarf ta’ fuq jagħti n-nofs ta’ fuq minflok jimmassimizza. In-nofsijiet u l-kwarti wkoll iħallu t-twieqi maqbuda ħielsa.
@@ -279,8 +274,6 @@ Spirali ’l ġewwa
 Imminimizza
 Dehra ħajja
 Mitfi
-Tarf ta’ fuq: skrin sħiħ
-Tarf ta’ fuq: in-nofs ta’ fuq
 Tarf ta’ fuq: immassimizza
 Kaxkar tieqa ma’ tarf…
 Tarf tax-xellug: in-nofs tax-xellug
@@ -307,28 +300,18 @@ L-istrixxa u t-truf mitfija – jaħdem biss il-mod 2 u s-shortcut tal-mod ma ja
 Ibdel il-mod
 L-ebda buttuna
 Ibdel il-buttuna
-KSnapUnity – Editur tal-issettjar
+KWin Manager – Editur tal-issettjar
 Mod attiv
 Strixxa tal-qbid u truf tal-iskrin
 Ikklikkja jew agħfas %1 biex tibdel il-mod.
 Mod wieħed biss mixgħul.
 Żewġ twieqi jaqilbu l-postijiet: itfa’ waħda fuq l-oħra, jew b’buttuna.
-L-immassimizzar u t-tqegħid ta’ KDE stess fit-truf – bil-kontorn tiegħu – jieqfu waqt li jaħdem KSnapUnity, biex tidher dehra waħda biss. L-issettjar ta’ KDE ma jinbidilx: itfi dan, iddiżattiva jew neħħi KSnapUnity u l-imġiba ta’ KDE terġa’ lura.
-Hekk kalamita waħda biss tiġbed tieqa. L-issettjar ta’ KDE ma jinbidilx: itfi dan, iddiżattiva jew neħħi KSnapUnity u l-qbid ta’ KDE jerġa’ lura.
-Snap Smarter. Work Better.
-K għal KWin · Snap għal qbid aktar għaqli · Unity għal kollox f’sistema waħda
-Unified
-Il-funzjonijiet kollha tat-twieqi f’sistema waħda.
-Natural
-Imġiba tat-twieqi intuwittiva u naturali.
-Intelligent
-Tqassim u għarfien intelliġenti.
-Tqassimiet tal-qbid u tqegħid awtomatiku.
-Your Workflow
-Jaqbel mal-mod kif taħdem.
+L-immassimizzar u t-tqegħid ta’ KDE stess fit-truf – bil-kontorn tiegħu – jieqfu waqt li jaħdem KWin Manager, biex tidher dehra waħda biss. L-issettjar ta’ KDE ma jinbidilx: itfi dan, iddiżattiva jew neħħi KWin Manager u l-imġiba ta’ KDE terġa’ lura.
+Hekk kalamita waħda biss tiġbed tieqa. L-issettjar ta’ KDE ma jinbidilx: itfi dan, iddiżattiva jew neħħi KWin Manager u l-qbid ta’ KDE jerġa’ lura.
+Waħħal b'mod aktar għaqli. Aħdem aħjar.
 Il-qbid u t-tqegħid awtomatiku jaħdmu bħala żewġ modi – shortcut wieħed jaqleb bejniethom.
-Appoġġja lil KSnapUnity
-Jekk jogħġbok KSnapUnity, tista’ tappoġġja l-iżvilupp tiegħu – grazzi!
+Appoġġja lil KWin Manager
+Jekk jogħġbok KWin Manager, tista’ tappoġġja l-iżvilupp tiegħu – grazzi!
 Tqassimiet tiegħek
 Kull tqassim li tibni fil-paġna Tqassimiet jista’ jirranġa t-twieqi wkoll – jidher hawn fuq. It-tieqa 1 tieħu ż-żona 1 u hekk; twieqi żejda jaqsmu l-aħħar żona. B’inqas twieqi minn żoni jintuża „Prinċipali u munzell“, biex ma jibqgħux toqob.
 Iftaħ il-bennej tat-tqassimiet
@@ -363,9 +346,9 @@ L-ebda tieqa oħra miftuħa
 Kaxkar tieqa fuq oħra biex taqlibhom. Jekk titlaqha fuq l-istrixxa jew tarf tal-iskrin, tibqa’ f’wiċċ l-ilma; „Ħalli t-tieqa tgħum“ terġa’ ġġibha. Id-distanzi jiġu mill-paġna Ġenerali.
 Żewġ twieqi jaqilbu l-postijiet – itfa’ waħda fuq l-oħra jew uża l-buttuni.
 Swiċċ prinċipali għall-kaxkar u l-buttuni.
-Kaxkar tieqa fuq in-nofs ta’ oħra – id-dehra turi żewġ vleġeġ – u erħi. Bit-tqegħid awtomatiku kull post fuq it-tieqa l-oħra jaqdi.
+Itlaq tieqa fuq oħra u t-tnejn jaqilbu postijiethom.
 Twieqi prinċipali: %1
-KSnapUnity: %1
+KWin Manager: %1
 Tqegħid awtomatiku mixgħul
 Tqegħid awtomatiku mitfi
 Iftaħ l-editur tal-issettjar
@@ -379,3 +362,177 @@ Ibdel il-mod b’:
 Il-buttuna tinbidel fl-editur tal-issettjar. Iż-żewġ modi jeħtieġu t-tqegħid awtomatiku u l-istrixxa jew it-truf tal-iskrin.
 Issettjar malajr
 Kuluri tal-istrixxa:
+Dehra minn qabel tal-bdil
+Waqt li tkaxkar, il-post tat-tieqa l-oħra jixgħel.
+Waħħal fil-kantunieri tal-iskrin
+Mitfi: tieqa teħel ma’ tarf wieħed biss tal-iskrin kull darba u qatt ma tinġibed f’kantuniera.
+Uża l-madum stess ta’ KWin (sperimentali)
+KWin iċaqlaq il-ġirien hu stess meta tkaxkar tarf – fl-istess ħin. Id-distanza hija l-istess fit-truf tal-iskrin, it-twieqi ma jiżżerżqux. It-tqassim tal-madum tiegħek (Meta+T) jerġa’ lura meta jieqaf it-tqegħid. “Waħda waħda” u tieqa waħedha aktar dejqa jibqgħu bil-mod il-qadim.
+Sensittività proprja fil-mod 1
+Iddeċiedi kemm tieqa trid tgħatti lill-oħra. Mitfi: l-istess bħall-mod 2.
+Koinċidenza
+Kemm mit-tieqa l-oħra jrid ikun mgħotti qabel ma jinbidlu.
+%1 issa qed tgħum.
+Din id-darba biss
+Dejjem għal din l-app
+Animazzjoni tal-bdil
+Iż-żewġ twieqi jiżżerżqu lejn posthom il-ġdid, l-istess fil-mod 1 u 2. It-tul huwa dak tat-tqegħid awtomatiku (0 ms: l-ebda animazzjoni).
+Magħmul minn SeaQ. Mhux affiljat ma' KDE.
+%1 ġie sostitwit b'KWin Manager. Is-settings tiegħek ġew meħuda.
+Moviment
+Animazzjoni tat-twieqi
+It-twieqi jiżżerżqu u jibdlu d-daqs bla xkiel meta jwaħħlu, jinbidlu jew jiġu rranġati.
+KWin Manager Glide mhux installat. It-twieqi xorta jiżżerżqu fit-tqassim awtomatiku u fil-bdil, iżda mhux meta jwaħħlu.
+KWin Manager Glide huwa installat iżda mitfi.
+Ixgħel l-effett
+L-effett tal-massimizzar ta' KDE stess jaqbeż bit-twieqi ta' għoli sħiħ. KWin Manager Glide jista' jagħmel animazzjoni tal-massimizzar minfloku.
+Ħalli lil Glide jagħmel animazzjoni tal-massimizzar
+Selettur tat-twieqi
+Wara li twaħħal, l-ispazju vojt juri t-twieqi l-oħra tiegħek. Ikklikkja waħda biex timla l-ispazju, jew kaxkarha f'rokna biex timla parti biss.
+Uri s-selettur tat-twieqi
+Wara li twaħħal bil-bar jew b'tarf tal-iskrin.
+Uri wara li twaħħal bit-tastiera
+Ukoll meta tieqa titwaħħal b'shortcut tat-tastiera.
+Ippawżat waqt li t-tqassim awtomatiku jirranġa t-twieqi: hemm kull tieqa għandha posta.
+Ikklikkja tieqa: timla l-ispazju vojt. Kaxkarha fil-parti ta' fuq jew t'isfel (xellug jew lemin fi spazju wiesa'): timla dak in-nofs, sa tmienja tal-iskrin. Jekk tibqa' tieqa waħda, timla l-bqija hi stess; jekk jibqgħu aktar, is-selettur jerġa' jidher. Il-vleġeġ jagħżlu, Enter ipoġġi, Esc jagħlaq. L-X jagħlaq tieqa bil-mod normali.
+Żomm biex tpoġġiha fuq
+Modalità 1: żomm tieqa għal mument fuq oħra u titpoġġa fuqha minflok ma jinbidlu.
+Itlaq aktar malajr u t-twieqi jinbidlu.
+Uri wara l-massimizzar
+Is-selettur jieħu nofs. Tieqa magħżula hemmhekk tibgħat il-massimizzata fin-nofs l-ieħor.
+Lemin
+Xellug
+Isfel
+Sinkronizzat għalkollox
+KWin innifsu jċaqlaq it-twieqi ħdejn xulxin, fl-istess qafas. Jaħdem għal twieqi mwaħħla meta l-marġni ta' barra jkun nofs id-distakk; inkella l-ġirien isegwu bħal qabel.
+Dwar
+Avvanzat
+Kull tieqa tieħu postha awtomatikament.
+It-tqassimiet tiegħek
+It-tieqa 1 tieħu ż-żona 1 u hekk; twieqi żejda jaqsmu l-aħħar żona. B'inqas twieqi minn żoni jintuża “Prinċipali u munzell”, biex ma jibqgħux toqob.
+Editja t-tqassimiet
+Tieqa prinċipali
+Daqs prinċipali
+Għal “Prinċipali u munzell”.
+Naħa prinċipali
+Regoli tat-tqassim, tieqa waħda, sperimentali
+Tieqa waħda
+Sperimentali
+Ippawżat
+Mixgħul
+Komuni għall-karatteristiċi kollha.
+Bejn it-twieqi
+Sat-tarf tal-iskrin
+Twieqi
+Irrestawra d-daqs meta titkaxkar 'il bogħod
+Previews fil-kulur tal-enfasi
+Mitfi: qafas newtrali.
+Waħħal
+Ċaqlaq u rranġa t-twieqi bit-tastiera.
+Ħarsa ġenerali
+Agħżel kif jiġu rranġati t-twieqi tiegħek.
+Int tqiegħed it-twieqi. Jitwaħħlu f'posthom.
+It-twieqi jirranġaw lilhom infushom.
+It-tqassim huwa mitfi. Ixgħlu biex tuża ż-żewġ modalitajiet.
+Il-bar tat-twaħħil u t-truf tal-iskrin huma mitfija. Ixgħel waħda biex tuża ż-żewġ modalitajiet.
+Biddel…
+Ixgħel jew itfi karatteristika fil-quċċata tal-paġna tagħha.
+Kaxkar tieqa 'l fuq u agħżel post.
+Imbotta tieqa lejn tarf jew rokna.
+Wara li twaħħal, imla l-ispazju vojt bit-twieqi l-oħra tiegħek.
+It-twieqi jeħlu ma' xulxin u mal-iskrin.
+Żewġ twieqi jaqilbu postijiet.
+%1 huwa mitfi. Ixgħlu biex tibdel dawn is-settings.
+Ippawżat fil-modalità Twaħħil.
+Ippawżat fil-modalità Tqassim.
+Ixgħel
+Aqleb għal Tqassim
+Aqleb għal Twaħħil
+Strixxa tal-qbid
+Truf tal-iskrin
+Iż-żewġ modalitajiet
+Kalamita tat-twieqi
+Ibdel it-twieqi
+Konfigurazzjoni
+%1 irrisettjat
+Id-defaults ġew irrestawrati
+Defaults
+Imbotta tieqa lejn tarf jew rokna biex tpoġġiha.
+Adatta madwar it-twieqi
+Żomm biex tkabbar
+Uri fejn se tinżel it-tieqa
+Ippawża t-truf tal-iskrin ta' KDE
+Jevita reazzjonijiet doppji. Is-settings ta' KDE tiegħek jibqgħu l-istess.
+Distanza, dewmien, daqs tal-irkejjen
+Distanza mit-tarf
+Dewmien fit-tarf
+Kemm għandek timbotta qabel jirreaġixxi.
+Irrisettja %1
+Fittex
+L-ebda riżultat
+Ipprova fuq l-iskrin
+Dehra
+Stil
+Uża l-kulur tal-enfasi tas-sistema
+Itfi l-kulur tas-sistema l-ewwel.
+Daqs
+Uri l-ismijiet
+Ismijiet tat-tqassimiet u ż-żoni fil-bar.
+%1 fil-bar
+Imġiba
+L-ewwel manku żgħir
+Il-bar jinfetaħ meta tersaq qrib.
+Distanza tal-manku
+Fejn jidher il-manku.
+Forma, ftuħ, għeluq, animazzjoni
+Forma
+Wisa' tat-tqassimiet
+Kollha
+Opaċità
+Ftuħ
+Distanza minn fuq
+Fejn jinfetaħ il-bar.
+Wisa' attiv
+Il-parti tat-tarf ta' fuq li tirreaġixxi.
+Dewmien
+Għeluq
+Distanza għall-għeluq
+Kemm tista' titbiegħed it-tieqa.
+Dewmien tal-għeluq
+Bla xkiel
+Sfumatura
+Distanza taż-żerżiq
+Tul tal-ftuħ
+Tul tal-għeluq
+Kaxkar biex tibdel
+Itlaq tieqa fuq oħra
+Enfasizza t-tieqa l-oħra
+Komuni għall-karatteristiċi kollha.
+Koinċidenza fil-modalità Twaħħil
+Koinċidenza personalizzata
+Mitfi: bħal fil-modalità Tqassim.
+Koinċidenza meħtieġa
+Kemm irid ikun mgħotti qabel ma t-twieqi jinbidlu.
+Editja l-shortcuts
+Erġa' lura
+Waħħal ma'
+Twieqi oħra
+Żomm id-distakk bejn it-twieqi
+Juża d-distakk minn Ġenerali: %1 px.
+Rkejjen
+Saħħa
+Kemm irid ikun qrib tarf biex jeħel.
+Reżistenza għall-koinċidenza
+Iwaqqaf tieqa qabel ma tgħatti oħra.
+Bdil tad-daqs marbut
+Jaħdem anki meta l-kalamita tat-twieqi tkun mitfija.
+Żomm it-truf allinjati
+Ħawwad biex teħles
+Ħawwad il-maws biex tibdel id-daqs ta' tieqa waħda biss.
+Ħammem it-twieqi l-oħra
+Ippawża t-twaħħil tat-twieqi ta' KDE
+Naħa
+Kurva
+Apps esklużi
+Mingħajr animazzjoni
+Klassijiet tat-twieqi li KWin Manager Glide ma jmissx, separati b'virgoli.

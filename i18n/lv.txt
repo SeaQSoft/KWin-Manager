@@ -122,16 +122,11 @@ Priekšskatījumi
 Rādīt priekšskatījumus akcenta krāsā
 KDE ir savas ekrāna malu darbības un sava logu piestiprināšana. Ja šeit ir ieslēgta tā pati funkcija, izslēdziet KDE funkciju: Sistēmas iestatījumi → Logu pārvaldība → Ekrāna malas, kā arī Logu uzvedība → Pārvietošana.
 Piespiediet logu pie ekrāna malas vai stūra, un tas aizpildīs šo daļu. Darbojas ar joslu vai bez tās.
-Pilnekrāns
-Augšējā puse
 Izslēgts
 Malas un stūri
 Izmantot ekrāna malas
-Neatkarīgi no joslas. Katru malu var ieslēgt atsevišķi.
+Neatkarīgi no joslas.
 Augšmala
-Kreisā un labā mala: puse ekrāna
-Apakšmala: apakšējā puse
-Stūri: ceturtdaļa ekrāna
 Gudrā aizpilde
 Pielāgoties jau piestiprinātiem logiem
 Ja apakšā jau ir logs, augšmala dod augšējo pusi, nevis maksimizē. Arī puses un ceturtdaļas atstāj piestiprinātos logus brīvus.
@@ -279,8 +274,6 @@ Spirāle uz iekšu
 Minimizēt
 Tiešraides priekšskatījums
 Izslēgts
-Augšējā mala: pilnekrāns
-Augšējā mala: augšējā puse
 Augšējā mala: maksimizēt
 Velciet logu pret malu…
 Kreisā mala: kreisā puse
@@ -307,28 +300,18 @@ Josla un malas ir izslēgtas – darbojas tikai 2. režīms, un režīma tausti�
 Pārslēgt režīmu
 Nav taustiņa
 Mainīt taustiņu
-KSnapUnity – iestatījumu redaktors
+KWin Manager – iestatījumu redaktors
 Aktīvais režīms
 Piestiprināšanas josla un ekrāna malas
 Noklikšķiniet vai nospiediet %1, lai pārslēgtu režīmu.
 Ieslēgts ir tikai viens režīms.
 Divi logi apmainās vietām: nometiet vienu uz otra vai ar taustiņu.
-Paša KDE maksimizēšana un flīzēšana pie malām – ar kontūru – tiek apturēta, kamēr darbojas KSnapUnity, lai būtu tikai viens priekšskatījums. Jūsu KDE iestatījumi nemainās: izslēdziet šo, atspējojiet vai noņemiet KSnapUnity, un KDE uzvedība atgriežas.
-Tā logu velk tikai viens magnēts. Jūsu KDE iestatījumi nemainās: izslēdziet šo, atspējojiet vai noņemiet KSnapUnity, un KDE piestiprināšana atgriežas.
-Snap Smarter. Work Better.
-K – KWin · Snap – gudrāka piestiprināšana · Unity – viss vienā sistēmā
-Unified
-Visas logu funkcijas vienā sistēmā.
-Natural
-Intuitīva, dabiska logu uzvedība.
-Intelligent
-Gudra izkārtošana un atpazīšana.
-Piestiprināšanas izkārtojumi un automātiska flīzēšana.
-Your Workflow
-Pielāgojas jūsu darba stilam.
+Paša KDE maksimizēšana un flīzēšana pie malām – ar kontūru – tiek apturēta, kamēr darbojas KWin Manager, lai būtu tikai viens priekšskatījums. Jūsu KDE iestatījumi nemainās: izslēdziet šo, atspējojiet vai noņemiet KWin Manager, un KDE uzvedība atgriežas.
+Tā logu velk tikai viens magnēts. Jūsu KDE iestatījumi nemainās: izslēdziet šo, atspējojiet vai noņemiet KWin Manager, un KDE piestiprināšana atgriežas.
+Piestiprini gudrāk. Strādā labāk.
 Piestiprināšana un automātiskā flīzēšana darbojas kā divi režīmi – viens īsinājumtaustiņš pārslēdz starp tiem.
-Atbalstiet KSnapUnity
-Ja jums patīk KSnapUnity, varat atbalstīt tā izstrādi – paldies!
+Atbalstiet KWin Manager
+Ja jums patīk KWin Manager, varat atbalstīt tā izstrādi – paldies!
 Savi izkārtojumi
 Katrs izkārtojums, ko izveidojat lapā Izkārtojumi, var arī kārtot logus – tas parādās augšā. 1. logs saņem 1. zonu utt.; papildu logi dala pēdējo zonu. Ja logu ir mazāk nekā zonu, tiek lietots „Galvenais un kaudze“, lai nepaliktu caurumi.
 Atvērt izkārtojumu veidotāju
@@ -363,9 +346,9 @@ Nav atvērta cita loga
 Velciet logu uz cita, lai tos apmainītu. Nomests uz joslas vai ekrāna malas, tas brīvi peld; „Ļaut logam peldēt“ to atgriež. Atstarpes nāk no lapas Vispārīgi.
 Divi logi apmainās vietām – nometiet vienu uz otra vai izmantojiet taustiņus.
 Galvenais slēdzis vilkšanai un taustiņiem.
-Velciet logu virs cita loga vidus – priekšskatījums rāda divas bultas – un atlaidiet. Automātiskajā flīzēšanā pietiek ar jebkuru vietu virs otra loga.
+Atlaid logu virs cita, un abi samainās vietām.
 Galvenie logi: %1
-KSnapUnity: %1
+KWin Manager: %1
 Automātiskā flīzēšana ieslēgta
 Automātiskā flīzēšana izslēgta
 Atvērt iestatījumu redaktoru
@@ -379,3 +362,177 @@ Režīma pārslēgšana ar:
 Taustiņu maināt iestatījumu redaktorā. Abiem režīmiem vajag automātisku flīzēšanu un joslu vai ekrāna malas.
 Ātrie iestatījumi
 Joslas krāsas:
+Rādīt apmaiņas priekšskatījumu
+Velkot iedegas otra loga vieta.
+Piestiprināt ekrāna stūros
+Izslēgts: logs vienlaikus pielīp tikai pie vienas ekrāna malas un nekad netiek ievilkts stūrī.
+Izmantot paša KWin flīzes (eksperimentāls)
+KWin pats pārvieto kaimiņus, kad velc malu – vienlaikus. Atstarpe pie ekrāna malām ir vienāda, logi neslīd. Tavs flīžu izkārtojums (Meta+T) atgriežas, kad flīzēšana beidzas. “Pa vienam” un šaurāks atsevišķs logs paliek pa vecam.
+Sava jutība 1. režīmā
+Nosaki, cik daudz logam jāpārklāj otrs. Izslēgts: kā 2. režīmā.
+Pārklāšanās
+Cik daudz no otra loga jāpārklāj, pirms tie samainās.
+%1 tagad peld.
+Tikai šoreiz
+Vienmēr šai lietotnei
+Animēt apmaiņu
+Abi logi aizslīd uz jaunajām vietām, vienādi 1. un 2. režīmā. Ilgums ir tāds pats kā automātiskajai flīzēšanai (0 ms: bez animācijas).
+Izveidoja SeaQ. Nav saistīts ar KDE.
+%1 aizstāts ar KWin Manager. Jūsu iestatījumi ir pārņemti.
+Kustība
+Animēt logus
+Logi vienmērīgi slīd un maina izmēru, kad tie piestiprinās, mainās vietām vai tiek izkārtoti.
+KWin Manager Glide nav instalēts. Logi joprojām slīd automātiskajā izkārtošanā un mainot vietas, bet ne piestiprinot.
+KWin Manager Glide ir instalēts, bet izslēgts.
+Ieslēgt efektu
+KDE maksimizēšanas efekts lēkā ar pilna augstuma logiem. KWin Manager Glide var tā vietā animēt maksimizēšanu.
+Ļaut Glide animēt maksimizēšanu
+Logu izvēlētājs
+Pēc piestiprināšanas brīvā vieta rāda jūsu pārējos logus. Noklikšķiniet uz viena, lai aizpildītu vietu, vai velciet to stūrī, lai aizpildītu tikai daļu.
+Rādīt logu izvēlētāju
+Pēc piestiprināšanas ar joslu vai ekrāna malu.
+Rādīt pēc piestiprināšanas ar tastatūru
+Arī tad, ja logs tiek piestiprināts ar īsinājumtaustiņu.
+Pauzēts, kamēr automātiskā izkārtošana kārto logus: tur katram logam ir sava vieta.
+Noklikšķiniet uz loga: tas aizpilda brīvo vietu. Velciet to uz augšējo vai apakšējo daļu (platā vietā pa kreisi vai pa labi): tas aizpilda šo pusi, līdz astotdaļai ekrāna. Ja paliek viens logs, tas pats aizpilda atlikumu; ja vairāki, izvēlētājs parādās atkal. Bultiņas izvēlas, Enter novieto, Esc aizver. X aizver logu kā parasti.
+Turēt, lai uzliktu virsū
+1. režīms: paturiet logu brīdi virs cita, un tas tiek uzlikts virsū, nevis apmainīts.
+Atlaidiet ātrāk, un logi mainās vietām.
+Rādīt pēc maksimizēšanas
+Izvēlētājs aizņem pusi. Tur izvēlēts logs aizsūta maksimizēto uz otru pusi.
+Pa labi
+Pa kreisi
+Apakšā
+Pilnīgi sinhroni
+KWin pats pārvieto blakus esošos logus tajā pašā kadrā. Darbojas piestiprinātiem logiem, ja ārējā mala ir puse no atstarpes; citādi kaimiņi seko kā iepriekš.
+Par
+Papildu
+Katrs logs automātiski saņem savu vietu.
+Jūsu izkārtojumi
+Logs 1 saņem zonu 1 un tā tālāk; papildu logi dala pēdējo zonu. Ja logu ir mazāk nekā zonu, tiek izmantots “Galvenais un kaudze”, lai nepaliktu caurumi.
+Rediģēt izkārtojumus
+Galvenais logs
+Galvenais izmērs
+Izkārtojumam “Galvenais un kaudze”.
+Galvenā puse
+Izkārtojuma noteikumi, viens logs, eksperimentāli
+Viens logs
+Eksperimentāli
+Pauzēts
+Ieslēgts
+Kopīgs visām funkcijām.
+Starp logiem
+Līdz ekrāna malai
+Logi
+Atjaunot izmēru, velkot prom
+Priekšskatījumi akcenta krāsā
+Izslēgts: neitrāls rāmis.
+Piestiprināt
+Pārvietojiet un kārtojiet logus ar tastatūru.
+Pārskats
+Izvēlieties, kā tiek kārtoti jūsu logi.
+Jūs novietojat logus. Tie piestiprinās vietā.
+Logi sakārtojas paši.
+Izkārtošana ir izslēgta. Ieslēdziet to, lai izmantotu abus režīmus.
+Piestiprināšanas josla un ekrāna malas ir izslēgtas. Ieslēdziet vienu, lai izmantotu abus režīmus.
+Mainīt…
+Funkciju ieslēdziet vai izslēdziet tās lapas augšā.
+Velciet logu uz augšu un izvēlieties vietu.
+Piespiediet logu pie malas vai stūra.
+Pēc piestiprināšanas aizpildiet brīvo vietu ar citiem logiem.
+Logi pielīp cits citam un ekrānam.
+Divi logi mainās vietām.
+%1 ir izslēgts. Ieslēdziet to, lai mainītu šos iestatījumus.
+Pauzēts režīmā Piestiprināšana.
+Pauzēts režīmā Izkārtošana.
+Ieslēgt
+Pārslēgties uz izkārtošanu
+Pārslēgties uz piestiprināšanu
+Piestiprināšanas josla
+Ekrāna malas
+Abi režīmi
+Logu magnēts
+Logu apmaiņa
+Iestatīšana
+%1 atiestatīts
+Noklusējuma vērtības atjaunotas
+Noklusējuma vērtības
+Piespiediet logu pie malas vai stūra, lai to novietotu.
+Pielāgot ap logiem
+Turēt, lai paplašinātu
+Rādīt, kur logs nonāks
+Pauzēt KDE ekrāna malas
+Novērš dubultas reakcijas. Jūsu KDE iestatījumi paliek nemainīti.
+Attālums, aizture, stūru izmērs
+Attālums līdz malai
+Malas aizture
+Cik ilgi spiest, pirms tas reaģē.
+Atiestatīt %1
+Meklēt
+Nav rezultātu
+Pārbaudīt uz ekrāna
+Izskats
+Stils
+Izmantot sistēmas akcenta krāsu
+Vispirms izslēdziet sistēmas krāsu.
+Izmērs
+Rādīt nosaukumus
+Izkārtojumu un zonu nosaukumi joslā.
+%1 joslā
+Uzvedība
+Vispirms mazs rokturis
+Josla atveras, kad pietuvojaties.
+Roktura attālums
+Kur parādās rokturis.
+Forma, atvēršana, aizvēršana, animācija
+Forma
+Izkārtojumu platums
+Visi
+Necaurredzamība
+Atvēršana
+Attālums no augšas
+Kur josla atveras.
+Aktīvais platums
+Augšējās malas daļa, kas reaģē.
+Aizture
+Aizvēršana
+Aizvēršanas attālums
+Cik tālu logs drīkst attālināties.
+Aizvēršanas aizture
+Vienmērīgi
+Izgaišana
+Slīdēšanas attālums
+Atvēršanas ilgums
+Aizvēršanas ilgums
+Velciet, lai apmainītu
+Nomest logu uz cita
+Izcelt otru logu
+Kopīgs visām funkcijām.
+Pārklāšanās režīmā Piestiprināšana
+Sava pārklāšanās
+Izslēgts: kā režīmā Izkārtošana.
+Nepieciešamā pārklāšanās
+Cik daudz jāpārklāj, pirms logi mainās vietām.
+Rediģēt īsinājumtaustiņus
+Atsaukt
+Pielipt pie
+Citiem logiem
+Saglabāt atstarpi starp logiem
+Izmanto atstarpi no “Vispārīgi”: %1 px.
+Stūri
+Stiprums
+Cik tuvu malai jābūt, lai pielīptu.
+Pretestība pārklāšanai
+Aptur logu, pirms tas pārklāj citu.
+Saistīta izmēra maiņa
+Darbojas arī tad, ja logu magnēts ir izslēgts.
+Turēt malas līdzinātas
+Sakratiet, lai atlaistu
+Sakratiet peli, lai mainītu tikai viena loga izmēru.
+Aptumšot citus logus
+Pauzēt KDE logu piestiprināšanu
+Puse
+Līkne
+Izslēgtās lietotnes
+Bez animācijas
+Logu klases, kuras KWin Manager Glide neaiztiek, atdalītas ar komatiem.

@@ -122,16 +122,11 @@ Réamhamhairc
 Taispeáin réamhamhairc sa dath aibhsithe
 Tá a ghníomhartha féin d’imill an scáileáin agus a ghreamú fuinneog féin ag KDE. Má tá an ghné chéanna air anseo, cas as gné KDE: Socruithe an Chórais → Bainistíocht Fuinneog → Imill an Scáileáin, agus Iompar Fuinneog → Bogadh.
 Brúigh fuinneog in aghaidh imill nó cúinne den scáileán agus líonfaidh sí an chuid sin. Oibríonn sé leis an mbarra greamaithe nó gan é.
-Lánscáileán
-An leath uachtarach
 As
 Imill agus cúinní
 Úsáid imill an scáileáin
-Neamhspleách ar an mbarra greamaithe. Is féidir gach imeall a chasadh air ar leith.
+Neamhspleách ar an mbarra greamaithe.
 Imeall uachtarach
-Imeall clé agus deas: leath an scáileáin
-Imeall íochtarach: an leath íochtarach
-Cúinní: ceathrú den scáileán
 Líonadh cliste
 Oiriúnaigh do fhuinneoga atá greamaithe cheana
 Má tá fuinneog ag an mbun cheana, tugann an t-imeall uachtarach an leath uachtarach in ionad uasmhéadú. Fágann leatha agus ceathrúna fuinneoga greamaithe saor freisin.
@@ -279,8 +274,6 @@ Bíseach isteach
 Íoslaghdaigh
 Réamhamharc beo
 Múchta
-Imeall barr: lánscáileán
-Imeall barr: an leath uachtair
 Imeall barr: uasmhéadaigh
 Tarraing fuinneog in aghaidh imill…
 Imeall clé: an leath chlé
@@ -307,28 +300,18 @@ Tá an barra agus na himill múchta – níl ach mód 2 ag rith agus ní dhéana
 Athraigh mód
 Gan eochair
 Athraigh eochair
-KSnapUnity – Eagarthóir socruithe
+KWin Manager – Eagarthóir socruithe
 Mód gníomhach
 Barra greamaithe agus imill an scáileáin
 Cliceáil nó brúigh %1 chun an mód a athrú.
 Níl ach mód amháin ar siúl.
 Athraíonn dhá fhuinneog áit: scaoil ceann ar an gceann eile, nó le heochair.
-Cuirtear uasmhéadú agus tíliú KDE féin ag na himill – lena imlíne – ar sos fad a ritheann KSnapUnity, ionas nach mbíonn ach réamhamharc amháin. Ní athraítear do shocruithe KDE: múch é seo, díchumasaigh nó bain KSnapUnity agus tagann iompar KDE ar ais.
-Mar sin ní tharraingíonn ach maighnéad amháin ar fhuinneog. Ní athraítear do shocruithe KDE: múch é seo, díchumasaigh nó bain KSnapUnity agus tagann greamú KDE ar ais.
-Snap Smarter. Work Better.
-K do KWin · Snap do ghreamú níos cliste · Unity do gach rud in aon chóras amháin
-Unified
-Gach gné fuinneoige in aon chóras amháin.
-Natural
-Iompar fuinneog iomasach, nádúrtha.
-Intelligent
-Socrú agus aithint chliste.
-Leagain amach greamaithe agus tíliú uathoibríoch.
-Your Workflow
-Oireann sé don chaoi a n-oibríonn tú.
+Cuirtear uasmhéadú agus tíliú KDE féin ag na himill – lena imlíne – ar sos fad a ritheann KWin Manager, ionas nach mbíonn ach réamhamharc amháin. Ní athraítear do shocruithe KDE: múch é seo, díchumasaigh nó bain KWin Manager agus tagann iompar KDE ar ais.
+Mar sin ní tharraingíonn ach maighnéad amháin ar fhuinneog. Ní athraítear do shocruithe KDE: múch é seo, díchumasaigh nó bain KWin Manager agus tagann greamú KDE ar ais.
+Greamaigh níos cliste. Oibrigh níos fearr.
 Ritheann greamú agus tíliú uathoibríoch mar dhá mhód – aicearra amháin chun athrú eatarthu.
-Tacaigh le KSnapUnity
-Má thaitníonn KSnapUnity leat, is féidir leat tacú lena fhorbairt – go raibh maith agat!
+Tacaigh le KWin Manager
+Má thaitníonn KWin Manager leat, is féidir leat tacú lena fhorbairt – go raibh maith agat!
 Leagain amach féin
 Is féidir le gach leagan amach a thógann tú ar an leathanach Leagain amach fuinneoga a shocrú freisin – feictear thuas é. Faigheann fuinneog 1 crios 1 agus mar sin de; roinneann fuinneoga breise an crios deireanach. Le níos lú fuinneog ná criosanna úsáidtear „Príomh agus cruach“, ionas nach mbíonn poill.
 Oscail tógálaí na leagan amach
@@ -363,9 +346,9 @@ Níl aon fhuinneog eile oscailte
 Tarraing fuinneog ar cheann eile chun iad a mhalartú. Má scaoiltear ar an mbarra nó ar imeall í, bíonn sí ar snámh; tugann „Lig don fhuinneog snámh“ ar ais í. Tagann na bearnaí ón leathanach Ginearálta.
 Athraíonn dhá fhuinneog áit – scaoil ceann ar an gceann eile nó úsáid na heochracha.
 Príomhlasc don tarraingt agus do na heochracha.
-Tarraing fuinneog thar lár fuinneoige eile – taispeánann an réamhamharc dhá shaighead – agus scaoil. Le tíliú uathoibríoch is leor áit ar bith os cionn na fuinneoige eile.
+Scaoil fuinneog os cionn ceann eile agus malartaíonn an dá cheann áiteanna.
 Príomhfhuinneoga: %1
-KSnapUnity: %1
+KWin Manager: %1
 Tíliú uathoibríoch ar siúl
 Tíliú uathoibríoch múchta
 Oscail an t-eagarthóir socruithe
@@ -379,3 +362,177 @@ Athraigh mód le:
 Athraigh an eochair san eagarthóir socruithe. Teastaíonn tíliú uathoibríoch agus an barra nó imill an scáileáin ón dá mhód.
 Socruithe tapa
 Dathanna an bharra:
+Réamhamharc ar an malartú
+Agus tú ag tarraingt, lasann áit na fuinneoige eile.
+Greamaigh i gcúinní an scáileáin
+As: ní ghreamaíonn fuinneog ach d’imeall amháin den scáileán ag an am céanna agus ní tharraingítear isteach i gcúinne í riamh.
+Úsáid tíleanna KWin féin (turgnamhach)
+Bogann KWin na comharsana é féin nuair a tharraingíonn tú imeall – ag an am céanna. Tá an bhearna mar a chéile ag imill an scáileáin, ní shleamhnaíonn fuinneoga. Tagann do leagan amach tíleanna féin (Meta+T) ar ais nuair a stopann an tíliú. Coinníonn “Ceann ar cheann” agus fuinneog aonair níos cúinge an seanbhealach.
+Íogaireacht féin i mód 1
+Socraigh cé mhéad a chaithfidh fuinneog an ceann eile a chlúdach. As: mar a chéile le mód 2.
+Forluí
+An méid den fhuinneog eile a chaithfear a chlúdach sula malartaítear iad.
+Tá %1 ar snámh anois.
+An uair seo amháin
+I gcónaí don aip seo
+Beochan ar an malartú
+Sleamhnaíonn an dá fhuinneog go dtí a n-áit nua, mar an gcéanna i mód 1 agus i mód 2. Is é fad an tíliú uathoibríoch é (0 ms: gan beochan).
+Rinne SeaQ é. Níl baint aige le KDE.
+Cuireadh KWin Manager in áit %1. Tógadh do shocruithe anonn.
+Gluaiseacht
+Beochan ar fhuinneoga
+Sleamhnaíonn fuinneoga agus athraíonn siad méid go réidh nuair a ghreamaíonn, a mhalartaíonn nó a eagraítear iad.
+Níl KWin Manager Glide suiteáilte. Sleamhnaíonn fuinneoga fós le leacú uathoibríoch agus malartú, ach ní le greamú.
+Tá KWin Manager Glide suiteáilte ach múchta.
+Cumasaigh an maisíocht
+Léimeann maisíocht uasmhéadaithe KDE féin le fuinneoga lánairde. Is féidir le KWin Manager Glide an t-uasmhéadú a bheochan ina háit.
+Lig do Glide an t-uasmhéadú a bheochan
+Roghnóir fuinneog
+Tar éis greamaithe taispeánann an spás folamh do chuid fuinneog eile. Cliceáil ar cheann acu chun an spás a líonadh, nó tarraing go cúinne é chun cuid amháin a líonadh.
+Taispeáin an roghnóir fuinneog
+Tar éis greamaithe leis an mbarra nó le himeall scáileáin.
+Taispeáin tar éis greamú ón méarchlár
+Freisin nuair a ghreamaítear fuinneog le haicearra méarchláir.
+Ar sos fad is atá an leacú uathoibríoch ag eagrú na bhfuinneog: ansin tá áit ag gach fuinneog.
+Cliceáil fuinneog: líonann sí an spás folamh. Tarraing go dtí an chuid uachtair nó íochtair í (ar chlé nó ar dheis i spás leathan): líonann sí an leath sin, síos go dtí an t-ochtú cuid den scáileán. Má tá fuinneog amháin fágtha, líonann sí an chuid eile í féin; má tá níos mó ann, tagann an roghnóir arís. Roghnaíonn na saigheada, cuireann Enter i bhfeidhm, dúnann Esc. Dúnann an X fuinneog ar an ngnáthbhealach.
+Coinnigh chun í a chur anuas
+Mód 1: coinnigh fuinneog ar feadh nóiméid os cionn ceann eile agus cuirtear anuas uirthi í in ionad malartaithe.
+Scaoil níos tapúla agus malartaíonn na fuinneoga.
+Taispeáin tar éis uasmhéadaithe
+Tógann an roghnóir leath. Cuireann fuinneog a roghnaítear ansin an fhuinneog uasmhéadaithe go dtí an leath eile.
+Deas
+Clé
+Bun
+Go hiomlán sioncronach
+Bogann KWin féin na fuinneoga in aice láimhe, sa fhráma céanna. Oibríonn sé d'fhuinneoga greamaithe nuair is leath den bhearna an imeall seachtrach; murach sin leanann na comharsana mar a rinne siad cheana.
+Maidir le
+Ardroghanna
+Faigheann gach fuinneog a háit go huathoibríoch.
+Do leagan amach féin
+Faigheann fuinneog 1 crios 1 agus mar sin de; roinneann fuinneoga breise an crios deireanach. Nuair atá níos lú fuinneog ná crios úsáidtear “Príomh agus cruach”, ionas nach bhfágfar poill.
+Cuir leaganacha amach in eagar
+Príomhfhuinneog
+Príomh-mhéid
+Le haghaidh “Príomh agus cruach”.
+Príomhthaobh
+Rialacha leagain amach, fuinneog aonair, turgnamhach
+Fuinneog aonair
+Turgnamhach
+Ar sos
+Ar siúl
+Coiteann do gach gné.
+Idir fuinneoga
+Go himeall an scáileáin
+Fuinneoga
+Athchóirigh an méid nuair a tharraingítear ar shiúl í
+Réamhamhairc i ndath an aibhsithe
+Múchta: fráma neodrach.
+Greamaigh
+Bog agus eagraigh fuinneoga leis an méarchlár.
+Forbhreathnú
+Roghnaigh conas a eagraítear d'fhuinneoga.
+Tusa a chuireann na fuinneoga. Greamaíonn siad ina n-áit.
+Eagraíonn na fuinneoga iad féin.
+Tá an leacú múchta. Cuir ar siúl é chun an dá mhód a úsáid.
+Tá an barra greamaithe agus imill an scáileáin múchta. Cuir ceann ar siúl chun an dá mhód a úsáid.
+Athraigh…
+Cuir gné ar siúl nó as ag barr a leathanaigh.
+Tarraing fuinneog suas agus roghnaigh áit.
+Brúigh fuinneog in aghaidh imill nó cúinne.
+Tar éis greamaithe líon an spás folamh le d'fhuinneoga eile.
+Greamaíonn fuinneoga dá chéile agus don scáileán.
+Malartaíonn dhá fhuinneog áit.
+Tá %1 múchta. Cuir ar siúl é chun na socruithe seo a athrú.
+Ar sos sa mhód Greamú.
+Ar sos sa mhód Leacú.
+Cuir ar siúl
+Athraigh go Leacú
+Athraigh go Greamú
+Barra greamaithe
+Imill an scáileáin
+An dá mhód
+Maighnéad fuinneog
+Fuinneoga a mhalartú
+Socrú
+Athshocraíodh %1
+Athchóiríodh na réamhshocruithe
+Réamhshocruithe
+Brúigh fuinneog in aghaidh imill nó cúinne chun í a chur.
+Oiriúnaigh timpeall ar fhuinneoga
+Coinnigh chun leathnú
+Taispeáin cá dtiocfaidh an fhuinneog
+Cuir imill scáileáin KDE ar sos
+Seachnaíonn sé freagairtí dúbailte. Ní athraítear do shocruithe KDE.
+Fad, moill, méid na gcúinní
+Fad ón imeall
+Moill ag an imeall
+Cé chomh fada brú sula bhfreagraíonn sé.
+Athshocraigh %1
+Cuardaigh
+Gan torthaí
+Tástáil ar an scáileán
+Cuma
+Stíl
+Úsáid dath aibhsithe an chórais
+Múch dath an chórais ar dtús.
+Méid
+Taispeáin ainmneacha
+Ainmneacha leagan amach agus crios sa bharra.
+%1 sa bharra
+Iompar
+Hanla beag ar dtús
+Osclaíonn an barra nuair a thagann tú níos gaire.
+Fad an hanla
+Cá dtagann an hanla.
+Cruth, oscailt, dúnadh, beochan
+Cruth
+Leithead na leaganacha amach
+Gach ceann
+Teimhneacht
+Oscailt
+Fad ón mbarr
+Cá n-osclaíonn an barra.
+Leithead gníomhach
+An chuid den imeall uachtair a fhreagraíonn.
+Moill
+Dúnadh
+Fad dúnta
+Cé chomh fada is féidir leis an bhfuinneog bogadh.
+Moill dúnta
+Réidh
+Céimnigh
+Fad sleamhnaithe
+Fad oscailte
+Fad dúnta ama
+Tarraing chun malartú
+Scaoil fuinneog ar fhuinneog eile
+Aibhsigh an fhuinneog eile
+Coiteann do gach gné.
+Forluí sa mhód Greamú
+Forluí féin
+Múchta: mar atá sa mhód Leacú.
+Forluí riachtanach
+Méid atá le clúdach sula malartaíonn na fuinneoga.
+Cuir aicearraí in eagar
+Cealaigh
+Greamaigh do
+Fuinneoga eile
+Coinnigh an bhearna idir fuinneoga
+Úsáideann an bhearna ó Ginearálta: %1 px.
+Cúinní
+Neart
+Cé chomh gar is gá d'imeall a bheith chun greamú.
+Friotaíocht forluí
+Stopann sé fuinneog sula gclúdaíonn sí ceann eile.
+Athrú méide nasctha
+Oibríonn sé fiú nuair atá maighnéad na bhfuinneog múchta.
+Coinnigh na himill ar líne
+Croith chun scaoileadh
+Croith an luch chun méid fuinneoige amháin a athrú.
+Laghdaigh solas na bhfuinneog eile
+Cuir greamú fuinneog KDE ar sos
+Taobh
+Cuar
+Aipeanna fágtha amach
+Gan beochan
+Aicmí fuinneog nach mbogann KWin Manager Glide, scartha le camóga.

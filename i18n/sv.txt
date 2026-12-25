@@ -122,16 +122,11 @@ Förhandsvisningar
 Visa förhandsvisningar i accentfärgen
 KDE har egna skärmkantsåtgärder och egen fönsterfästning. Om samma funktion är på här, stäng av KDE:s: Systeminställningar → Fönsterhantering → Skärmkanter, samt Fönsterbeteende → Förflyttning.
 Tryck ett fönster mot en kant eller ett hörn av skärmen så fyller det den delen. Fungerar med eller utan fästlisten.
-Helskärm
-Övre halvan
 Av
 Kanter och hörn
 Använd skärmkanter
-Oberoende av fästlisten. Varje kant kan slås på för sig.
+Oberoende av fästlisten.
 Överkant
-Vänster och höger kant: halva skärmen
-Nederkant: nedre halvan
-Hörn: en fjärdedel av skärmen
 Smart fyllning
 Anpassa efter redan fästa fönster
 Finns det redan ett fönster längst ner ger överkanten övre halvan i stället för att maximera. Halvor och fjärdedelar lämnar också fästa fönster fria.
@@ -279,8 +274,6 @@ Spiral inåt
 Minimera
 Liveförhandsvisning
 Avstängt
-Övre kant: helskärm
-Övre kant: övre halvan
 Övre kant: maximera
 Dra ett fönster mot en kant …
 Vänster kant: vänstra halvan
@@ -307,28 +300,18 @@ Fästlisten och kanterna är avstängda – bara läge 2 körs och lägeskommand
 Byt läge
 Ingen tangent
 Ändra tangent
-KSnapUnity – Inställningsredigerare
+KWin Manager – Inställningsredigerare
 Aktivt läge
 Fästlist och skärmkanter
 Klicka eller tryck %1 för att byta läge.
 Bara ett läge är påslaget.
 Två fönster byter plats: släpp det ena på det andra, eller med en tangent.
-KDE:s egen maximering och sida vid sida vid kanterna – med kontur – pausas medan KSnapUnity körs, så att bara en förhandsvisning syns. Dina KDE-inställningar ändras inte: stäng av detta, inaktivera eller ta bort KSnapUnity så är KDE:s beteende tillbaka.
-Så drar bara en magnet i ett fönster. Dina KDE-inställningar ändras inte: stäng av detta, inaktivera eller ta bort KSnapUnity så är KDE:s fästning tillbaka.
-Snap Smarter. Work Better.
-K för KWin · Snap för smartare fästning · Unity för allt i ett system
-Unified
-Alla fönsterfunktioner i ett system.
-Natural
-Intuitivt, naturligt fönsterbeteende.
-Intelligent
-Smart placering och igenkänning.
-Fästlayouter och automatisk sida vid sida.
-Your Workflow
-Passar ditt sätt att arbeta.
+KDE:s egen maximering och sida vid sida vid kanterna – med kontur – pausas medan KWin Manager körs, så att bara en förhandsvisning syns. Dina KDE-inställningar ändras inte: stäng av detta, inaktivera eller ta bort KWin Manager så är KDE:s beteende tillbaka.
+Så drar bara en magnet i ett fönster. Dina KDE-inställningar ändras inte: stäng av detta, inaktivera eller ta bort KWin Manager så är KDE:s fästning tillbaka.
+Fäst smartare. Arbeta bättre.
 Fästning och automatisk sida vid sida körs som två lägen – ett kortkommando växlar mellan dem.
-Stöd KSnapUnity
-Om du gillar KSnapUnity kan du stödja utvecklingen – tack!
+Stöd KWin Manager
+Om du gillar KWin Manager kan du stödja utvecklingen – tack!
 Egna layouter
 Varje layout du bygger på sidan Layouter kan också ordna fönster – den visas ovan. Fönster 1 får zon 1 och så vidare; fler fönster delar den sista zonen. Med färre fönster än zoner används ”Huvud och stapel”, så att inga hål uppstår.
 Öppna layoutbyggaren
@@ -363,9 +346,9 @@ Inget annat fönster öppet
 Dra ett fönster över ett annat för att byta dem. Släpps det på fästlisten eller en skärmkant flyter det fritt; ”Låt fönstret sväva” hämtar tillbaka det. Avstånden kommer från sidan Allmänt.
 Två fönster byter plats – släpp det ena på det andra eller använd tangenterna.
 Huvudbrytare för dragning och tangenterna.
-Dra ett fönster över mitten av ett annat – förhandsvisningen visar två pilar – och släpp. Med automatisk sida vid sida räcker var som helst över det andra fönstret.
+Släpp ett fönster över ett annat så byter de två plats.
 Huvudfönster: %1
-KSnapUnity: %1
+KWin Manager: %1
 Automatisk sida vid sida på
 Automatisk sida vid sida av
 Öppna inställningsredigeraren
@@ -379,3 +362,177 @@ Byt läge med:
 Tangenten ändras i inställningsredigeraren. Båda lägena behöver automatisk sida vid sida och fästlisten eller skärmkanterna.
 Snabbinställningar
 Fästlistens färger:
+Förhandsvisning vid byte
+Medan du drar lyser det andra fönstrets plats upp.
+Fäst i skärmhörn
+Av: ett fönster fäster bara vid en skärmkant åt gången och dras aldrig in i ett hörn.
+Använd KWins egna rutor (experimentellt)
+KWin flyttar grannarna själv när du drar i en kant – samtidigt. Avståndet är lika stort vid skärmkanterna, fönstren glider inte. Din egen rutlayout (Meta+T) kommer tillbaka när placeringen sida vid sida slutar. ”Ett i taget” och ett smalare enskilt fönster använder det gamla sättet.
+Egen känslighet i läge 1
+Bestäm hur mycket ett fönster måste täcka det andra. Av: som i läge 2.
+Överlappning
+Så mycket av det andra fönstret måste vara täckt innan de byter.
+%1 flyter nu.
+Bara den här gången
+Alltid för det här programmet
+Animera byte
+Båda fönstren glider till sin nya plats, likadant i läge 1 och läge 2. Längden är densamma som vid automatisk placering (0 ms: ingen animering).
+Gjord av SeaQ. Inte knuten till KDE.
+%1 ersattes av KWin Manager. Dina inställningar togs över.
+Rörelse
+Animera fönster
+Fönster glider och ändrar storlek mjukt när de fästs, byter plats eller ordnas.
+KWin Manager Glide är inte installerat. Fönster glider fortfarande vid automatisk placering och platsbyte, men inte när de fästs.
+KWin Manager Glide är installerat men avstängt.
+Slå på effekten
+KDE:s egen maximeringseffekt hoppar med fönster i full höjd. KWin Manager Glide kan animera maximeringen i stället.
+Låt Glide animera maximering
+Fönsterväljare
+Efter en fästning visar det lediga utrymmet dina andra fönster. Klicka på ett för att fylla utrymmet, eller dra det till ett hörn för att bara fylla en del.
+Visa fönsterväljaren
+Efter fästning med listen eller en skärmkant.
+Visa efter fästning med tangentbordet
+Även när ett fönster fästs med ett kortkommando.
+Pausad medan automatisk placering ordnar fönstren: där har varje fönster sin plats.
+Klicka på ett fönster: det fyller det lediga utrymmet. Dra det till övre eller nedre delen (vänster eller höger i ett brett utrymme): det fyller den halvan, ner till en åttondel av skärmen. Är ett fönster kvar fyller det resten av sig självt; finns fler visas väljaren igen. Piltangenterna väljer, Enter placerar, Esc stänger. X stänger ett fönster som vanligt.
+Håll för att lägga över
+Läge 1: håll ett fönster en stund över ett annat så läggs det ovanpå i stället för att byta plats.
+Släpp snabbare så byter fönstren plats.
+Visa efter maximering
+Väljaren tar en halva. Ett fönster som väljs där skickar det maximerade till den andra halvan.
+Höger
+Vänster
+Nederst
+Helt synkront
+KWin flyttar själv de angränsande fönstren, i samma bildruta. Gäller fästa fönster när yttermarginalen är halva avståndet; annars följer grannarna som förut.
+Om
+Avancerat
+Varje fönster får sin plats automatiskt.
+Dina layouter
+Fönster 1 får zon 1 och så vidare; fler fönster delar den sista zonen. Med färre fönster än zoner används ”Huvud och stapel” så att inga hål uppstår.
+Redigera layouter
+Huvudfönster
+Huvudstorlek
+För ”Huvud och stapel”.
+Huvudsida
+Layoutregler, ensamt fönster, experimentellt
+Ensamt fönster
+Experimentellt
+Pausad
+På
+Gemensamt för alla funktioner.
+Mellan fönster
+Till skärmkanten
+Fönster
+Återställ storleken när det dras bort
+Förhandsvisningar i accentfärg
+Av: neutral ram.
+Fäst
+Flytta och ordna fönster med tangentbordet.
+Översikt
+Välj hur dina fönster ordnas.
+Du placerar fönstren. De fäster på plats.
+Fönstren ordnar sig själva.
+Placering är av. Slå på den för att använda båda lägena.
+Fästlisten och skärmkanterna är av. Slå på någon för att använda båda lägena.
+Ändra…
+Slå på eller av en funktion högst upp på dess sida.
+Dra ett fönster uppåt och välj en plats.
+Tryck ett fönster mot en kant eller ett hörn.
+Fyll efter en fästning det lediga utrymmet med dina andra fönster.
+Fönster fastnar vid varandra och vid skärmen.
+Två fönster byter plats.
+%1 är av. Slå på det för att ändra dessa inställningar.
+Pausad i läget Fästa.
+Pausad i läget Placering.
+Slå på
+Byt till Placering
+Byt till Fästa
+Fästlist
+Skärmkanter
+Båda lägena
+Fönstermagnet
+Byt fönster
+Inställning
+%1 återställt
+Standardvärden återställda
+Standardvärden
+Tryck ett fönster mot en kant eller ett hörn för att placera det.
+Anpassa runt fönster
+Håll för att utvidga
+Visa var fönstret hamnar
+Pausa KDE:s skärmkanter
+Undviker dubbla reaktioner. Dina KDE-inställningar ändras inte.
+Avstånd, fördröjning, hörnstorlek
+Kantavstånd
+Kantfördröjning
+Hur länge du måste trycka innan det reagerar.
+Återställ %1
+Sök
+Inga träffar
+Testa på skärmen
+Utseende
+Stil
+Använd systemets accentfärg
+Stäng först av systemfärgen.
+Storlek
+Visa namn
+Layout- och zonnamn i listen.
+%1 i listen
+Beteende
+Först ett litet handtag
+Listen öppnas när du kommer närmare.
+Handtagsavstånd
+Där handtaget visas.
+Form, öppning, stängning, animering
+Form
+Layoutbredd
+Alla
+Opacitet
+Öppning
+Avstånd från toppen
+Där listen öppnas.
+Aktiv bredd
+Den del av överkanten som reagerar.
+Fördröjning
+Stängning
+Avstånd för stängning
+Hur långt fönstret får flyttas bort.
+Stängningsfördröjning
+Mjuk
+Tona
+Glidavstånd
+Öppningstid
+Stängningstid
+Dra för att byta
+Släpp ett fönster på ett annat
+Markera det andra fönstret
+Gemensamt för alla funktioner.
+Överlapp i läget Fästa
+Egen överlappning
+Av: som i läget Placering.
+Nödvändig överlappning
+Hur mycket som måste täckas innan fönstren byter plats.
+Redigera kortkommandon
+Ångra
+Fäst vid
+Andra fönster
+Behåll fönsteravståndet
+Använder avståndet från Allmänt: %1 px.
+Hörn
+Styrka
+Hur nära en kant måste vara för att fastna.
+Motstånd mot överlapp
+Stoppar ett fönster innan det täcker ett annat.
+Länkad storleksändring
+Fungerar även när fönstermagneten är av.
+Håll kanterna i linje
+Skaka för att släppa
+Skaka musen för att bara ändra storlek på ett fönster.
+Tona ner andra fönster
+Pausa KDE:s fönsterfästning
+Sida
+Kurva
+Undantagna program
+Inte animerad
+Fönsterklasser som KWin Manager Glide låter vara, åtskilda med kommatecken.

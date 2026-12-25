@@ -122,16 +122,11 @@ Forhåndsvisninger
 Vis forhåndsvisninger i uthevingsfargen
 KDE har egne skjermkanthandlinger og egen vindusfesting. Når samme funksjon er på her, slå av KDEs: Systeminnstillinger → Vindusbehandling → Skjermkanter, og Vindusoppførsel → Flytting.
 Skyv et vindu mot en kant eller et hjørne av skjermen, så fyller det den delen. Virker med eller uten festelinjen.
-Fullskjerm
-Øvre halvdel
 Av
 Kanter og hjørner
 Bruk skjermkanter
-Uavhengig av festelinjen. Hver kant kan slås på for seg.
+Uavhengig av festelinjen.
 Overkant
-Venstre og høyre kant: halve skjermen
-Nederkant: nedre halvdel
-Hjørner: en fjerdedel av skjermen
 Smart fylling
 Tilpass til vinduer som allerede er festet
 Ligger det allerede et vindu nederst, gir overkanten øvre halvdel i stedet for å maksimere. Halvdeler og kvarter lar også festede vinduer være fri.
@@ -279,8 +274,6 @@ Spiral innover
 Minimer
 Direkte forhåndsvisning
 Slått av
-Øvre kant: fullskjerm
-Øvre kant: øvre halvdel
 Øvre kant: maksimer
 Dra et vindu mot en kant …
 Venstre kant: venstre halvdel
@@ -307,28 +300,18 @@ Festelinjen og kantene er slått av – bare modus 2 kjører, og modustasten gj�
 Bytt modus
 Ingen tast
 Endre tast
-KSnapUnity – Innstillingsredigering
+KWin Manager – Innstillingsredigering
 Aktiv modus
 Festelinje og skjermkanter
 Klikk eller trykk %1 for å bytte modus.
 Bare én modus er slått på.
 To vinduer bytter plass: slipp det ene på det andre, eller med en tast.
-KDEs egen maksimering og flislegging ved kantene – med omriss – tar pause mens KSnapUnity kjører, så bare én forhåndsvisning vises. KDE-innstillingene dine endres ikke: slå av dette, deaktiver eller fjern KSnapUnity, og KDEs egen oppførsel er tilbake.
-Slik trekker bare én magnet i et vindu. KDE-innstillingene dine endres ikke: slå av dette, deaktiver eller fjern KSnapUnity, og KDEs egen festing er tilbake.
-Snap Smarter. Work Better.
-K for KWin · Snap for smartere festing · Unity for alt i ett system
-Unified
-Alle vindusfunksjoner i ett system.
-Natural
-Intuitiv, naturlig vindusoppførsel.
-Intelligent
-Smart plassering og gjenkjenning.
-Festeoppsett og automatisk flislegging.
-Your Workflow
-Passer måten du jobber på.
+KDEs egen maksimering og flislegging ved kantene – med omriss – tar pause mens KWin Manager kjører, så bare én forhåndsvisning vises. KDE-innstillingene dine endres ikke: slå av dette, deaktiver eller fjern KWin Manager, og KDEs egen oppførsel er tilbake.
+Slik trekker bare én magnet i et vindu. KDE-innstillingene dine endres ikke: slå av dette, deaktiver eller fjern KWin Manager, og KDEs egen festing er tilbake.
+Fest smartere. Jobb bedre.
 Festing og automatisk flislegging kjører som to moduser – én snarvei bytter mellom dem.
-Støtt KSnapUnity
-Liker du KSnapUnity, kan du støtte utviklingen – takk!
+Støtt KWin Manager
+Liker du KWin Manager, kan du støtte utviklingen – takk!
 Egne oppsett
 Hvert oppsett du bygger på siden Oppsett kan også ordne vinduer – det vises over. Vindu 1 får sone 1 og så videre; flere vinduer deler den siste sonen. Med færre vinduer enn soner brukes «Hoved og stabel», så det ikke blir hull.
 Åpne oppsettbyggeren
@@ -363,9 +346,9 @@ Ingen andre vinduer åpne
 Dra et vindu over på et annet for å bytte dem. Slipper du det på festelinjen eller en skjermkant, flyter det fritt; «La vinduet sveve» henter det tilbake. Mellomrommene kommer fra siden Generelt.
 To vinduer bytter plass – slipp det ene på det andre eller bruk tastene.
 Hovedbryter for dra og tastene.
-Dra et vindu over midten av et annet – forhåndsvisningen viser to piler – og slipp. Med automatisk flislegging holder det hvor som helst over det andre vinduet.
+Slipp et vindu over et annet, så bytter de to plass.
 Hovedvinduer: %1
-KSnapUnity: %1
+KWin Manager: %1
 Automatisk flislegging på
 Automatisk flislegging av
 Åpne innstillingsredigeringen
@@ -379,3 +362,177 @@ Bytt modus med:
 Tasten endres i innstillingsredigeringen. Begge modusene trenger automatisk flislegging og festelinjen eller skjermkantene.
 Hurtiginnstillinger
 Festelinjens farger:
+Forhåndsvisning ved bytte
+Mens du drar, lyser plassen til det andre vinduet opp.
+Fest i skjermhjørner
+Av: et vindu fester seg bare til én skjermkant om gangen og trekkes aldri inn i et hjørne.
+Bruk KWins egne fliser (eksperimentell)
+KWin flytter naboene selv når du drar i en kant – samtidig. Avstanden er like stor ved skjermkantene, vinduene glir ikke. Ditt eget flisoppsett (Meta+T) kommer tilbake når flisleggingen stopper. «Ett om gangen» og et smalere enkeltvindu bruker den gamle måten.
+Egen følsomhet i modus 1
+Bestem hvor mye et vindu må dekke det andre. Av: som i modus 2.
+Overlapp
+Så mye av det andre vinduet må være dekket før de bytter.
+%1 flyter nå.
+Bare denne gangen
+Alltid for dette programmet
+Animer bytte
+Begge vinduene glir til sin nye plass, likt i modus 1 og modus 2. Varigheten er den fra automatisk flislegging (0 ms: ingen animasjon).
+Laget av SeaQ. Ikke tilknyttet KDE.
+%1 ble erstattet av KWin Manager. Innstillingene dine ble tatt over.
+Bevegelse
+Animer vinduer
+Vinduer glir og endrer størrelse mykt når de festes, bytter plass eller ordnes.
+KWin Manager Glide er ikke installert. Vinduer glir fortsatt ved automatisk flislegging og bytte, men ikke når de festes.
+KWin Manager Glide er installert, men slått av.
+Slå på effekten
+KDEs egen maksimeringseffekt hopper med vinduer i full høyde. KWin Manager Glide kan animere maksimeringen i stedet.
+La Glide animere maksimering
+Vindusvelger
+Etter en festing viser det ledige området de andre vinduene dine. Klikk på ett for å fylle området, eller dra det til et hjørne for bare å fylle en del.
+Vis vindusvelgeren
+Etter festing med linjen eller en skjermkant.
+Vis etter festing med tastaturet
+Også når et vindu festes med en hurtigtast.
+Satt på pause mens automatisk flislegging ordner vinduene: der har hvert vindu sin plass.
+Klikk på et vindu: det fyller det ledige området. Dra det til øvre eller nedre del (venstre eller høyre i et bredt område): det fyller den halvdelen, ned til en åttendedel av skjermen. Er det ett vindu igjen, fyller det resten selv; er det flere, vises velgeren igjen. Piltastene velger, Enter plasserer, Esc lukker. X lukker et vindu på vanlig måte.
+Hold for å legge over
+Modus 1: hold et vindu et øyeblikk over et annet, så legges det oppå i stedet for å bytte.
+Slipp raskere, så bytter vinduene plass.
+Vis etter maksimering
+Velgeren tar en halvdel. Et vindu valgt der sender det maksimerte til den andre halvdelen.
+Høyre
+Venstre
+Nederst
+Helt synkront
+KWin flytter selv de tilstøtende vinduene, i samme bilde. Gjelder festede vinduer når yttermargen er halvparten av avstanden; ellers følger naboene som før.
+Om
+Avansert
+Hvert vindu får plassen sin automatisk.
+Dine oppsett
+Vindu 1 får sone 1 og så videre; flere vinduer deler den siste sonen. Med færre vinduer enn soner brukes «Hoved og stabel», så det ikke blir hull.
+Rediger oppsett
+Hovedvindu
+Hovedstørrelse
+For «Hoved og stabel».
+Hovedside
+Oppsettregler, enkelt vindu, eksperimentelt
+Enkelt vindu
+Eksperimentelt
+Satt på pause
+På
+Felles for alle funksjoner.
+Mellom vinduer
+Til skjermkanten
+Vinduer
+Gjenopprett størrelsen når det dras bort
+Forhåndsvisninger i aksentfarge
+Av: nøytral ramme.
+Fest
+Flytt og ordne vinduer med tastaturet.
+Oversikt
+Velg hvordan vinduene dine ordnes.
+Du plasserer vinduene. De festes på plass.
+Vinduene ordner seg selv.
+Flislegging er av. Slå den på for å bruke begge modusene.
+Festelinjen og skjermkantene er av. Slå på en av dem for å bruke begge modusene.
+Endre …
+Slå en funksjon av eller på øverst på siden dens.
+Dra et vindu opp og velg en plass.
+Skyv et vindu mot en kant eller et hjørne.
+Fyll etter en festing det ledige området med de andre vinduene dine.
+Vinduer fester seg til hverandre og til skjermen.
+To vinduer bytter plass.
+%1 er av. Slå det på for å endre disse innstillingene.
+Satt på pause i modusen Festing.
+Satt på pause i modusen Flislegging.
+Slå på
+Bytt til Flislegging
+Bytt til Festing
+Festelinje
+Skjermkanter
+Begge moduser
+Vindusmagnet
+Bytt vinduer
+Oppsett
+%1 tilbakestilt
+Standardverdier gjenopprettet
+Standardverdier
+Skyv et vindu mot en kant eller et hjørne for å plassere det.
+Tilpass rundt vinduer
+Hold for å utvide
+Vis hvor vinduet havner
+Sett KDEs skjermkanter på pause
+Unngår doble reaksjoner. KDE-innstillingene dine endres ikke.
+Avstand, forsinkelse, hjørnestørrelse
+Kantavstand
+Kantforsinkelse
+Hvor lenge du må skyve før det reagerer.
+Tilbakestill %1
+Søk
+Ingen treff
+Test på skjermen
+Utseende
+Stil
+Bruk systemets aksentfarge
+Slå først av systemfargen.
+Størrelse
+Vis navn
+Oppsett- og sonenavn i linjen.
+%1 i linjen
+Oppførsel
+Først et lite håndtak
+Linjen åpnes når du kommer nærmere.
+Håndtaksavstand
+Hvor håndtaket vises.
+Form, åpning, lukking, animasjon
+Form
+Oppsettbredde
+Alle
+Dekkevne
+Åpning
+Avstand fra toppen
+Hvor linjen åpnes.
+Aktiv bredde
+Den delen av toppkanten som reagerer.
+Forsinkelse
+Lukking
+Avstand før lukking
+Hvor langt vinduet kan flyttes bort.
+Lukkeforsinkelse
+Myk
+Ton
+Glideavstand
+Åpningstid
+Lukketid
+Dra for å bytte
+Slipp et vindu på et annet
+Fremhev det andre vinduet
+Felles for alle funksjoner.
+Overlapp i modusen Festing
+Egen overlapp
+Av: som i modusen Flislegging.
+Nødvendig overlapp
+Hvor mye som må dekkes før vinduene bytter plass.
+Rediger hurtigtaster
+Angre
+Fest til
+Andre vinduer
+Behold vindusavstanden
+Bruker avstanden fra Generelt: %1 px.
+Hjørner
+Styrke
+Hvor nær en kant må være for å feste seg.
+Motstand mot overlapp
+Stopper et vindu før det dekker et annet.
+Koblet størrelsesendring
+Virker også når vindusmagneten er av.
+Hold kantene på linje
+Rist for å slippe
+Rist musen for bare å endre størrelse på ett vindu.
+Ton ned andre vinduer
+Sett KDEs vindusfesting på pause
+Side
+Kurve
+Utelatte programmer
+Ikke animert
+Vindusklasser som KWin Manager Glide lar være, skilt med komma.

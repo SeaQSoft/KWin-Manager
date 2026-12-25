@@ -122,16 +122,11 @@ Pregledi
 Prikaži preglede u boji isticanja
 KDE ima vlastite radnje ivica ekrana i vlastito prianjanje prozora. Ako je ovdje uključena ista funkcija, isključite KDE-ovu: Sistemske postavke → Upravljanje prozorima → Ivice ekrana, i Ponašanje prozora → Pomjeranje.
 Pritisnite prozor uz ivicu ili ugao ekrana i on ispuni taj dio. Radi sa trakom ili bez nje.
-Cijeli ekran
-Gornja polovina
 Isključeno
 Ivice i uglovi
 Koristi ivice ekrana
-Nezavisno od trake. Svaka ivica se uključuje zasebno.
+Nezavisno od trake.
 Gornja ivica
-Lijeva i desna ivica: pola ekrana
-Donja ivica: donja polovina
-Uglovi: četvrtina ekrana
 Pametno popunjavanje
 Prilagodi se već prilijepljenim prozorima
 Ako je dolje već prozor, gornja ivica daje gornju polovinu umjesto maksimiziranja. I polovine i četvrtine ostavljaju prilijepljene prozore slobodnim.
@@ -279,8 +274,6 @@ Spirala prema unutra
 Minimiziraj
 Pregled uživo
 Isključeno
-Gornja ivica: cijeli ekran
-Gornja ivica: gornja polovina
 Gornja ivica: maksimiziraj
 Povuci prozor prema ivici…
 Lijeva ivica: lijeva polovina
@@ -307,28 +300,18 @@ Traka i ivice ekrana su isključeni – radi samo način 2, a prečica za način
 Promijeni način
 Nema tipke
 Promijeni tipku
-KSnapUnity – uređivač postavki
+KWin Manager – uređivač postavki
 Aktivni način
 Traka za prianjanje i ivice ekrana
 Klikni ili pritisni %1 za promjenu načina.
 Uključen je samo jedan način.
 Dva prozora mijenjaju mjesta: spusti jedan na drugi ili tipkom.
-KDE-ovo maksimiziranje i popločavanje na ivicama – s obrisom – pauzira dok radi KSnapUnity, pa se vidi samo jedan pregled. Postavke KDE-a se ne mijenjaju: isključi ovo, deaktiviraj ili ukloni KSnapUnity i KDE-ovo ponašanje se vraća.
-Tako samo jedan magnet vuče prozor. Postavke KDE-a se ne mijenjaju: isključi ovo, deaktiviraj ili ukloni KSnapUnity i KDE-ovo prianjanje se vraća.
-Snap Smarter. Work Better.
-K za KWin · Snap za pametnije prianjanje · Unity za sve u jednom sistemu
-Unified
-Sve funkcije prozora u jednom sistemu.
-Natural
-Intuitivno, prirodno ponašanje prozora.
-Intelligent
-Pametno raspoređivanje i prepoznavanje.
-Rasporedi za prianjanje i automatsko popločavanje.
-Your Workflow
-Prilagođava se tvom načinu rada.
+KDE-ovo maksimiziranje i popločavanje na ivicama – s obrisom – pauzira dok radi KWin Manager, pa se vidi samo jedan pregled. Postavke KDE-a se ne mijenjaju: isključi ovo, deaktiviraj ili ukloni KWin Manager i KDE-ovo ponašanje se vraća.
+Tako samo jedan magnet vuče prozor. Postavke KDE-a se ne mijenjaju: isključi ovo, deaktiviraj ili ukloni KWin Manager i KDE-ovo prianjanje se vraća.
+Pametnije prianjanje. Bolji rad.
 Prianjanje i automatsko popločavanje rade kao dva načina – jedna prečica ih mijenja.
-Podrži KSnapUnity
-Ako ti se sviđa KSnapUnity, možeš podržati razvoj – hvala!
+Podrži KWin Manager
+Ako ti se sviđa KWin Manager, možeš podržati razvoj – hvala!
 Vlastiti rasporedi
 Svaki raspored sa stranice Rasporedi može i raspoređivati prozore – pojavljuje se iznad. Prozor 1 dobija zonu 1 i tako dalje; dodatni prozori dijele zadnju zonu. Ako je prozora manje od zona, koristi se „Glavni i gomila“, da ne bude rupa.
 Otvori graditelj rasporeda
@@ -363,9 +346,9 @@ Nema drugog otvorenog prozora
 Povuci prozor na drugi da ih zamijeniš. Spušten na traku ili ivicu ekrana, lebdi slobodno; „Pusti prozor da lebdi“ ga vraća. Razmaci dolaze sa stranice Opće.
 Dva prozora mijenjaju mjesta – spusti jedan na drugi ili koristi tipke.
 Glavni prekidač za povlačenje i tipke.
-Povuci prozor preko sredine drugog – pregled pokazuje dvije strelice – i pusti. Kod automatskog popločavanja dovoljno je bilo gdje iznad drugog prozora.
+Pustite prozor iznad drugog i dva prozora zamijene mjesta.
 Glavni prozori: %1
-KSnapUnity: %1
+KWin Manager: %1
 Automatsko popločavanje uključeno
 Automatsko popločavanje isključeno
 Otvori uređivač postavki
@@ -379,3 +362,177 @@ Promjena načina:
 Tipku mijenjaš u uređivaču postavki. Oba načina trebaju automatsko popločavanje i traku ili ivice ekrana.
 Brze postavke
 Boje trake:
+Pregled zamjene
+Tokom povlačenja zasvijetli mjesto drugog prozora.
+Prianjanje u uglove ekrana
+Isključeno: prozor prianja samo uz jednu ivicu ekrana odjednom i nikad se ne povlači u ugao.
+Koristi KWinove vlastite pločice (eksperimentalno)
+KWin sam pomjera susjedne prozore kad povlačite ivicu – istovremeno. Razmak je na ivicama ekrana jednak, prozori ne klize. Vaš vlastiti raspored pločica (Meta+T) vraća se kad popločavanje prestane. „Jedan po jedan” i uži pojedinačni prozor ostaju na stari način.
+Vlastita osjetljivost u načinu 1
+Odredite koliko prozor mora prekriti drugi. Isključeno: kao u načinu 2.
+Preklapanje
+Koliko drugog prozora mora biti prekriveno prije zamjene.
+%1 sada pluta.
+Samo ovaj put
+Uvijek za ovu aplikaciju
+Animiraj zamjenu
+Oba prozora kliznu na novo mjesto, jednako u načinu 1 i 2. Trajanje je kao kod automatskog popločavanja (0 ms: bez animacije).
+Napravio SeaQ. Nije povezano s KDE-om.
+%1 je zamijenjen programom KWin Manager. Vaše postavke su preuzete.
+Pokret
+Animiraj prozore
+Prozori glatko klize i mijenjaju veličinu pri prianjanju, zamjeni ili slaganju.
+KWin Manager Glide nije instaliran. Prozori i dalje klize pri automatskom slaganju i zamjeni, ali ne pri prianjanju.
+KWin Manager Glide je instaliran, ali isključen.
+Uključi efekat
+Vlastiti efekat maksimiziranja u KDE-u skače kod prozora pune visine. KWin Manager Glide umjesto njega može animirati maksimiziranje.
+Neka Glide animira maksimiziranje
+Izbor prozora
+Nakon prianjanja slobodan prostor prikazuje vaše ostale prozore. Kliknite jedan da popuni prostor ili ga povucite u ugao da popuni samo dio.
+Prikaži izbor prozora
+Nakon prianjanja trakom ili ivicom ekrana.
+Prikaži nakon prianjanja tastaturom
+I kad prozor prione prečicom na tastaturi.
+Pauzirano dok automatsko slaganje slaže prozore: tamo svaki prozor ima svoje mjesto.
+Kliknite prozor: popunjava slobodan prostor. Povucite ga u gornji ili donji dio (kod širokog prostora lijevo ili desno): popunjava tu polovinu, sve do osmine ekrana. Ako ostane jedan prozor, sam popunjava ostatak; ako ih je više, izbor se ponovo pojavljuje. Strelice biraju, Enter postavlja, Esc zatvara. X zatvara prozor na uobičajen način.
+Zadrži za polaganje preko
+Način 1: zadržite prozor trenutak iznad drugog i on se polaže preko umjesto zamjene.
+Pustite brže i prozori se zamijene.
+Prikaži nakon maksimiziranja
+Izbor zauzima polovinu. Prozor izabran tamo šalje maksimizirani u drugu polovinu.
+Desno
+Lijevo
+Dole
+Potpuno usklađeno
+KWin sam pomjera susjedne prozore, u istoj slici. Radi za prionule prozore kad je vanjska margina polovina razmaka; inače susjedi prate kao prije.
+O programu
+Napredno
+Svaki prozor automatski dobija svoje mjesto.
+Vaši rasporedi
+Prozor 1 dobija zonu 1 i tako dalje; dodatni prozori dijele posljednju zonu. Kad ima manje prozora nego zona koristi se „Glavni i gomila”, da ne ostanu rupe.
+Uredi rasporede
+Glavni prozor
+Glavna veličina
+Za „Glavni i gomila”.
+Glavna strana
+Pravila rasporeda, jedan prozor, eksperimentalno
+Jedan prozor
+Eksperimentalno
+Pauzirano
+Uključeno
+Zajedničko za sve funkcije.
+Između prozora
+Do ivice ekrana
+Prozori
+Vrati veličinu pri odvlačenju
+Pregledi u boji naglaska
+Isključeno: neutralan okvir.
+Prianjanje
+Pomjerajte i slažite prozore tastaturom.
+Pregled
+Izaberite kako se prozori slažu.
+Vi postavljate prozore. Oni prianjaju na mjesto.
+Prozori se slažu sami.
+Slaganje je isključeno. Uključite ga da koristite oba načina.
+Traka za prianjanje i ivice ekrana su isključene. Uključite jedno da koristite oba načina.
+Promijeni…
+Uključite ili isključite funkciju na vrhu njene stranice.
+Povucite prozor prema gore i izaberite mjesto.
+Pritisnite prozor uz ivicu ili ugao.
+Nakon prianjanja popunite slobodan prostor ostalim prozorima.
+Prozori se lijepe jedan za drugi i za ekran.
+Dva prozora mijenjaju mjesta.
+%1 je isključeno. Uključite ga da promijenite ove postavke.
+Pauzirano u načinu Prianjanje.
+Pauzirano u načinu Slaganje.
+Uključi
+Pređi na Slaganje
+Pređi na Prianjanje
+Traka za prianjanje
+Ivice ekrana
+Oba načina
+Magnet prozora
+Zamjena prozora
+Postavljanje
+%1: vraćeno
+Zadane vrijednosti vraćene
+Zadane vrijednosti
+Pritisnite prozor uz ivicu ili ugao da ga postavite.
+Uklopi oko prozora
+Zadrži za širenje
+Prikaži gdje će prozor pasti
+Pauziraj ivice ekrana u KDE-u
+Sprječava dvostruke reakcije. Vaše KDE postavke ostaju nepromijenjene.
+Udaljenost, kašnjenje, veličina uglova
+Udaljenost od ivice
+Kašnjenje na ivici
+Koliko dugo gurati prije nego što reaguje.
+Vrati: %1
+Pretraga
+Nema rezultata
+Isprobaj na ekranu
+Izgled
+Stil
+Koristi sistemsku boju naglaska
+Najprije isključite sistemsku boju.
+Veličina
+Prikaži nazive
+Nazivi rasporeda i zona u traci.
+%1 u traci
+Ponašanje
+Najprije mala ručka
+Traka se otvara kad se približite.
+Udaljenost ručke
+Gdje se ručka pojavljuje.
+Oblik, otvaranje, zatvaranje, animacija
+Oblik
+Širina rasporeda
+Svi
+Neprozirnost
+Otvaranje
+Udaljenost od vrha
+Gdje se traka otvara.
+Aktivna širina
+Dio gornje ivice koji reaguje.
+Kašnjenje
+Zatvaranje
+Udaljenost za zatvaranje
+Koliko se daleko prozor smije udaljiti.
+Kašnjenje zatvaranja
+Glatko
+Pretapanje
+Dužina klizanja
+Trajanje otvaranja
+Trajanje zatvaranja
+Povuci za zamjenu
+Pusti prozor na drugi
+Istakni drugi prozor
+Zajedničko za sve funkcije.
+Preklapanje u načinu Prianjanje
+Vlastito preklapanje
+Isključeno: kao u načinu Slaganje.
+Potrebno preklapanje
+Koliko mora biti pokriveno prije nego što se prozori zamijene.
+Uredi prečice
+Poništi
+Prianjaj uz
+Druge prozore
+Zadrži razmak između prozora
+Koristi razmak iz Općenito: %1 px.
+Uglovi
+Jačina
+Koliko blizu ivica mora biti da bi prionula.
+Otpor preklapanju
+Zaustavlja prozor prije nego što prekrije drugi.
+Povezana promjena veličine
+Radi i kad je magnet za prozore isključen.
+Drži ivice poravnatim
+Protresi za otpuštanje
+Protresite miš da promijenite veličinu samo jednog prozora.
+Zatamni ostale prozore
+Pauziraj prianjanje prozora u KDE-u
+Strana
+Kriva
+Izostavljene aplikacije
+Bez animacije
+Klase prozora koje KWin Manager Glide ne dira, odvojene zarezima.

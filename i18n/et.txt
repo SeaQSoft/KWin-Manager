@@ -122,16 +122,11 @@ Eelvaated
 Näita eelvaateid rõhuvärviga
 KDE-l on oma ekraaniserva toimingud ja oma akende haakimine. Kui sama funktsioon on siin sees, lülita KDE oma välja: Süsteemi seadistused → Aknahaldus → Ekraani servad ning Akende käitumine → Liigutamine.
 Lükka aken vastu ekraani serva või nurka ja see täidab selle osa. Töötab haakeribaga või ilma.
-Täisekraan
-Ülemine pool
 Väljas
 Servad ja nurgad
 Kasuta ekraani servi
-Haakeribast sõltumatu. Iga serva saab eraldi sisse lülitada.
+Haakeribast sõltumatu.
 Ülaserv
-Vasak ja parem serv: pool ekraani
-Alaserv: alumine pool
-Nurgad: veerand ekraanist
 Nutikas täitmine
 Kohandu juba haagitud akendega
 Kui all on juba aken, annab ülaserv maksimeerimise asemel ülemise poole. Ka pooled ja veerandid jätavad haagitud aknad vabaks.
@@ -279,8 +274,6 @@ Spiraal sissepoole
 Minimeeri
 Reaalajas eelvaade
 Välja lülitatud
-Ülemine serv: täisekraan
-Ülemine serv: ülemine pool
 Ülemine serv: maksimeeri
 Lohista aken vastu serva…
 Vasak serv: vasak pool
@@ -307,28 +300,18 @@ Haakeriba ja servad on välja lülitatud – töötab ainult režiim 2 ja režii
 Vaheta režiimi
 Klahv puudub
 Muuda klahvi
-KSnapUnity – seadete redaktor
+KWin Manager – seadete redaktor
 Aktiivne režiim
 Haakeriba ja ekraani servad
 Klõpsa või vajuta %1 režiimi vahetamiseks.
 Sisse on lülitatud ainult üks režiim.
 Kaks akent vahetavad kohad: lase üks teisele või klahviga.
-KDE enda maksimeerimine ja paanimine servadel – koos piirjoonega – peatub, kuni KSnapUnity töötab, nii et näha on vaid üks eelvaade. Su KDE seaded ei muutu: lülita see välja, keela või eemalda KSnapUnity ja KDE käitumine on tagasi.
-Nii tõmbab akent ainult üks magnet. Su KDE seaded ei muutu: lülita see välja, keela või eemalda KSnapUnity ja KDE haakimine on tagasi.
-Snap Smarter. Work Better.
-K nagu KWin · Snap nagu nutikam haakimine · Unity nagu kõik ühes süsteemis
-Unified
-Kõik aknafunktsioonid ühes süsteemis.
-Natural
-Intuitiivne, loomulik akende käitumine.
-Intelligent
-Nutikas paigutus ja tuvastus.
-Haakepaigutused ja automaatne paanimine.
-Your Workflow
-Sobib sinu tööviisiga.
+KDE enda maksimeerimine ja paanimine servadel – koos piirjoonega – peatub, kuni KWin Manager töötab, nii et näha on vaid üks eelvaade. Su KDE seaded ei muutu: lülita see välja, keela või eemalda KWin Manager ja KDE käitumine on tagasi.
+Nii tõmbab akent ainult üks magnet. Su KDE seaded ei muutu: lülita see välja, keela või eemalda KWin Manager ja KDE haakimine on tagasi.
+Kinnita targemalt. Tööta paremini.
 Haakimine ja automaatne paanimine töötavad kahe režiimina – üks kiirklahv vahetab nende vahel.
-Toeta KSnapUnity’t
-Kui KSnapUnity sulle meeldib, saad selle arendust toetada – aitäh!
+Toeta KWin Manageri
+Kui KWin Manager sulle meeldib, saad selle arendust toetada – aitäh!
 Omad paigutused
 Iga paigutus, mille ehitad lehel Paigutused, oskab ka aknaid paigutada – see ilmub ülal. Aken 1 saab tsooni 1 ja nii edasi; lisaaknad jagavad viimast tsooni. Kui aknaid on vähem kui tsoone, kasutatakse „Pea ja virn“, et auke ei tekiks.
 Ava paigutuste ehitaja
@@ -363,9 +346,9 @@ Teist avatud akent pole
 Lohista aken teisele, et neid vahetada. Haakeribale või ekraani servale lastuna hõljub see vabalt; „Lase aknal hõljuda“ toob selle tagasi. Vahed tulevad lehelt Üldine.
 Kaks akent vahetavad kohad – lase üks teisele või kasuta klahve.
 Pealüliti lohistamisele ja klahvidele.
-Lohista aken teise keskele – eelvaade näitab kahte noolt – ja lase lahti. Automaatse paanimise korral piisab ükskõik kus teise akna kohal.
+Lase aken teise kohal lahti ja need kaks vahetavad kohad.
 Peaaknaid: %1
-KSnapUnity: %1
+KWin Manager: %1
 Automaatne paanimine sees
 Automaatne paanimine väljas
 Ava seadete redaktor
@@ -379,3 +362,177 @@ Vaheta režiimi klahviga:
 Klahvi muudad seadete redaktoris. Mõlemad režiimid vajavad automaatset paanimist ja haakeriba või ekraani servi.
 Kiirseaded
 Haakeriba värvid:
+Vahetuse eelvaade
+Lohistamise ajal süttib teise akna koht.
+Kinnitu ekraani nurkadesse
+Väljas: aken kleepub korraga ainult ühe ekraaniserva külge ega tõmmata seda kunagi nurka.
+Kasuta KWini enda paane (katseline)
+KWin liigutab naabreid ise, kui lohistad serva – samal ajal. Vahe on ekraani servades sama, aknad ei libise. Sinu enda paanipaigutus (Meta+T) tuleb tagasi, kui paanimine lõpeb. „Üks korraga“ ja kitsam üksik aken jäävad vanaviisi.
+Oma tundlikkus režiimis 1
+Määra, kui palju peab aken teist katma. Väljas: nagu režiimis 2.
+Kattuvus
+Nii palju teisest aknast peab olema kaetud, enne kui vahetatakse.
+%1 hõljub nüüd.
+Ainult seekord
+Alati selle rakenduse puhul
+Animeeri vahetust
+Mõlemad aknad libisevad oma uude kohta, režiimides 1 ja 2 ühtemoodi. Kestus on sama mis automaatsel paanimisel (0 ms: animatsioon puudub).
+Teinud SeaQ. Pole KDE-ga seotud.
+%1 asendati KWin Manageriga. Sinu seaded võeti üle.
+Liikumine
+Animeeri aknaid
+Aknad libisevad ja muudavad suurust sujuvalt, kui need kinnituvad, vahetuvad või paigutuvad.
+KWin Manager Glide pole paigaldatud. Aknad libisevad ikka automaatsel paigutusel ja vahetamisel, aga mitte kinnitamisel.
+KWin Manager Glide on paigaldatud, kuid välja lülitatud.
+Lülita efekt sisse
+KDE enda maksimeerimisefekt hüppab täiskõrgusega akende puhul. KWin Manager Glide saab maksimeerimist selle asemel animeerida.
+Lase Glide'il maksimeerimist animeerida
+Aknavalija
+Pärast kinnitamist näitab vaba ala sinu teisi aknaid. Klõpsa ühel, et ala täita, või lohista see nurka, et täita vaid osa.
+Näita aknavalijat
+Pärast kinnitamist riba või ekraaniservaga.
+Näita pärast klaviatuuriga kinnitamist
+Ka siis, kui aken kinnitatakse kiirklahviga.
+Peatatud, kuni automaatne paigutus aknaid korraldab: seal on igal aknal oma koht.
+Klõpsa aknal: see täidab vaba ala. Lohista see üla- või alaossa (laial alal vasakule või paremale): see täidab selle poole, kuni kaheksandikuni ekraanist. Kui alles on üks aken, täidab see ülejäänu ise; kui mitu, ilmub valija uuesti. Nooleklahvid valivad, Enter paigutab, Esc sulgeb. X sulgeb akna tavalisel viisil.
+Hoia, et peale panna
+Režiim 1: hoia akent hetk teise kohal ja see pannakse peale, mitte ei vahetata.
+Lase kiiremini lahti ja aknad vahetavad kohad.
+Näita pärast maksimeerimist
+Valija võtab ühe poole. Seal valitud aken saadab maksimeeritud akna teisele poolele.
+Parem
+Vasak
+All
+Täiesti sünkroonne
+KWin liigutab naaberaknaid ise, samas kaadris. Töötab kinnitatud akende puhul, kui välisveeris on pool vahest; muidu järgivad naabrid nagu varem.
+Teave
+Täpsemalt
+Iga aken saab oma koha automaatselt.
+Sinu paigutused
+Aken 1 saab tsooni 1 ja nii edasi; lisaaknad jagavad viimast tsooni. Kui aknaid on vähem kui tsoone, kasutatakse paigutust „Põhiaken ja virn”, et auke ei tekiks.
+Muuda paigutusi
+Peaaken
+Põhisuurus
+Paigutusele „Põhiaken ja virn”.
+Põhipool
+Paigutusreeglid, üksik aken, katseline
+Üksik aken
+Katseline
+Peatatud
+Sees
+Ühine kõigile funktsioonidele.
+Akende vahel
+Ekraani servani
+Aknad
+Taasta suurus eemale lohistamisel
+Eelvaated rõhuvärviga
+Väljas: neutraalne raam.
+Kinnita
+Liiguta ja korralda aknaid klaviatuuriga.
+Ülevaade
+Vali, kuidas su aknad paigutatakse.
+Sina paigutad aknad. Need kinnituvad oma kohale.
+Aknad paigutuvad ise.
+Paigutus on väljas. Lülita see sisse, et kasutada mõlemat režiimi.
+Kinnitusriba ja ekraaniservad on väljas. Lülita üks sisse, et kasutada mõlemat režiimi.
+Muuda…
+Lülita funktsioon sisse või välja selle lehe ülaosas.
+Lohista aken üles ja vali koht.
+Suru aken vastu serva või nurka.
+Täida pärast kinnitamist vaba ala oma teiste akendega.
+Aknad kleepuvad üksteise ja ekraani külge.
+Kaks akent vahetavad kohad.
+%1 on väljas. Lülita see sisse, et neid seadeid muuta.
+Peatatud režiimis Kinnitamine.
+Peatatud režiimis Paigutus.
+Lülita sisse
+Lülitu paigutusele
+Lülitu kinnitamisele
+Haakeriba
+Ekraani servad
+Mõlemad režiimid
+Aknamagnet
+Akende vahetamine
+Seadistus
+%1 lähtestatud
+Vaikeväärtused taastatud
+Taasta vaikeväärtused
+Suru aken vastu serva või nurka, et see paigutada.
+Sobita akende ümber
+Hoia laiendamiseks
+Näita, kuhu aken jõuab
+Peata KDE ekraaniservad
+Väldib topeltreaktsioone. Sinu KDE seaded jäävad samaks.
+Kaugus, viivitus, nurga suurus
+Serva kaugus
+Serva viivitus
+Kui kaua suruda, enne kui see reageerib.
+Lähtesta %1
+Otsi
+Tulemusi pole
+Proovi ekraanil
+Välimus
+Stiil
+Kasuta süsteemi rõhuvärvi
+Lülita enne süsteemi värv välja.
+Suurus
+Näita nimesid
+Paigutuste ja tsoonide nimed ribal.
+%1 ribal
+Käitumine
+Esmalt väike käepide
+Riba avaneb, kui lähemale tuled.
+Käepideme kaugus
+Kus käepide ilmub.
+Kuju, avamine, sulgemine, animatsioon
+Kuju
+Paigutuse laius
+Kõik
+Läbipaistmatus
+Avamine
+Kaugus ülaservast
+Kus riba avaneb.
+Aktiivne laius
+Ülaserva osa, mis reageerib.
+Viivitus
+Sulgemine
+Sulgemise kaugus
+Kui kaugele aken võib eemalduda.
+Sulgemise viivitus
+Sujuv
+Hajutus
+Libisemise kaugus
+Avamise kestus
+Sulgemise kestus
+Lohista vahetamiseks
+Akna kukutamine teisele
+Tõsta teine aken esile
+Ühine kõigile funktsioonidele.
+Kattuvus režiimis Kinnitamine
+Oma kattuvus
+Väljas: nagu režiimis Paigutus.
+Nõutav kattuvus
+Kui palju peab kaetud olema, enne kui aknad vahetuvad.
+Muuda kiirklahve
+Võta tagasi
+Kleebi
+Teiste akende külge
+Hoia akende vahet
+Kasutab vahet seadest Üldine: %1 px.
+Nurgad
+Tugevus
+Kui lähedal peab serv olema, et kleepuda.
+Kattumise takistus
+Peatab akna enne, kui see teise kinni katab.
+Seotud suuruse muutmine
+Töötab ka siis, kui aknamagnet on väljas.
+Hoia servad joondatuna
+Raputa vabastamiseks
+Raputa hiirt, et muuta ainult ühe akna suurust.
+Tuhmista teised aknad
+Peata KDE akende kinnitamine
+Pool
+Kõver
+Välja jäetud rakendused
+Animeerimata
+Akende klassid, mida KWin Manager Glide ei liiguta, komadega eraldatud.

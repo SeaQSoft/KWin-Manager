@@ -122,16 +122,11 @@ Előnézetek
 Előnézetek a kiemelőszínnel
 A KDE-nek saját képernyőszél-műveletei és saját ablakillesztése van. Ha itt ugyanaz a funkció be van kapcsolva, kapcsolja ki a KDE-ét: Rendszerbeállítások → Ablakkezelés → Képernyőszélek, valamint Ablakviselkedés → Mozgatás.
 Nyomja az ablakot a képernyő egy széléhez vagy sarkához, és kitölti azt a részt. Az illesztősávval vagy anélkül is működik.
-Teljes képernyő
-Felső fele
 Ki
 Szélek és sarkok
 Képernyőszélek használata
-Független az illesztősávtól. Minden szél külön kapcsolható.
+Független az illesztősávtól.
 Felső szél
-Bal és jobb szél: a képernyő fele
-Alsó szél: alsó fele
-Sarkok: a képernyő negyede
 Okos kitöltés
 Igazodás a már illesztett ablakokhoz
 Ha alul már van egy ablak, a felső szél a felső felet adja teljes méret helyett. A felek és negyedek is szabadon hagyják az illesztett ablakokat.
@@ -279,8 +274,6 @@ Befelé tekeredő
 Kis méret
 Élő előnézet
 Kikapcsolva
-Felső szél: teljes képernyő
-Felső szél: felső fele
 Felső szél: teljes méret
 Húzz egy ablakot a szélhez…
 Bal szél: bal fele
@@ -307,28 +300,18 @@ A sáv és a szélek ki vannak kapcsolva – csak a 2. mód fut, és a módvált
 Mód váltása
 Nincs billentyű
 Billentyű módosítása
-KSnapUnity – beállításszerkesztő
+KWin Manager – beállításszerkesztő
 Aktív mód
 Illesztősáv és képernyőszélek
 Kattints vagy nyomd meg: %1 a módváltáshoz.
 Csak egy mód van bekapcsolva.
 Két ablak helyet cserél: ejtsd az egyiket a másikra, vagy billentyűvel.
-A KDE saját teljes méretre állítása és csempézése a széleken – körvonalával – szünetel, amíg a KSnapUnity fut, így csak egy előnézet látszik. A KDE-beállításaid nem változnak: kapcsold ki ezt, tiltsd le vagy távolítsd el a KSnapUnityt, és visszatér a KDE viselkedése.
-Így csak egy mágnes húz egy ablakot. A KDE-beállításaid nem változnak: kapcsold ki ezt, tiltsd le vagy távolítsd el a KSnapUnityt, és visszatér a KDE illesztése.
-Snap Smarter. Work Better.
-K mint KWin · Snap mint okosabb illesztés · Unity mint minden egy rendszerben
-Unified
-Minden ablakfunkció egy rendszerben.
-Natural
-Intuitív, természetes ablakviselkedés.
-Intelligent
-Okos elrendezés és felismerés.
-Illesztési elrendezések és automatikus csempézés.
-Your Workflow
-Illeszkedik a munkamódszeredhez.
+A KDE saját teljes méretre állítása és csempézése a széleken – körvonalával – szünetel, amíg a KWin Manager fut, így csak egy előnézet látszik. A KDE-beállításaid nem változnak: kapcsold ki ezt, tiltsd le vagy távolítsd el a KWin Managert, és visszatér a KDE viselkedése.
+Így csak egy mágnes húz egy ablakot. A KDE-beállításaid nem változnak: kapcsold ki ezt, tiltsd le vagy távolítsd el a KWin Managert, és visszatér a KDE illesztése.
+Okosabb illesztés. Jobb munka.
 Az illesztés és az automatikus csempézés két mód – egy billentyűparancs vált köztük.
-Támogasd a KSnapUnityt
-Ha tetszik a KSnapUnity, támogathatod a fejlesztését – köszönjük!
+Támogasd a KWin Managert
+Ha tetszik a KWin Manager, támogathatod a fejlesztését – köszönjük!
 Saját elrendezések
 Minden elrendezés, amit az Elrendezések oldalon építesz, ablakokat is el tud rendezni – fent jelenik meg. Az 1. ablak az 1. zónát kapja és így tovább; a további ablakok osztoznak az utolsó zónán. Ha kevesebb az ablak, mint a zóna, a „Fő és halom” kerül használatra, hogy ne maradjanak lyukak.
 Elrendezésépítő megnyitása
@@ -363,9 +346,9 @@ Nincs más nyitott ablak
 Húzz egy ablakot egy másikra a cseréhez. A sávra vagy képernyőszélre ejtve szabadon lebeg; az „Ablak lebegtetése” visszahozza. A térközök az Általános oldalról jönnek.
 Két ablak helyet cserél – ejtsd az egyiket a másikra, vagy használd a billentyűket.
 Főkapcsoló a húzáshoz és a billentyűkhöz.
-Húzz egy ablakot egy másik közepe fölé – az előnézet két nyilat mutat – és engedd el. Automatikus csempézésnél a másik ablak bármely pontja elég.
+Engedj el egy ablakot egy másik fölött, és a kettő helyet cserél.
 Főablakok: %1
-KSnapUnity: %1
+KWin Manager: %1
 Automatikus csempézés be
 Automatikus csempézés ki
 Beállításszerkesztő megnyitása
@@ -379,3 +362,177 @@ Módváltás ezzel:
 A billentyűt a beállításszerkesztőben módosíthatod. Mindkét módhoz kell az automatikus csempézés és a sáv vagy a képernyőszélek.
 Gyorsbeállítások
 A sáv színei:
+Csere előnézete
+Húzás közben a másik ablak helye felvillan.
+Illesztés a képernyő sarkaiba
+Ki: egy ablak egyszerre csak egy képernyőszélhez tapad, és sosem húzódik sarokba.
+A KWin saját csempéinek használata (kísérleti)
+A KWin maga mozgatja a szomszédokat, amikor egy szélet húzol – egyszerre. A térköz a képernyő szélein ugyanakkora, az ablakok nem csúsznak. A saját csempeelrendezésed (Meta+T) visszatér, amikor a csempézés leáll. Az „Egyszerre egy” és egy keskenyebb önálló ablak a régi módon marad.
+Saját érzékenység az 1. módban
+Add meg, mennyire kell egy ablaknak eltakarnia a másikat. Ki: mint a 2. módban.
+Átfedés
+A másik ablak ekkora részének kell takarva lennie a csere előtt.
+%1 most lebeg.
+Csak most
+Mindig ennél az alkalmazásnál
+Csere animálása
+Mindkét ablak az új helyére csúszik, egyformán az 1. és a 2. módban. Az időtartam az automatikus csempézésé (0 ms: nincs animáció).
+Készítette: SeaQ. Nem kapcsolódik a KDE-hez.
+A(z) %1 helyére a KWin Manager került. A beállításait átvettük.
+Mozgás
+Ablakok animálása
+Az ablakok simán csúsznak és méreteződnek illesztéskor, cserekor vagy elrendezéskor.
+A KWin Manager Glide nincs telepítve. Az ablakok automatikus elrendezéskor és cserekor továbbra is csúsznak, illesztéskor viszont nem.
+A KWin Manager Glide telepítve van, de ki van kapcsolva.
+Effektus bekapcsolása
+A KDE saját teljes méret effektusa ugrál a teljes magasságú ablakoknál. A KWin Manager Glide animálhatja helyette a teljes méretre váltást.
+A Glide animálja a teljes méretre váltást
+Ablakválasztó
+Illesztés után a szabad terület mutatja a többi ablakot. Kattintson egyre a terület kitöltéséhez, vagy húzza egy sarokba, hogy csak egy részét töltse ki.
+Ablakválasztó megjelenítése
+Illesztés után a sávval vagy egy képernyőszéllel.
+Megjelenítés billentyűs illesztés után
+Akkor is, ha egy ablak gyorsbillentyűvel illeszkedik.
+Szüneteltetve, amíg az automatikus elrendezés rendezi az ablakokat: ott minden ablaknak megvan a helye.
+Kattintson egy ablakra: kitölti a szabad területet. Húzza a felső vagy alsó részbe (széles területen balra vagy jobbra): kitölti azt a felét, egészen a képernyő nyolcadáig. Ha egy ablak marad, magától kitölti a maradékot; ha több, a választó újra megjelenik. A nyilak választanak, az Enter elhelyez, az Esc bezár. Az X a szokásos módon bezár egy ablakot.
+Tartsa a ráhelyezéshez
+1. mód: tartsa egy pillanatig egy ablakot egy másik felett, és csere helyett rákerül.
+Engedje el hamarabb, és az ablakok helyet cserélnek.
+Megjelenítés teljes méretre váltás után
+A választó az egyik felet foglalja el. Az ott választott ablak a teljes méretűt a másik félbe küldi.
+Jobb
+Bal
+Lent
+Teljesen szinkronban
+A KWin maga mozgatja a szomszédos ablakokat, ugyanabban a képkockában. Illesztett ablakoknál működik, ha a külső margó a térköz fele; különben a szomszédok a korábbiak szerint követik.
+Névjegy
+Speciális
+Minden ablak automatikusan megkapja a helyét.
+Saját elrendezések
+Az 1. ablak az 1. zónát kapja és így tovább; a további ablakok az utolsó zónán osztoznak. Ha kevesebb ablak van, mint zóna, a „Fő és halom” használatos, hogy ne maradjanak lyukak.
+Elrendezések szerkesztése
+Fő ablak
+Fő méret
+A „Fő és halom” elrendezéshez.
+Fő oldal
+Elrendezési szabályok, egyetlen ablak, kísérleti
+Egyetlen ablak
+Kísérleti
+Szüneteltetve
+Be
+Minden funkcióra érvényes.
+Ablakok között
+A képernyő széléig
+Ablakok
+Méret visszaállítása elhúzáskor
+Előnézetek kiemelőszínnel
+Ki: semleges keret.
+Illesztés
+Ablakok mozgatása és elrendezése billentyűzettel.
+Áttekintés
+Válassza ki, hogyan rendeződjenek az ablakok.
+Ön helyezi el az ablakokat. Azok a helyükre illeszkednek.
+Az ablakok maguktól rendeződnek.
+Az elrendezés ki van kapcsolva. Kapcsolja be mindkét mód használatához.
+Az illesztősáv és a képernyőszélek ki vannak kapcsolva. Kapcsoljon be egyet mindkét mód használatához.
+Módosítás…
+Egy funkciót az oldala tetején kapcsolhat be vagy ki.
+Húzzon egy ablakot felfelé, és válasszon helyet.
+Nyomjon egy ablakot egy szélnek vagy saroknak.
+Illesztés után töltse ki a szabad területet a többi ablakkal.
+Az ablakok egymáshoz és a képernyőhöz tapadnak.
+Két ablak helyet cserél.
+A(z) %1 ki van kapcsolva. Kapcsolja be a beállítások módosításához.
+Szüneteltetve Illesztés módban.
+Szüneteltetve Elrendezés módban.
+Bekapcsolás
+Váltás Elrendezésre
+Váltás Illesztésre
+Illesztősáv
+Képernyőszélek
+Mindkét mód
+Ablakmágnes
+Ablakok cseréje
+Beállítás
+%1 visszaállítva
+Alapértékek visszaállítva
+Alapértékek
+Nyomjon egy ablakot egy szélnek vagy saroknak az elhelyezéséhez.
+Igazítás az ablakok köré
+Tartsa a kibővítéshez
+Mutassa, hová kerül az ablak
+KDE képernyőszéleinek szüneteltetése
+Elkerüli a kettős reakciókat. A KDE-beállításai változatlanok maradnak.
+Távolság, késleltetés, sarokméret
+Széltávolság
+Szélkésleltetés
+Mennyi ideig kell nyomni, mielőtt reagál.
+%1 visszaállítása
+Keresés
+Nincs találat
+Kipróbálás a képernyőn
+Megjelenés
+Stílus
+Rendszer kiemelőszínének használata
+Először kapcsolja ki a rendszerszínt.
+Méret
+Nevek megjelenítése
+Elrendezés- és zónanevek a sávban.
+%1 a sávban
+Viselkedés
+Először egy kis fogantyú
+A sáv kinyílik, amikor közelebb ér.
+Fogantyú távolsága
+Ahol a fogantyú megjelenik.
+Alak, nyitás, zárás, animáció
+Alak
+Elrendezések szélessége
+Összes
+Átlátszatlanság
+Nyitás
+Távolság a tetejétől
+Ahol a sáv kinyílik.
+Aktív szélesség
+A felső szél reagáló része.
+Késleltetés
+Zárás
+Zárási távolság
+Milyen messzire távolodhat az ablak.
+Zárási késleltetés
+Lágy
+Áttűnés
+Csúszási távolság
+Nyitás időtartama
+Zárás időtartama
+Húzás a cseréhez
+Ablak ejtése egy másikra
+A másik ablak kiemelése
+Minden funkcióra érvényes.
+Átfedés Illesztés módban
+Saját átfedés
+Ki: mint Elrendezés módban.
+Szükséges átfedés
+Mennyit kell lefedni, mielőtt az ablakok helyet cserélnek.
+Gyorsbillentyűk szerkesztése
+Visszavonás
+Tapadás
+Más ablakokhoz
+Ablaktávolság megtartása
+Az Általános térközét használja: %1 px.
+Sarkok
+Erősség
+Milyen közel kell lennie egy szélnek a tapadáshoz.
+Átfedési ellenállás
+Megállítja az ablakot, mielőtt eltakarna egy másikat.
+Összekapcsolt átméretezés
+Akkor is működik, ha az ablakmágnes ki van kapcsolva.
+Szélek egy vonalban tartása
+Rázás a leválasztáshoz
+Rázza meg az egeret, hogy csak egy ablakot méretezzen át.
+Többi ablak halványítása
+KDE ablakillesztésének szüneteltetése
+Oldal
+Görbe
+Kihagyott alkalmazások
+Nincs animáció
+Ablakosztályok, amelyeket a KWin Manager Glide békén hagy, vesszővel elválasztva.

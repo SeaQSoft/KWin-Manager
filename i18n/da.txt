@@ -122,16 +122,11 @@ Forhåndsvisninger
 Vis forhåndsvisninger i accentfarven
 KDE har sine egne skærmkanthandlinger og sin egen vinduesfastgørelse. Når samme funktion er slået til her, så slå KDE's fra: Systemindstillinger → Vindueshåndtering → Skærmkanter samt Vinduesadfærd → Flytning.
 Skub et vindue mod en kant eller et hjørne af skærmen, så fylder det den del. Virker med eller uden bjælken.
-Fuldskærm
-Øverste halvdel
 Fra
 Kanter og hjørner
 Brug skærmkanter
-Uafhængigt af bjælken. Hver kant kan slås til for sig.
+Uafhængigt af bjælken.
 Overkant
-Venstre og højre kant: halv skærm
-Underkant: nederste halvdel
-Hjørner: en fjerdedel af skærmen
 Smart udfyldning
 Tilpas til vinduer, der allerede er fastgjort
 Ligger der allerede et vindue nederst, giver overkanten den øverste halvdel i stedet for at maksimere. Halvdele og kvarte lader også fastgjorte vinduer være fri.
@@ -279,8 +274,6 @@ Spiral indad
 Minimér
 Live-forhåndsvisning
 Slået fra
-Øverste kant: fuld skærm
-Øverste kant: øverste halvdel
 Øverste kant: maksimér
 Træk et vindue mod en kant…
 Venstre kant: venstre halvdel
@@ -307,28 +300,18 @@ Bjælken og skærmkanterne er slået fra – kun tilstand 2 kører, og tilstands
 Skift tilstand
 Ingen tast
 Skift tast
-KSnapUnity – Indstillingseditor
+KWin Manager – Indstillingseditor
 Aktiv tilstand
 Fastgørelsesbjælke og skærmkanter
 Klik eller tryk %1 for at skifte tilstand.
 Kun én tilstand er slået til.
 To vinduer bytter plads: slip det ene på det andet, eller med en tast.
-KDE’s egen maksimering og fliseopdeling ved skærmkanterne – med omrids – holder pause, mens KSnapUnity kører, så der kun vises én forhåndsvisning. Dine KDE-indstillinger ændres ikke: slå dette fra, deaktivér eller fjern KSnapUnity, og KDE’s egen opførsel er tilbage.
-Så trækker kun én magnet i et vindue. Dine KDE-indstillinger ændres ikke: slå dette fra, deaktivér eller fjern KSnapUnity, og KDE’s egen fastgørelse er tilbage.
-Snap Smarter. Work Better.
-K for KWin · Snap for smartere fastgørelse · Unity for alt i ét system
-Unified
-Alle vinduesfunktioner i ét system.
-Natural
-Intuitiv, naturlig vinduesadfærd.
-Intelligent
-Smart placering og genkendelse.
-Fastgørelseslayouts og automatisk fliseopdeling.
-Your Workflow
-Passer til den måde, du arbejder på.
+KDE’s egen maksimering og fliseopdeling ved skærmkanterne – med omrids – holder pause, mens KWin Manager kører, så der kun vises én forhåndsvisning. Dine KDE-indstillinger ændres ikke: slå dette fra, deaktivér eller fjern KWin Manager, og KDE’s egen opførsel er tilbage.
+Så trækker kun én magnet i et vindue. Dine KDE-indstillinger ændres ikke: slå dette fra, deaktivér eller fjern KWin Manager, og KDE’s egen fastgørelse er tilbage.
+Fastgør smartere. Arbejd bedre.
 Fastgørelse og automatisk fliseopdeling kører som to tilstande – én genvej skifter mellem dem.
-Støt KSnapUnity
-Kan du lide KSnapUnity, kan du støtte udviklingen – tak!
+Støt KWin Manager
+Kan du lide KWin Manager, kan du støtte udviklingen – tak!
 Egne layouts
 Hvert layout, du bygger på siden Layouts, kan også arrangere vinduer – det vises ovenfor. Vindue 1 får zone 1 osv.; flere vinduer deler den sidste zone. Med færre vinduer end zoner bruges “Hoved og stak”, så der ikke opstår huller.
 Åbn layoutbyggeren
@@ -363,9 +346,9 @@ Intet andet vindue åbent
 Træk et vindue over på et andet for at bytte dem. Slipper du det på bjælken eller en skærmkant, svæver det frit; “Lad vinduet svæve” bringer det tilbage. Mellemrummene kommer fra siden Generelt.
 To vinduer bytter plads – slip det ene på det andet, eller brug tasterne.
 Hovedkontakt for træk og tasterne.
-Træk et vindue over midten af et andet – forhåndsvisningen viser to pile – og slip. Med automatisk fliseopdeling er hvor som helst over det andet vindue nok.
+Slip et vindue over et andet, så bytter de to plads.
 Hovedvinduer: %1
-KSnapUnity: %1
+KWin Manager: %1
 Automatisk fliseopdeling til
 Automatisk fliseopdeling fra
 Åbn indstillingseditoren
@@ -379,3 +362,177 @@ Skift tilstand med:
 Tasten ændres i indstillingseditoren. Begge tilstande kræver automatisk fliseopdeling og bjælken eller skærmkanterne.
 Hurtige indstillinger
 Bjælkens farver:
+Vis forhåndsvisning ved bytte
+Mens du trækker, lyser det andet vindues plads op.
+Fastgør i skærmhjørner
+Fra: et vindue hæfter kun ved én skærmkant ad gangen og trækkes aldrig ind i et hjørne.
+Brug KWins egne fliser (eksperimentel)
+KWin flytter selv naboerne, når du trækker i en kant – samtidigt. Afstanden er den samme ved skærmkanterne, vinduerne glider ikke. Dit eget fliselayout (Meta+T) kommer tilbage, når fliseopdelingen stopper. »Ét ad gangen« og et smallere enkelt vindue bruger den gamle måde.
+Egen følsomhed i tilstand 1
+Bestem, hvor meget et vindue skal dække det andet. Fra: som i tilstand 2.
+Overlap
+Så meget af det andet vindue skal være dækket, før de bytter.
+%1 svæver nu.
+Kun denne gang
+Altid for dette program
+Animér bytte
+Begge vinduer glider til deres nye plads, ens i tilstand 1 og tilstand 2. Varigheden er den fra automatisk fliseopdeling (0 ms: ingen animation).
+Lavet af SeaQ. Ikke tilknyttet KDE.
+%1 blev erstattet af KWin Manager. Dine indstillinger blev overtaget.
+Bevægelse
+Animér vinduer
+Vinduer glider og skifter størrelse blødt, når de fastgøres, bytter eller arrangeres.
+KWin Manager Glide er ikke installeret. Vinduer glider stadig ved automatisk fliselægning og ombytning, men ikke når de fastgøres.
+KWin Manager Glide er installeret, men slået fra.
+Slå effekten til
+KDE's egen maksimeringseffekt hopper med vinduer i fuld højde. KWin Manager Glide kan animere maksimeringen i stedet.
+Lad Glide animere maksimering
+Vinduesvælger
+Efter en fastgørelse viser det ledige område dine andre vinduer. Klik på et for at fylde området, eller træk det til et hjørne for kun at fylde en del.
+Vis vinduesvælgeren
+Efter fastgørelse med bjælken eller en skærmkant.
+Vis efter fastgørelse med tastaturet
+Også når et vindue fastgøres med en genvejstast.
+Sat på pause, mens automatisk fliselægning arrangerer vinduerne: der har hvert vindue sin plads.
+Klik på et vindue: det fylder det ledige område. Træk det til den øverste eller nederste del (venstre eller højre i et bredt område): det fylder den halvdel, ned til en ottendedel af skærmen. Er der ét vindue tilbage, fylder det resten selv; er der flere, vises vælgeren igen. Piletasterne vælger, Enter placerer, Esc lukker. X lukker et vindue på normal vis.
+Hold for at lægge over
+Tilstand 1: hold et vindue et øjeblik over et andet, så lægges det ovenpå i stedet for at bytte.
+Slip hurtigere, så bytter vinduerne.
+Vis efter maksimering
+Vælgeren fylder en halvdel. Et vindue valgt der sender det maksimerede til den anden halvdel.
+Højre
+Venstre
+Nederst
+Helt synkront
+KWin flytter selv de tilstødende vinduer, i samme billede. Virker for fastgjorte vinduer, når ydermargenen er halvdelen af afstanden; ellers følger naboerne som før.
+Om
+Avanceret
+Hvert vindue får sin plads automatisk.
+Dine layouts
+Vindue 1 får zone 1 og så videre; flere vinduer deler den sidste zone. Med færre vinduer end zoner bruges “Hoved og stak”, så der ikke opstår huller.
+Redigér layouts
+Hovedvindue
+Hovedstørrelse
+Til “Hoved og stak”.
+Hovedside
+Layoutregler, enkelt vindue, eksperimentelt
+Enkelt vindue
+Eksperimentelt
+Sat på pause
+Til
+Fælles for alle funktioner.
+Mellem vinduer
+Til skærmkanten
+Vinduer
+Gendan størrelsen, når det trækkes væk
+Forhåndsvisninger i accentfarve
+Fra: neutral ramme.
+Fastgør
+Flyt og arrangér vinduer med tastaturet.
+Oversigt
+Vælg, hvordan dine vinduer arrangeres.
+Du placerer vinduerne. De fastgøres på plads.
+Vinduerne arrangerer sig selv.
+Fliselægning er slået fra. Slå den til for at bruge begge tilstande.
+Fastgørelsesbjælken og skærmkanterne er slået fra. Slå en af dem til for at bruge begge tilstande.
+Skift…
+Slå en funktion til eller fra øverst på dens side.
+Træk et vindue op og vælg en plads.
+Skub et vindue mod en kant eller et hjørne.
+Fyld efter en fastgørelse det ledige område med dine andre vinduer.
+Vinduer klæber til hinanden og til skærmen.
+To vinduer bytter plads.
+%1 er slået fra. Slå det til for at ændre disse indstillinger.
+Sat på pause i tilstanden Fastgørelse.
+Sat på pause i tilstanden Fliselægning.
+Slå til
+Skift til Fliselægning
+Skift til Fastgørelse
+Fastgørelsesbjælke
+Skærmkanter
+Begge tilstande
+Vinduesmagnet
+Byt vinduer
+Opsætning
+%1 nulstillet
+Standardværdier gendannet
+Standardværdier
+Skub et vindue mod en kant eller et hjørne for at placere det.
+Tilpas omkring vinduer
+Hold for at udvide
+Vis, hvor vinduet lander
+Sæt KDE's skærmkanter på pause
+Undgår dobbelte reaktioner. Dine KDE-indstillinger forbliver uændrede.
+Afstand, forsinkelse, hjørnestørrelse
+Kantafstand
+Kantforsinkelse
+Hvor længe du skal skubbe, før det reagerer.
+Nulstil %1
+Søg
+Ingen resultater
+Test på skærmen
+Udseende
+Stil
+Brug systemets accentfarve
+Slå først systemfarven fra.
+Størrelse
+Vis navne
+Layout- og zonenavne i bjælken.
+%1 i bjælken
+Opførsel
+Først et lille håndtag
+Bjælken åbner, når du kommer tættere på.
+Håndtagsafstand
+Hvor håndtaget vises.
+Form, åbning, lukning, animation
+Form
+Layoutbredde
+Alle
+Uigennemsigtighed
+Åbning
+Afstand fra toppen
+Hvor bjælken åbner.
+Aktiv bredde
+Den del af topkanten, der reagerer.
+Forsinkelse
+Lukning
+Afstand før lukning
+Hvor langt vinduet må bevæge sig væk.
+Lukkeforsinkelse
+Blød
+Ton
+Glideafstand
+Åbningstid
+Lukketid
+Træk for at bytte
+Slip et vindue på et andet
+Fremhæv det andet vindue
+Fælles for alle funktioner.
+Overlap i tilstanden Fastgørelse
+Eget overlap
+Fra: som i tilstanden Fliselægning.
+Krævet overlap
+Hvor meget der skal dækkes, før vinduerne bytter.
+Redigér genveje
+Fortryd
+Klæb til
+Andre vinduer
+Bevar vinduesafstanden
+Bruger afstanden fra Generelt: %1 px.
+Hjørner
+Styrke
+Hvor tæt en kant skal være for at klæbe.
+Modstand mod overlap
+Stopper et vindue, før det dækker et andet.
+Sammenkædet størrelsesændring
+Virker også, når vinduesmagneten er slået fra.
+Hold kanterne på linje
+Ryst for at slippe
+Ryst musen for kun at ændre størrelsen på ét vindue.
+Ton andre vinduer ned
+Sæt KDE's vinduesfastgørelse på pause
+Side
+Kurve
+Udeladte programmer
+Ikke animeret
+Vinduesklasser, som KWin Manager Glide lader være, adskilt med kommaer.

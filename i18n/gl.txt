@@ -122,16 +122,11 @@ Vistas previas
 Amosar as vistas previas na cor de realce
 O KDE ten as súas propias accións de bordo da pantalla e o seu propio axuste de xanelas. Se a mesma función está activa aquí, desactiva a do KDE: Configuración do sistema → Xestión de xanelas → Bordos da pantalla, e Comportamento das xanelas → Movemento.
 Empurra unha xanela contra un bordo ou unha esquina da pantalla e encherá esa parte. Funciona coa barra de axuste ou sen ela.
-Pantalla completa
-Metade superior
 Desactivado
 Bordos e esquinas
 Usar os bordos da pantalla
-Independente da barra de axuste. Cada bordo actívase por separado.
+Independente da barra de axuste.
 Bordo superior
-Bordos esquerdo e dereito: media pantalla
-Bordo inferior: metade inferior
-Esquinas: un cuarto da pantalla
 Enchido intelixente
 Adaptarse ás xanelas xa axustadas
 Se xa hai unha xanela abaixo, o bordo superior dá a metade superior en vez de maximizar. As metades e os cuartos tamén deixan libres as xanelas axustadas.
@@ -279,8 +274,6 @@ Espiral interior
 Minimizar
 Vista previa en directo
 Desactivado
-Bordo superior: pantalla completa
-Bordo superior: metade superior
 Bordo superior: maximizar
 Arrastra unha xanela contra un bordo…
 Bordo esquerdo: metade esquerda
@@ -307,28 +300,18 @@ A barra e os bordos están desactivados – só funciona o modo 2 e o atallo de 
 Cambiar de modo
 Sen tecla
 Cambiar a tecla
-KSnapUnity – Editor de axustes
+KWin Manager – Editor de axustes
 Modo activo
 Barra de axuste e bordos da pantalla
 Preme aquí ou %1 para cambiar de modo.
 Só hai un modo activado.
 Dúas xanelas intercambian o lugar: solta unha sobre a outra, ou con tecla.
-O maximizado e o mosaico propios de KDE nos bordos – co seu contorno – detéñense mentres funciona KSnapUnity, para que só apareza unha vista previa. Os teus axustes de KDE non cambian: desactiva isto, desactiva ou quita KSnapUnity e volve o comportamento de KDE.
-Así só un imán tira dunha xanela. Os teus axustes de KDE non cambian: desactiva isto, desactiva ou quita KSnapUnity e volve o axuste de KDE.
-Snap Smarter. Work Better.
-K de KWin · Snap de axuste máis intelixente · Unity de todo nun sistema
-Unified
-Todas as funcións de xanelas nun sistema.
-Natural
-Comportamento de xanelas intuitivo e natural.
-Intelligent
-Organización e detección intelixentes.
-Disposicións de axuste e mosaico automático.
-Your Workflow
-Adáptase á túa forma de traballar.
+O maximizado e o mosaico propios de KDE nos bordos – co seu contorno – detéñense mentres funciona KWin Manager, para que só apareza unha vista previa. Os teus axustes de KDE non cambian: desactiva isto, desactiva ou quita KWin Manager e volve o comportamento de KDE.
+Así só un imán tira dunha xanela. Os teus axustes de KDE non cambian: desactiva isto, desactiva ou quita KWin Manager e volve o axuste de KDE.
+Encaixa mellor. Traballa mellor.
 O axuste e o mosaico automático funcionan como dous modos – un atallo cambia entre eles.
-Apoia KSnapUnity
-Se che gusta KSnapUnity, podes apoiar o seu desenvolvemento – grazas!
+Apoia KWin Manager
+Se che gusta KWin Manager, podes apoiar o seu desenvolvemento – grazas!
 Disposicións propias
 Cada disposición que crees na páxina Disposicións tamén pode organizar xanelas – aparece arriba. A xanela 1 ocupa a zona 1 e así; as demais comparten a última zona. Con menos xanelas ca zonas úsase «Principal e pila», para que non queden ocos.
 Abrir o creador de disposicións
@@ -363,9 +346,9 @@ Non hai outra xanela aberta
 Arrastra unha xanela sobre outra para intercambialas. Se a soltas na barra ou nun bordo, flota libremente; «Deixar flotar a xanela» devólvea. Os espazos veñen da páxina Xeral.
 Dúas xanelas intercambian o lugar – solta unha sobre a outra ou usa as teclas.
 Interruptor principal para arrastrar e as teclas.
-Arrastra unha xanela sobre o centro doutra – a vista previa mostra dúas frechas – e solta. Co mosaico automático abonda calquera punto sobre a outra xanela.
+Solta unha xanela sobre outra e as dúas intercambian os lugares.
 Xanelas principais: %1
-KSnapUnity: %1
+KWin Manager: %1
 Mosaico automático activado
 Mosaico automático desactivado
 Abrir o editor de axustes
@@ -379,3 +362,177 @@ Cambiar de modo con:
 A tecla cámbiase no editor de axustes. Os dous modos precisan o mosaico automático e a barra ou os bordos da pantalla.
 Axustes rápidos
 Cores da barra:
+Vista previa do intercambio
+Ao arrastrar, ilumínase o lugar da outra xanela.
+Axustar nas esquinas da pantalla
+Desactivado: unha xanela só se pega a un bordo da pantalla de cada vez e nunca se leva a unha esquina.
+Usar os mosaicos propios de KWin (experimental)
+KWin move as veciñas el mesmo cando arrastras un bordo, ao mesmo tempo. O espazo é igual nos bordos da pantalla e as xanelas non esvaran. A túa propia disposición de mosaicos (Meta+T) volve cando remata o mosaico. «Unha de cada vez» e unha soa xanela máis estreita seguen como antes.
+Sensibilidade propia no modo 1
+Decide canto ten que cubrir unha xanela á outra. Desactivado: igual que no modo 2.
+Superposición
+Canto da outra xanela ten que estar cuberto antes do intercambio.
+%1 agora flota.
+Só esta vez
+Sempre para esta aplicación
+Animar o intercambio
+As dúas xanelas esvaran ao seu novo lugar, igual no modo 1 e no modo 2. A duración é a do mosaico automático (0 ms: sen animación).
+Feito por SeaQ. Sen relación con KDE.
+%1 foi substituído por KWin Manager. Mantivéronse os teus axustes.
+Movemento
+Animar as xanelas
+As xanelas deslízanse e cambian de tamaño suavemente ao encaixar, intercambiarse ou ordenarse.
+KWin Manager Glide non está instalado. As xanelas seguen deslizándose no mosaico automático e nos intercambios, pero non ao encaixar.
+KWin Manager Glide está instalado pero desactivado.
+Activar o efecto
+O efecto de maximizar de KDE salta coas xanelas de altura completa. KWin Manager Glide pode animar a maximización no seu lugar.
+Deixar que Glide anime a maximización
+Selector de xanelas
+Despois de encaixar, o espazo libre amosa as túas outras xanelas. Preme nunha para enchelo ou arrástraa a unha esquina para encher só unha parte.
+Amosar o selector de xanelas
+Despois de encaixar coa barra ou cun bordo da pantalla.
+Amosar despois de encaixar co teclado
+Tamén cando unha xanela se encaixa cun atallo de teclado.
+En pausa mentres o mosaico automático ordena as xanelas: alí cada xanela ten o seu sitio.
+Preme nunha xanela: enche o espazo libre. Arrástraa á parte de arriba ou de abaixo (esquerda ou dereita nun espazo largo): enche esa metade, ata un oitavo da pantalla. Se queda unha soa, enche o resto soa; se quedan varias, o selector volve aparecer. As frechas escollen, Intro coloca, Esc pecha. O X pecha unha xanela normalmente.
+Manter para superpoñer
+Modo 1: mantén unha xanela un momento sobre outra e pónse enriba en vez de intercambiarse.
+Solta máis rápido e as xanelas intercámbianse.
+Amosar despois de maximizar
+O selector ocupa unha metade. Unha xanela escollida alí manda a maximizada á outra metade.
+Dereita
+Esquerda
+Abaixo
+Totalmente sincronizado
+O propio KWin move as xanelas veciñas, no mesmo fotograma. Funciona con xanelas encaixadas cando a marxe exterior é a metade do espazo; se non, as veciñas seguen coma antes.
+Sobre
+Avanzado
+Cada xanela recibe o seu sitio automaticamente.
+As túas disposicións
+A xanela 1 recibe a zona 1 e así sucesivamente; as xanelas de máis comparten a última zona. Con menos xanelas ca zonas úsase «Principal e pila» para que non queden ocos.
+Editar disposicións
+Xanela principal
+Tamaño principal
+Para «Principal e pila».
+Lado principal
+Regras de disposición, xanela única, experimental
+Xanela única
+Experimental
+En pausa
+Activado
+Común a todas as funcións.
+Entre xanelas
+Ata o bordo da pantalla
+Xanelas
+Restaurar o tamaño ao apartala
+Vistas previas na cor de acento
+Desactivado: marco neutro.
+Encaixar
+Mover e ordenar xanelas co teclado.
+Resumo
+Escolle como se ordenan as túas xanelas.
+Ti colocas as xanelas. Encaixan no seu sitio.
+As xanelas ordénanse soas.
+O mosaico está desactivado. Actívao para usar os dous modos.
+A barra de encaixe e os bordos de pantalla están desactivados. Activa un para usar os dous modos.
+Cambiar…
+Activa ou desactiva unha función na parte superior da súa páxina.
+Arrastra unha xanela cara arriba e escolle un sitio.
+Empurra unha xanela contra un bordo ou unha esquina.
+Despois de encaixar, enche o espazo libre coas outras xanelas.
+As xanelas pégranse entre si e á pantalla.
+Dúas xanelas intercambian o sitio.
+%1 está desactivado. Actívao para cambiar estes axustes.
+En pausa no modo Encaixe.
+En pausa no modo Mosaico.
+Activar
+Cambiar a Mosaico
+Cambiar a Encaixe
+Barra de axuste
+Bordos da pantalla
+Ambos os modos
+Imán de xanelas
+Intercambiar xanelas
+Configuración
+%1 restablecido
+Valores predeterminados restaurados
+Valores predeterminados
+Empurra unha xanela contra un bordo ou unha esquina para colocala.
+Axustar arredor das xanelas
+Manter para ampliar
+Amosar onde queda a xanela
+Pausar os bordos de pantalla de KDE
+Evita reaccións dobres. Os teus axustes de KDE non cambian.
+Distancia, atraso, tamaño das esquinas
+Distancia ao bordo
+Atraso no bordo
+Canto tempo empurrar antes de que reaccione.
+Restablecer %1
+Buscar
+Sen resultados
+Probar na pantalla
+Aparencia
+Estilo
+Usar a cor de acento do sistema
+Desactiva primeiro a cor do sistema.
+Tamaño
+Amosar nomes
+Nomes de disposicións e zonas na barra.
+%1 na barra
+Comportamento
+Primeiro unha asa pequena
+A barra ábrese cando te achegas.
+Distancia da asa
+Onde aparece a asa.
+Forma, apertura, peche, animación
+Forma
+Largura das disposicións
+Todas
+Opacidade
+Apertura
+Distancia desde arriba
+Onde se abre a barra.
+Largura activa
+Parte do bordo superior que reacciona.
+Atraso
+Peche
+Distancia para pechar
+Canto pode afastarse a xanela.
+Atraso ao pechar
+Suave
+Esvaecemento
+Distancia de deslizamento
+Duración da apertura
+Duración do peche
+Arrastrar para intercambiar
+Soltar unha xanela enriba doutra
+Destacar a outra xanela
+Común a todas as funcións.
+Solapamento no modo Encaixe
+Solapamento propio
+Desactivado: igual que no modo Mosaico.
+Solapamento necesario
+Canto debe quedar cuberto antes de que as xanelas se intercambien.
+Editar atallos
+Desfacer
+Pegar a
+Outras xanelas
+Manter o espazo entre xanelas
+Usa o espazo de Xeral: %1 px.
+Esquinas
+Forza
+Canto de preto debe estar un bordo para pegarse.
+Resistencia ao solapamento
+Detén unha xanela antes de que tape outra.
+Cambio de tamaño ligado
+Funciona aínda que o imán de xanelas estea desactivado.
+Manter os bordos aliñados
+Abanear para soltar
+Abanea o rato para cambiar o tamaño dunha soa xanela.
+Esvaecer as outras xanelas
+Pausar o encaixe de xanelas de KDE
+Lado
+Curva
+Aplicacións excluídas
+Sen animación
+Clases de xanela que KWin Manager Glide non anima, separadas por comas.

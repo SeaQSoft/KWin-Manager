@@ -122,16 +122,11 @@ Pratinjau
 Tampilkan pratinjau dengan warna aksen
 KDE punya aksi tepi layar sendiri dan penempelan jendela sendiri. Jika fitur yang sama aktif di sini, matikan milik KDE: Pengaturan Sistem → Manajemen Jendela → Tepi Layar, serta Perilaku Jendela → Pemindahan.
 Dorong jendela ke tepi atau sudut layar dan jendela itu mengisi bagian tersebut. Berfungsi dengan atau tanpa bilah tempel.
-Layar penuh
-Separuh atas
 Mati
 Tepi dan sudut
 Gunakan tepi layar
-Terpisah dari bilah tempel. Setiap tepi bisa dinyalakan sendiri.
+Terpisah dari bilah tempel.
 Tepi atas
-Tepi kiri dan kanan: separuh layar
-Tepi bawah: separuh bawah
-Sudut: seperempat layar
 Isi cerdas
 Menyesuaikan dengan jendela yang sudah ditempel
 Jika sudah ada jendela di bawah, tepi atas memberi separuh atas alih-alih memaksimalkan. Separuh dan seperempat juga membiarkan jendela yang ditempel tetap terlihat.
@@ -279,8 +274,6 @@ Spiral ke dalam
 Minimalkan
 Pratinjau langsung
 Mati
-Tepi atas: layar penuh
-Tepi atas: separuh atas
 Tepi atas: maksimalkan
 Seret jendela ke tepi…
 Tepi kiri: separuh kiri
@@ -307,28 +300,18 @@ Bilah tempel dan tepi layar mati – hanya mode 2 berjalan dan pintasan mode tid
 Ganti mode
 Tanpa tombol
 Ubah tombol
-KSnapUnity – Penyunting pengaturan
+KWin Manager – Penyunting pengaturan
 Mode aktif
 Bilah tempel dan tepi layar
 Klik atau tekan %1 untuk mengganti mode.
 Hanya satu mode yang aktif.
 Dua jendela bertukar tempat: jatuhkan satu ke yang lain, atau dengan tombol.
-Maksimalkan dan tata ubin bawaan KDE di tepi layar – dengan garis tepinya – dijeda selama KSnapUnity berjalan, agar hanya satu pratinjau muncul. Pengaturan KDE Anda tidak berubah: matikan ini, nonaktifkan atau hapus KSnapUnity, dan perilaku KDE kembali.
-Jadi hanya satu magnet yang menarik jendela. Pengaturan KDE Anda tidak berubah: matikan ini, nonaktifkan atau hapus KSnapUnity, dan penempelan KDE kembali.
-Snap Smarter. Work Better.
-K untuk KWin · Snap untuk menempel lebih cerdas · Unity untuk semuanya dalam satu sistem
-Unified
-Semua fitur jendela dalam satu sistem.
-Natural
-Perilaku jendela yang intuitif dan alami.
-Intelligent
-Penataan dan deteksi cerdas.
-Tata letak tempel dan tata ubin otomatis.
-Your Workflow
-Sesuai cara kerja Anda.
+Maksimalkan dan tata ubin bawaan KDE di tepi layar – dengan garis tepinya – dijeda selama KWin Manager berjalan, agar hanya satu pratinjau muncul. Pengaturan KDE Anda tidak berubah: matikan ini, nonaktifkan atau hapus KWin Manager, dan perilaku KDE kembali.
+Jadi hanya satu magnet yang menarik jendela. Pengaturan KDE Anda tidak berubah: matikan ini, nonaktifkan atau hapus KWin Manager, dan penempelan KDE kembali.
+Menempel lebih cerdas. Bekerja lebih baik.
 Penempelan dan tata ubin otomatis berjalan sebagai dua mode – satu pintasan berpindah di antaranya.
-Dukung KSnapUnity
-Jika Anda menyukai KSnapUnity, Anda bisa mendukung pengembangannya – terima kasih!
+Dukung KWin Manager
+Jika Anda menyukai KWin Manager, Anda bisa mendukung pengembangannya – terima kasih!
 Tata letak sendiri
 Setiap tata letak yang Anda buat di halaman Tata letak juga bisa menata jendela – muncul di atas. Jendela 1 mendapat zona 1 dan seterusnya; jendela tambahan berbagi zona terakhir. Jika jendela lebih sedikit dari zona, „Utama dan tumpukan“ dipakai agar tidak ada lubang.
 Buka pembuat tata letak
@@ -363,9 +346,9 @@ Tidak ada jendela lain yang terbuka
 Seret jendela ke jendela lain untuk menukarnya. Dilepas di bilah tempel atau tepi layar, jendela melayang bebas; „Biarkan jendela melayang“ mengembalikannya. Jarak diatur di halaman Umum.
 Dua jendela bertukar tempat – jatuhkan satu ke yang lain atau gunakan tombol.
 Sakelar utama untuk menyeret dan tombol.
-Seret jendela ke tengah jendela lain – pratinjau menampilkan dua panah – lalu lepaskan. Dengan tata ubin otomatis, di mana saja di atas jendela lain sudah cukup.
+Lepaskan jendela di atas jendela lain dan keduanya bertukar tempat.
 Jendela utama: %1
-KSnapUnity: %1
+KWin Manager: %1
 Tata ubin otomatis aktif
 Tata ubin otomatis mati
 Buka penyunting pengaturan
@@ -379,3 +362,177 @@ Ganti mode dengan:
 Tombolnya diubah di penyunting pengaturan. Kedua mode memerlukan tata ubin otomatis dan bilah tempel atau tepi layar.
 Pengaturan cepat
 Warna bilah tempel:
+Pratinjau saat menukar
+Saat menyeret, tempat jendela lain menyala.
+Tempel ke sudut layar
+Mati: jendela hanya menempel ke satu tepi layar sekaligus dan tidak pernah ditarik ke sudut.
+Gunakan ubin milik KWin (eksperimental)
+KWin memindahkan jendela tetangga sendiri saat Anda menyeret tepi – serentak. Jaraknya sama di tepi layar, jendela tidak meluncur. Tata letak ubin Anda sendiri (Meta+T) kembali saat tata ubin berhenti. “Satu per satu” dan satu jendela yang lebih sempit tetap dengan cara lama.
+Sensitivitas sendiri di mode 1
+Tentukan seberapa jauh jendela harus menutupi yang lain. Mati: sama seperti mode 2.
+Tumpang tindih
+Seberapa banyak jendela lain harus tertutup sebelum ditukar.
+%1 sekarang mengambang.
+Hanya kali ini
+Selalu untuk aplikasi ini
+Animasikan penukaran
+Kedua jendela meluncur ke tempat barunya, sama di mode 1 dan mode 2. Durasinya sama dengan tata ubin otomatis (0 ms: tanpa animasi).
+Dibuat oleh SeaQ. Tidak berafiliasi dengan KDE.
+%1 telah diganti dengan KWin Manager. Pengaturan Anda telah diambil alih.
+Gerakan
+Animasikan jendela
+Jendela meluncur dan berubah ukuran dengan mulus saat menempel, bertukar, atau ditata.
+KWin Manager Glide tidak terpasang. Jendela tetap meluncur saat penataan otomatis dan bertukar, tetapi tidak saat menempel.
+KWin Manager Glide terpasang tetapi dimatikan.
+Aktifkan efek
+Efek memaksimalkan bawaan KDE melompat pada jendela setinggi penuh. KWin Manager Glide dapat menganimasikan maksimalisasi sebagai gantinya.
+Biarkan Glide menganimasikan maksimalisasi
+Pemilih jendela
+Setelah menempel, ruang kosong menampilkan jendela Anda yang lain. Klik satu untuk mengisi ruang, atau seret ke sudut untuk mengisi sebagian saja.
+Tampilkan pemilih jendela
+Setelah menempel dengan bilah atau tepi layar.
+Tampilkan setelah menempel dengan papan ketik
+Juga saat jendela ditempelkan dengan pintasan papan ketik.
+Dijeda saat penataan otomatis mengatur jendela: di sana setiap jendela punya tempatnya.
+Klik jendela: jendela mengisi ruang kosong. Seret ke bagian atas atau bawah (kiri atau kanan pada ruang lebar): jendela mengisi separuh itu, hingga seperdelapan layar. Jika tersisa satu jendela, ia mengisi sisanya sendiri; jika lebih, pemilih muncul lagi. Tombol panah memilih, Enter menempatkan, Esc menutup. X menutup jendela seperti biasa.
+Tahan untuk menumpuk
+Mode 1: tahan jendela sebentar di atas jendela lain dan ia ditaruh di atasnya alih-alih bertukar.
+Lepaskan lebih cepat dan jendela bertukar.
+Tampilkan setelah memaksimalkan
+Pemilih mengambil separuh. Jendela yang dipilih di sana mengirim jendela yang dimaksimalkan ke separuh lainnya.
+Kanan
+Kiri
+Bawah
+Sepenuhnya sinkron
+KWin memindahkan sendiri jendela yang bersebelahan, dalam bingkai yang sama. Berlaku untuk jendela yang menempel bila margin luar setengah dari jarak; selain itu tetangga mengikuti seperti sebelumnya.
+Tentang
+Lanjutan
+Setiap jendela mendapat tempatnya secara otomatis.
+Tata letak Anda
+Jendela 1 mendapat zona 1 dan seterusnya; jendela tambahan berbagi zona terakhir. Bila jendela lebih sedikit dari zona, “Utama dan tumpukan” dipakai agar tidak ada celah.
+Sunting tata letak
+Jendela utama
+Ukuran utama
+Untuk “Utama dan tumpukan”.
+Sisi utama
+Aturan tata letak, jendela tunggal, eksperimental
+Jendela tunggal
+Eksperimental
+Dijeda
+Aktif
+Berlaku untuk semua fitur.
+Antar jendela
+Ke tepi layar
+Jendela
+Pulihkan ukuran saat diseret menjauh
+Pratinjau dengan warna aksen
+Mati: bingkai netral.
+Tempel
+Pindahkan dan tata jendela dengan papan ketik.
+Ikhtisar
+Pilih cara jendela Anda ditata.
+Anda menempatkan jendela. Jendela menempel di tempatnya.
+Jendela menata dirinya sendiri.
+Penataan mati. Aktifkan untuk memakai kedua mode.
+Bilah tempel dan tepi layar mati. Aktifkan salah satu untuk memakai kedua mode.
+Ubah…
+Aktifkan atau matikan fitur di bagian atas halamannya.
+Seret jendela ke atas dan pilih tempat.
+Dorong jendela ke tepi atau sudut.
+Setelah menempel, isi ruang kosong dengan jendela Anda yang lain.
+Jendela menempel satu sama lain dan ke layar.
+Dua jendela bertukar tempat.
+%1 mati. Aktifkan untuk mengubah pengaturan ini.
+Dijeda dalam mode Tempel.
+Dijeda dalam mode Penataan.
+Aktifkan
+Beralih ke Penataan
+Beralih ke Tempel
+Bilah tempel
+Tepi layar
+Kedua mode
+Magnet jendela
+Tukar jendela
+Penyiapan
+%1 diatur ulang
+Bawaan dipulihkan
+Pulihkan bawaan
+Dorong jendela ke tepi atau sudut untuk menempatkannya.
+Sesuaikan di sekitar jendela
+Tahan untuk memperluas
+Tampilkan tempat jendela mendarat
+Jeda tepi layar KDE
+Mencegah reaksi ganda. Pengaturan KDE Anda tetap tidak berubah.
+Jarak, tunda, ukuran sudut
+Jarak tepi
+Tunda tepi
+Berapa lama mendorong sebelum bereaksi.
+Atur ulang %1
+Cari
+Tidak ada hasil
+Uji di layar
+Tampilan
+Gaya
+Gunakan warna aksen sistem
+Matikan warna sistem dulu.
+Ukuran
+Tampilkan nama
+Nama tata letak dan zona di bilah.
+%1 di bilah
+Perilaku
+Pegangan kecil dulu
+Bilah terbuka saat Anda mendekat.
+Jarak pegangan
+Tempat pegangan muncul.
+Bentuk, membuka, menutup, animasi
+Bentuk
+Lebar tata letak
+Semua
+Keburaman
+Membuka
+Jarak dari atas
+Tempat bilah terbuka.
+Lebar aktif
+Bagian tepi atas yang bereaksi.
+Tunda
+Menutup
+Jarak untuk menutup
+Seberapa jauh jendela boleh menjauh.
+Tunda menutup
+Halus
+Memudar
+Jarak luncur
+Durasi membuka
+Durasi menutup
+Seret untuk bertukar
+Lepaskan jendela ke jendela lain
+Sorot jendela lainnya
+Berlaku untuk semua fitur.
+Tumpang tindih dalam mode Tempel
+Tumpang tindih sendiri
+Mati: sama seperti mode Penataan.
+Tumpang tindih yang diperlukan
+Seberapa banyak harus tertutup sebelum jendela bertukar.
+Sunting pintasan
+Urungkan
+Menempel ke
+Jendela lain
+Jaga jarak jendela
+Memakai jarak dari Umum: %1 px.
+Sudut
+Kekuatan
+Seberapa dekat tepi harus berada untuk menempel.
+Hambatan tumpang tindih
+Menghentikan jendela sebelum menutupi jendela lain.
+Ubah ukuran tertaut
+Tetap berfungsi saat magnet jendela mati.
+Jaga tepi tetap sejajar
+Goyang untuk melepas
+Goyangkan tetikus untuk mengubah ukuran satu jendela saja.
+Redupkan jendela lain
+Jeda penempelan jendela KDE
+Sisi
+Kurva
+Aplikasi yang dikecualikan
+Tanpa animasi
+Kelas jendela yang dibiarkan oleh KWin Manager Glide, dipisahkan koma.

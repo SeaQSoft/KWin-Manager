@@ -122,16 +122,11 @@ Aurrebistak
 Erakutsi aurrebistak nabarmentze-kolorean
 KDEk pantaila-ertzetarako bere ekintzak eta leihoak atxikitzeko bere sistema ditu. Funtzio bera hemen aktibatuta badago, desaktibatu KDErena: Sistemaren ezarpenak → Leiho-kudeaketa → Pantailaren ertzak, eta Leihoen portaera → Mugimendua.
 Bultzatu leiho bat pantailaren ertz edo izkina baten kontra eta zati hori beteko du. Atxikitze-barrarekin edo gabe dabil.
-Pantaila osoa
-Goiko erdia
 Desaktibatuta
 Ertzak eta izkinak
 Erabili pantailaren ertzak
-Atxikitze-barratik aparte. Ertz bakoitza bere aldetik aktibatzen da.
+Atxikitze-barratik aparte.
 Goiko ertza
-Ezkerreko eta eskuineko ertza: pantailaren erdia
-Beheko ertza: beheko erdia
-Izkinak: pantailaren laurdena
 Betetze adimenduna
 Egokitu dagoeneko atxikitako leihoei
 Behean leiho bat badago, goiko ertzak goiko erdia ematen du maximizatu beharrean. Erdiek eta laurdenek ere libre uzten dituzte atxikitako leihoak.
@@ -279,8 +274,6 @@ Barrurako espirala
 Minimizatu
 Zuzeneko aurrebista
 Desaktibatuta
-Goiko ertza: pantaila osoa
-Goiko ertza: goiko erdia
 Goiko ertza: maximizatu
 Arrastatu leiho bat ertz batera…
 Ezkerreko ertza: ezkerreko erdia
@@ -307,28 +300,18 @@ Barra eta ertzak desaktibatuta – 2. modua bakarrik dabil eta moduaren lasterbi
 Aldatu modua
 Teklarik ez
 Aldatu tekla
-KSnapUnity – Ezarpenen editorea
+KWin Manager – Ezarpenen editorea
 Modu aktiboa
 Atxikitze-barra eta pantailaren ertzak
 Egin klik edo sakatu %1 modua aldatzeko.
 Modu bakarra dago aktibatuta.
 Bi leihok tokiak trukatzen dituzte: askatu bat bestearen gainean, edo teklaz.
-KDEren maximizatzea eta lauzak ertzetan – bere ingeradarekin – pausatuta daude KSnapUnity dabilen bitartean, aurrebista bakarra ager dadin. KDEren ezarpenak ez dira aldatzen: desaktibatu hau, desgaitu edo kendu KSnapUnity eta KDEren portaera itzultzen da.
-Horrela imana bakarrak tiratzen du leihotik. KDEren ezarpenak ez dira aldatzen: desaktibatu hau, desgaitu edo kendu KSnapUnity eta KDEren atxikitzea itzultzen da.
-Snap Smarter. Work Better.
-K KWin-erako · Snap atxikitze azkarragorako · Unity dena sistema bakarrean
-Unified
-Leihoen funtzio guztiak sistema bakarrean.
-Natural
-Leihoen portaera intuitibo eta naturala.
-Intelligent
-Antolaketa eta detekzio adimentsuak.
-Atxikitze-diseinuak eta lauza automatikoak.
-Your Workflow
-Zure lan egiteko erara egokitzen da.
+KDEren maximizatzea eta lauzak ertzetan – bere ingeradarekin – pausatuta daude KWin Manager dabilen bitartean, aurrebista bakarra ager dadin. KDEren ezarpenak ez dira aldatzen: desaktibatu hau, desgaitu edo kendu KWin Manager eta KDEren portaera itzultzen da.
+Horrela imana bakarrak tiratzen du leihotik. KDEren ezarpenak ez dira aldatzen: desaktibatu hau, desgaitu edo kendu KWin Manager eta KDEren atxikitzea itzultzen da.
+Itsatsi azkarrago. Lan egin hobeto.
 Atxikitzea eta lauza automatikoak bi modu dira – lasterbide batek bien artean aldatzen du.
-Lagundu KSnapUnity
-KSnapUnity gustuko baduzu, haren garapena lagun dezakezu – eskerrik asko!
+Lagundu KWin Manager
+KWin Manager gustuko baduzu, haren garapena lagun dezakezu – eskerrik asko!
 Diseinu propioak
 Diseinuak orrian sortzen duzun diseinu orok leihoak ere antola ditzake – goian agertzen da. 1. leihoak 1. eremua hartzen du eta abar; gainerakoek azken eremua partekatzen dute. Eremuak baino leiho gutxiago badaude, «Nagusia eta pila» erabiltzen da, zulorik gera ez dadin.
 Ireki diseinu-sortzailea
@@ -363,9 +346,9 @@ Ez dago beste leihorik irekita
 Arrastatu leiho bat beste baten gainera trukatzeko. Barran edo pantailaren ertzean askatuz gero, aske flotatzen du; «Leihoa flotatzen utzi» itzultzen du. Tarteak Orokorra orritik datoz.
 Bi leihok tokiak trukatzen dituzte – askatu bat bestearen gainean edo erabili teklak.
 Etengailu nagusia arrastatzeko eta teklentzat.
-Arrastatu leiho bat beste baten erdiaren gainera – aurrebistak bi gezi erakusten ditu – eta askatu. Lauza automatikoekin nahikoa da beste leihoaren edozein tokitan.
+Askatu leiho bat beste baten gainean eta biek lekuak trukatzen dituzte.
 Leiho nagusiak: %1
-KSnapUnity: %1
+KWin Manager: %1
 Lauza automatikoak aktibatuta
 Lauza automatikoak desaktibatuta
 Ireki ezarpenen editorea
@@ -379,3 +362,177 @@ Aldatu modua honekin:
 Tekla ezarpenen editorean aldatzen da. Bi moduek lauza automatikoak eta barra edo pantailaren ertzak behar dituzte.
 Ezarpen azkarrak
 Barraren koloreak:
+Trukearen aurrebista
+Arrastatzean, beste leihoaren lekua pizten da.
+Itsatsi pantailaren izkinetan
+Desaktibatuta: leiho bat pantailaren ertz bakar bati itsasten zaio aldi bakoitzean eta ez da inoiz izkina batera erakartzen.
+Erabili KWin-en lauza propioak (esperimentala)
+KWin-ek berak mugitzen ditu ondokoak ertz bat arrastatzean – aldi berean. Tartea berdina da pantailaren ertzetan, leihoak ez dira irristatzen. Zure lauza-antolaketa propioa (Meta+T) itzultzen da lauzatzea amaitzean. «Banan-banan» eta leiho bakar estuago batek lehengo moduari eusten diote.
+Sentikortasun propioa 1. moduan
+Erabaki leiho batek bestea zenbat estali behar duen. Desaktibatuta: 2. moduan bezala.
+Gainjartzea
+Beste leihoaren zenbat estali behar den trukatu aurretik.
+%1 orain flotatzen ari da.
+Oraingoan bakarrik
+Beti aplikazio honentzat
+Animatu trukea
+Bi leihoak leku berrira irristatzen dira, berdin 1. eta 2. moduan. Iraupena lauza automatikoena da (0 ms: animaziorik ez).
+SeaQ-k egina. Ez dago KDErekin lotuta.
+%1 KWin Manager-ek ordezkatu du. Zure ezarpenak hartu dira.
+Mugimendua
+Animatu leihoak
+Leihoak leunki irristatzen dira eta tamainaz aldatzen dira itsastean, trukatzean edo antolatzean.
+KWin Manager Glide ez dago instalatuta. Leihoak irristatzen dira oraindik antolaketa automatikoan eta trukean, baina ez itsastean.
+KWin Manager Glide instalatuta dago, baina itzalita.
+Gaitu efektua
+KDEren maximizatze-efektuak jauzi egiten du altuera osoko leihoekin. KWin Manager Glide-k maximizatzea anima dezake haren ordez.
+Utzi Glide-ri maximizatzea animatzen
+Leiho-hautatzailea
+Itsatsi ondoren, leku libreak zure beste leihoak erakusten ditu. Egin klik batean lekua betetzeko, edo arrastatu izkina batera zati bat bakarrik betetzeko.
+Erakutsi leiho-hautatzailea
+Barrarekin edo pantailaren ertz batekin itsatsi ondoren.
+Erakutsi teklatuarekin itsatsi ondoren
+Baita leiho bat teklatuko lasterbide batekin itsasten denean ere.
+Pausatuta antolaketa automatikoak leihoak antolatzen dituen bitartean: han leiho bakoitzak bere lekua du.
+Egin klik leiho batean: leku librea betetzen du. Arrastatu goiko edo beheko zatira (leku zabalean ezkerrera edo eskuinera): erdi hori betetzen du, pantailaren zortzirena arte. Leiho bat geratzen bada, gainerakoa berak betetzen du; gehiago badira, hautatzailea berriro agertzen da. Geziek hautatzen dute, Enter-ek kokatzen du, Esc-ek ixten du. X-ek leihoa ohiko eran ixten du.
+Eutsi gainean jartzeko
+1. modua: eutsi leiho bat une batez beste baten gainean eta gainean jarriko da trukatu ordez.
+Askatu azkarrago eta leihoak trukatu egingo dira.
+Erakutsi maximizatu ondoren
+Hautatzaileak erdia hartzen du. Han hautatutako leihoak maximizatutakoa beste erdira bidaltzen du.
+Eskuina
+Ezkerra
+Behean
+Guztiz sinkronizatuta
+KWin-ek berak mugitzen ditu ondoko leihoak, irudi berean. Itsatsitako leihoetan dabil kanpoko marjina tartearen erdia denean; bestela auzokoek lehen bezala jarraitzen dute.
+Honi buruz
+Aurreratua
+Leiho bakoitzak bere lekua automatikoki hartzen du.
+Zure diseinuak
+1. leihoak 1. eremua hartzen du, eta horrela jarraian; leiho gehigarriek azken eremua partekatzen dute. Eremuak baino leiho gutxiago badaude, “Nagusia eta pila” erabiltzen da hutsunerik gera ez dadin.
+Editatu diseinuak
+Leiho nagusia
+Tamaina nagusia
+“Nagusia eta pila” diseinurako.
+Alde nagusia
+Diseinu-arauak, leiho bakarra, esperimentala
+Leiho bakarra
+Esperimentala
+Pausatuta
+Aktibo
+Eginbide guztientzat berdina.
+Leihoen artean
+Pantailaren ertzeraino
+Leihoak
+Berrezarri tamaina urruntzean
+Aurrebistak nabarmentze-kolorean
+Itzalita: marko neutroa.
+Itsatsi
+Mugitu eta antolatu leihoak teklatuarekin.
+Ikuspegi orokorra
+Aukeratu nola antolatzen diren zure leihoak.
+Zuk kokatzen dituzu leihoak. Beren lekuan itsasten dira.
+Leihoak berez antolatzen dira.
+Antolaketa itzalita dago. Piztu bi moduak erabiltzeko.
+Itsaste-barra eta pantailaren ertzak itzalita daude. Piztu bat bi moduak erabiltzeko.
+Aldatu…
+Piztu edo itzali eginbide bat bere orriaren goialdean.
+Arrastatu leiho bat gora eta aukeratu leku bat.
+Bultzatu leiho bat ertz edo izkina batera.
+Itsatsi ondoren, bete leku librea zure beste leihoekin.
+Leihoak elkarri eta pantailari itsasten zaizkio.
+Bi leihok lekuz trukatzen dute.
+%1 itzalita dago. Piztu ezarpen hauek aldatzeko.
+Pausatuta Itsaste moduan.
+Pausatuta Antolaketa moduan.
+Piztu
+Aldatu Antolaketara
+Aldatu Itsastera
+Atxikitze-barra
+Pantailaren ertzak
+Bi moduak
+Leihoen imana
+Leihoak trukatu
+Konfigurazioa
+%1 berrezarrita
+Lehenetsiak berrezarri dira
+Lehenetsiak
+Bultzatu leiho bat ertz edo izkina batera kokatzeko.
+Egokitu leihoen inguruan
+Eutsi zabaltzeko
+Erakutsi leihoa non geratuko den
+Pausatu KDEren pantaila-ertzak
+Erantzun bikoitzak saihesten ditu. Zure KDE ezarpenak ez dira aldatzen.
+Distantzia, atzerapena, izkinen tamaina
+Ertzeko distantzia
+Ertzeko atzerapena
+Zenbat denbora bultzatu erantzun aurretik.
+Berrezarri %1
+Bilatu
+Emaitzarik ez
+Probatu pantailan
+Itxura
+Estiloa
+Erabili sistemaren nabarmentze-kolorea
+Itzali lehenik sistemaren kolorea.
+Tamaina
+Erakutsi izenak
+Diseinuen eta eremuen izenak barran.
+%1 barran
+Portaera
+Lehenik helduleku txiki bat
+Barra irekitzen da hurbiltzen zarenean.
+Heldulekuaren distantzia
+Heldulekua agertzen den lekua.
+Forma, irekitzea, ixtea, animazioa
+Forma
+Diseinuen zabalera
+Guztiak
+Opakutasuna
+Irekitzea
+Goitik distantzia
+Barra irekitzen den lekua.
+Zabalera aktiboa
+Goiko ertzaren erantzuten duen zatia.
+Atzerapena
+Ixtea
+Ixteko distantzia
+Leihoa zenbat urrun daitekeen.
+Ixteko atzerapena
+Leuna
+Iraungitzea
+Irristatze-distantzia
+Irekitzearen iraupena
+Ixtearen iraupena
+Arrastatu trukatzeko
+Leiho bat beste baten gainean askatu
+Nabarmendu beste leihoa
+Eginbide guztientzat berdina.
+Gainjartzea Itsaste moduan
+Gainjartze propioa
+Itzalita: Antolaketa moduan bezala.
+Behar den gainjartzea
+Zenbat estali behar den leihoak trukatu aurretik.
+Editatu lasterbideak
+Desegin
+Itsatsi honi
+Beste leihoei
+Mantendu leihoen arteko tartea
+Orokorra-ko tartea erabiltzen du: %1 px.
+Izkinak
+Indarra
+Ertz batek zenbat hurbil egon behar duen itsasteko.
+Gainjartzearen aurkako erresistentzia
+Leiho bat gelditzen du beste bat estali aurretik.
+Lotutako tamaina-aldaketa
+Leiho-imana itzalita dagoenean ere dabil.
+Mantendu ertzak lerrokatuta
+Astindu askatzeko
+Astindu sagua leiho bakarraren tamaina aldatzeko.
+Itzaldu beste leihoak
+Pausatu KDEren leihoen itsastea
+Aldea
+Kurba
+Kanpoan utzitako aplikazioak
+Animaziorik gabe
+KWin Manager Glide-k ukitzen ez dituen leiho-klaseak, komaz bereizita.

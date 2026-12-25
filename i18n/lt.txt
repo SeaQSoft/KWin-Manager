@@ -122,16 +122,11 @@ Peržiūros
 Rodyti peržiūras akcento spalva
 KDE turi savo ekrano kraštų veiksmus ir savo langų prilipdymą. Jei čia įjungta ta pati funkcija, išjunkite KDE funkciją: Sistemos nuostatos → Langų tvarkymas → Ekrano kraštai bei Langų elgsena → Perkėlimas.
 Prispauskite langą prie ekrano krašto ar kampo ir jis užpildys tą dalį. Veikia su juosta ar be jos.
-Visas ekranas
-Viršutinė pusė
 Išjungta
 Kraštai ir kampai
 Naudoti ekrano kraštus
-Nepriklauso nuo juostos. Kiekvieną kraštą galima įjungti atskirai.
+Nepriklauso nuo juostos.
 Viršutinis kraštas
-Kairysis ir dešinysis kraštas: pusė ekrano
-Apatinis kraštas: apatinė pusė
-Kampai: ketvirtadalis ekrano
 Išmanusis užpildymas
 Prisitaikyti prie jau prilipdytų langų
 Jei apačioje jau yra langas, viršutinis kraštas duoda viršutinę pusę, o ne išdidina. Pusės ir ketvirčiai taip pat palieka prilipdytus langus laisvus.
@@ -279,8 +274,6 @@ Spiralė į vidų
 Sumažinti
 Tiesioginė peržiūra
 Išjungta
-Viršutinis kraštas: visas ekranas
-Viršutinis kraštas: viršutinė pusė
 Viršutinis kraštas: išdidinti
 Tempkite langą prie krašto…
 Kairysis kraštas: kairė pusė
@@ -307,28 +300,18 @@ Juosta ir kraštai išjungti – veikia tik 2 režimas, o režimo klavišas niek
 Perjungti režimą
 Nėra klavišo
 Keisti klavišą
-KSnapUnity – nustatymų redaktorius
+KWin Manager – nustatymų redaktorius
 Aktyvus režimas
 Prilipdymo juosta ir ekrano kraštai
 Spustelėkite arba paspauskite %1, kad perjungtumėte režimą.
 Įjungtas tik vienas režimas.
 Du langai susikeičia vietomis: numeskite vieną ant kito arba klavišu.
-Paties KDE išdidinimas ir išdėstymas prie kraštų – su kontūru – sustabdomas, kol veikia KSnapUnity, kad būtų tik viena peržiūra. Jūsų KDE nustatymai nesikeičia: išjunkite tai, išjunkite ar pašalinkite KSnapUnity, ir KDE elgsena sugrįš.
-Taip langą traukia tik vienas magnetas. Jūsų KDE nustatymai nesikeičia: išjunkite tai, išjunkite ar pašalinkite KSnapUnity, ir KDE prilipdymas sugrįš.
-Snap Smarter. Work Better.
-K – KWin · Snap – protingesnis prilipdymas · Unity – viskas vienoje sistemoje
-Unified
-Visos langų funkcijos vienoje sistemoje.
-Natural
-Intuityvi, natūrali langų elgsena.
-Intelligent
-Išmanus išdėstymas ir atpažinimas.
-Prilipdymo išdėstymai ir automatinis išdėstymas plytelėmis.
-Your Workflow
-Prisitaiko prie jūsų darbo būdo.
+Paties KDE išdidinimas ir išdėstymas prie kraštų – su kontūru – sustabdomas, kol veikia KWin Manager, kad būtų tik viena peržiūra. Jūsų KDE nustatymai nesikeičia: išjunkite tai, išjunkite ar pašalinkite KWin Manager, ir KDE elgsena sugrįš.
+Taip langą traukia tik vienas magnetas. Jūsų KDE nustatymai nesikeičia: išjunkite tai, išjunkite ar pašalinkite KWin Manager, ir KDE prilipdymas sugrįš.
+Pritraukite protingiau. Dirbkite geriau.
 Prilipdymas ir automatinis išdėstymas veikia kaip du režimai – vienas klavišas perjungia tarp jų.
-Paremkite KSnapUnity
-Jei KSnapUnity jums patinka, galite paremti jo kūrimą – ačiū!
+Paremkite KWin Manager
+Jei KWin Manager jums patinka, galite paremti jo kūrimą – ačiū!
 Savi išdėstymai
 Kiekvienas puslapyje Išdėstymai sukurtas išdėstymas gali ir dėlioti langus – jis rodomas viršuje. 1 langas gauna 1 zoną ir t. t.; papildomi langai dalijasi paskutine zona. Kai langų mažiau nei zonų, naudojamas „Pagrindinis ir krūva“, kad neliktų skylių.
 Atverti išdėstymų kūrėją
@@ -363,9 +346,9 @@ Kitų atvertų langų nėra
 Nutempkite langą ant kito, kad juos sukeistumėte. Numestas ant juostos ar ekrano krašto, jis laisvai plūduriuoja; „Leisti langui plūduriuoti“ jį grąžina. Tarpai nustatomi puslapyje Bendra.
 Du langai susikeičia vietomis – numeskite vieną ant kito arba naudokite klavišus.
 Pagrindinis jungiklis tempimui ir klavišams.
-Nutempkite langą virš kito lango vidurio – peržiūra rodo dvi rodykles – ir paleiskite. Automatinio išdėstymo metu tinka bet kuri vieta virš kito lango.
+Paleiskite langą virš kito ir jie apsikeis vietomis.
 Pagrindiniai langai: %1
-KSnapUnity: %1
+KWin Manager: %1
 Automatinis išdėstymas įjungtas
 Automatinis išdėstymas išjungtas
 Atverti nustatymų redaktorių
@@ -379,3 +362,177 @@ Perjungti režimą klavišu:
 Klavišą pakeisite nustatymų redaktoriuje. Abiem režimams reikia automatinio išdėstymo ir juostos arba ekrano kraštų.
 Greitieji nustatymai
 Juostos spalvos:
+Rodyti sukeitimo peržiūrą
+Tempiant užsidega kito lango vieta.
+Prilipti prie ekrano kampų
+Išjungta: langas vienu metu prilimpa tik prie vieno ekrano krašto ir niekada netraukiamas į kampą.
+Naudoti paties KWin plyteles (eksperimentinė)
+KWin pats perkelia kaimynus, kai tempiate kraštą – kartu. Tarpas prie ekrano kraštų toks pat, langai neslysta. Jūsų paties plytelių išdėstymas (Meta+T) grįžta, kai išdėstymas baigiasi. „Po vieną“ ir siauresnis pavienis langas lieka senuoju būdu.
+Savas jautrumas 1 režime
+Nustatykite, kiek langas turi uždengti kitą. Išjungta: kaip 2 režime.
+Persidengimas
+Kiek kito lango turi būti uždengta prieš sukeičiant.
+%1 dabar plūduriuoja.
+Tik šį kartą
+Visada šiai programai
+Animuoti sukeitimą
+Abu langai nuslysta į naujas vietas, vienodai 1 ir 2 režimuose. Trukmė tokia pat kaip automatinio išdėstymo (0 ms: be animacijos).
+Sukūrė SeaQ. Nesusijęs su KDE.
+%1 pakeistas KWin Manager. Jūsų nustatymai perkelti.
+Judėjimas
+Animuoti langus
+Langai sklandžiai slysta ir keičia dydį, kai pritraukiami, sukeičiami ar išdėstomi.
+KWin Manager Glide neįdiegtas. Langai vis tiek slysta automatiškai išdėstant ir sukeičiant, bet ne pritraukiant.
+KWin Manager Glide įdiegtas, bet išjungtas.
+Įjungti efektą
+KDE išskleidimo efektas šokinėja su viso aukščio langais. KWin Manager Glide gali animuoti išskleidimą vietoj jo.
+Leisti Glide animuoti išskleidimą
+Langų parinkiklis
+Po pritraukimo laisva vieta rodo kitus jūsų langus. Spustelėkite vieną, kad užpildytų vietą, arba nuvilkite į kampą, kad užpildytų tik dalį.
+Rodyti langų parinkiklį
+Po pritraukimo juosta ar ekrano kraštu.
+Rodyti po pritraukimo klaviatūra
+Taip pat kai langas pritraukiamas spartiuoju klavišu.
+Pristabdyta, kol automatinis išdėstymas tvarko langus: ten kiekvienas langas turi savo vietą.
+Spustelėkite langą: jis užpildo laisvą vietą. Nuvilkite jį į viršutinę ar apatinę dalį (plačioje vietoje – kairėn ar dešinėn): jis užpildo tą pusę, iki aštuntadalio ekrano. Jei lieka vienas langas, jis pats užpildo likusią dalį; jei daugiau – parinkiklis vėl pasirodo. Rodyklės renkasi, Enter padeda, Esc uždaro. X uždaro langą įprastai.
+Laikykite, kad uždėtumėte viršuje
+1 režimas: palaikykite langą akimirką virš kito ir jis bus uždėtas viršuje, o ne sukeistas.
+Paleiskite greičiau ir langai susikeis.
+Rodyti po išskleidimo
+Parinkiklis užima pusę. Ten pasirinktas langas nusiunčia išskleistą į kitą pusę.
+Dešinė
+Kairė
+Apačia
+Visiškai sinchroniškai
+KWin pats perkelia gretimus langus, tame pačiame kadre. Veikia pritrauktiems langams, kai išorinė paraštė yra pusė tarpo; kitaip kaimynai seka kaip anksčiau.
+Apie
+Išsamiau
+Kiekvienas langas automatiškai gauna savo vietą.
+Jūsų išdėstymai
+1 langas gauna 1 zoną ir taip toliau; papildomi langai dalijasi paskutine zona. Kai langų mažiau nei zonų, naudojamas „Pagrindinis ir krūva“, kad neliktų tarpų.
+Redaguoti išdėstymus
+Pagrindinis langas
+Pagrindinis dydis
+Išdėstymui „Pagrindinis ir krūva“.
+Pagrindinė pusė
+Išdėstymo taisyklės, vienas langas, eksperimentinis
+Vienas langas
+Eksperimentinis
+Pristabdyta
+Įjungta
+Bendra visoms funkcijoms.
+Tarp langų
+Iki ekrano krašto
+Langai
+Atkurti dydį nutempus
+Peržiūros akcento spalva
+Išjungta: neutralus rėmelis.
+Pritraukti
+Perkelkite ir išdėstykite langus klaviatūra.
+Apžvalga
+Pasirinkite, kaip išdėstomi langai.
+Jūs dedate langus. Jie prisitraukia į vietą.
+Langai išsidėsto patys.
+Išdėstymas išjungtas. Įjunkite, kad galėtumėte naudoti abu režimus.
+Pritraukimo juosta ir ekrano kraštai išjungti. Įjunkite vieną, kad galėtumėte naudoti abu režimus.
+Keisti…
+Funkciją įjunkite ar išjunkite jos puslapio viršuje.
+Nuvilkite langą į viršų ir pasirinkite vietą.
+Prispauskite langą prie krašto ar kampo.
+Po pritraukimo užpildykite laisvą vietą kitais langais.
+Langai limpa vienas prie kito ir prie ekrano.
+Du langai susikeičia vietomis.
+%1 išjungta. Įjunkite, kad pakeistumėte šiuos nustatymus.
+Pristabdyta režime „Pritraukimas“.
+Pristabdyta režime „Išdėstymas“.
+Įjungti
+Pereiti prie išdėstymo
+Pereiti prie pritraukimo
+Prilipdymo juosta
+Ekrano kraštai
+Abu režimai
+Langų magnetas
+Langų sukeitimas
+Sąranka
+%1: atkurta
+Numatytosios reikšmės atkurtos
+Numatytosios reikšmės
+Prispauskite langą prie krašto ar kampo, kad jį padėtumėte.
+Pritaikyti aplink langus
+Laikykite, kad išplėstumėte
+Rodyti, kur langas atsidurs
+Pristabdyti KDE ekrano kraštus
+Išvengia dvigubų reakcijų. KDE nustatymai lieka nepakeisti.
+Atstumas, delsa, kampų dydis
+Atstumas iki krašto
+Krašto delsa
+Kiek ilgai spausti, kol sureaguos.
+Atkurti: %1
+Ieškoti
+Rezultatų nėra
+Išbandyti ekrane
+Išvaizda
+Stilius
+Naudoti sistemos akcento spalvą
+Pirmiausia išjunkite sistemos spalvą.
+Dydis
+Rodyti pavadinimus
+Išdėstymų ir zonų pavadinimai juostoje.
+%1 juostoje
+Elgsena
+Pirmiausia maža rankenėlė
+Juosta atsidaro, kai priartėjate.
+Rankenėlės atstumas
+Kur atsiranda rankenėlė.
+Forma, atidarymas, uždarymas, animacija
+Forma
+Išdėstymų plotis
+Visi
+Nepermatomumas
+Atidarymas
+Atstumas nuo viršaus
+Kur atsidaro juosta.
+Aktyvus plotis
+Viršutinio krašto dalis, kuri reaguoja.
+Delsa
+Uždarymas
+Atstumas uždaryti
+Kaip toli langas gali nutolti.
+Uždarymo delsa
+Sklandu
+Išblukimas
+Slinkimo atstumas
+Atidarymo trukmė
+Uždarymo trukmė
+Vilkite, kad sukeistumėte
+Numesti langą ant kito
+Paryškinti kitą langą
+Bendra visoms funkcijoms.
+Persidengimas režime „Pritraukimas“
+Savas persidengimas
+Išjungta: kaip režime „Išdėstymas“.
+Reikiamas persidengimas
+Kiek turi būti uždengta, kol langai susikeis.
+Redaguoti sparčiuosius klavišus
+Atšaukti
+Limpa prie
+Kitų langų
+Išlaikyti tarpą tarp langų
+Naudoja tarpą iš „Bendra“: %1 px.
+Kampai
+Stiprumas
+Kaip arti turi būti kraštas, kad priliptų.
+Atsparumas persidengimui
+Sustabdo langą, kol jis neuždengė kito.
+Susietas dydžio keitimas
+Veikia net kai langų magnetas išjungtas.
+Laikyti kraštus sulygiuotus
+Papurtykite, kad atleistumėte
+Papurtykite pelę, kad keistumėte tik vieno lango dydį.
+Pritemdyti kitus langus
+Pristabdyti KDE langų pritraukimą
+Pusė
+Kreivė
+Neįtrauktos programos
+Be animacijos
+Langų klasės, kurių KWin Manager Glide neliečia, atskirtos kableliais.

@@ -122,16 +122,11 @@ Anteprime
 Mostra le anteprime nel colore di risalto
 KDE ha le sue azioni dei bordi dello schermo e il suo aggancio delle finestre. Se qui è attiva la stessa funzione, disattiva quella di KDE: Impostazioni di sistema → Gestione delle finestre → Bordi dello schermo e Comportamento delle finestre → Spostamento.
 Spingi una finestra contro un bordo o un angolo dello schermo e riempirà quella parte. Funziona con o senza la barra di aggancio.
-Schermo intero
-Metà superiore
 Disattivato
 Bordi e angoli
 Usa i bordi dello schermo
-Indipendente dalla barra di aggancio. Ogni bordo si attiva da solo.
+Indipendente dalla barra di aggancio.
 Bordo superiore
-Bordi sinistro e destro: metà schermo
-Bordo inferiore: metà inferiore
-Angoli: un quarto dello schermo
 Riempimento intelligente
 Adattati alle finestre già agganciate
 Se c’è una finestra in basso, il bordo superiore dà la metà superiore invece di massimizzare. Anche metà e quarti lasciano libere le finestre agganciate.
@@ -279,8 +274,6 @@ Spirale interna
 Minimizza
 Anteprima dal vivo
 Disattivato
-Bordo superiore: schermo intero
-Bordo superiore: metà superiore
 Bordo superiore: massimizza
 Trascina una finestra contro un bordo…
 Bordo sinistro: metà sinistra
@@ -307,28 +300,18 @@ La barra e i bordi sono disattivati – funziona solo la modalità 2 e la scorci
 Cambia modalità
 Nessun tasto
 Cambia tasto
-KSnapUnity – Editor delle impostazioni
+KWin Manager – Editor delle impostazioni
 Modalità attiva
 Barra di aggancio e bordi dello schermo
 Fai clic o premi %1 per cambiare modalità.
 È attiva una sola modalità.
 Due finestre si scambiano di posto: rilasciane una sull’altra, o con un tasto.
-La massimizzazione e l’affiancamento propri di KDE ai bordi – con il loro contorno – si mettono in pausa mentre KSnapUnity è attivo, così appare una sola anteprima. Le tue impostazioni di KDE non cambiano: disattiva questa opzione, disattiva o rimuovi KSnapUnity e il comportamento di KDE ritorna.
-Così un solo magnete tira una finestra. Le tue impostazioni di KDE non cambiano: disattiva questa opzione, disattiva o rimuovi KSnapUnity e l’aggancio di KDE ritorna.
-Snap Smarter. Work Better.
-K per KWin · Snap per un aggancio più furbo · Unity per tutto in un unico sistema
-Unified
-Tutte le funzioni delle finestre in un unico sistema.
-Natural
-Comportamento delle finestre intuitivo e naturale.
-Intelligent
-Disposizione e riconoscimento intelligenti.
-Layout di aggancio e affiancamento automatico.
-Your Workflow
-Si adatta al tuo modo di lavorare.
+La massimizzazione e l’affiancamento propri di KDE ai bordi – con il loro contorno – si mettono in pausa mentre KWin Manager è attivo, così appare una sola anteprima. Le tue impostazioni di KDE non cambiano: disattiva questa opzione, disattiva o rimuovi KWin Manager e il comportamento di KDE ritorna.
+Così un solo magnete tira una finestra. Le tue impostazioni di KDE non cambiano: disattiva questa opzione, disattiva o rimuovi KWin Manager e l’aggancio di KDE ritorna.
+Aggancia meglio. Lavora meglio.
 Aggancio e affiancamento automatico funzionano come due modalità – una scorciatoia passa dall’una all’altra.
-Sostieni KSnapUnity
-Se KSnapUnity ti piace, puoi sostenerne lo sviluppo – grazie!
+Sostieni KWin Manager
+Se KWin Manager ti piace, puoi sostenerne lo sviluppo – grazie!
 Layout personali
 Ogni layout che crei nella pagina Layout può anche disporre le finestre – compare qui sopra. La finestra 1 prende la zona 1 e così via; le finestre in più condividono l’ultima zona. Con meno finestre che zone si usa «Principale e pila», così non restano buchi.
 Apri il costruttore di layout
@@ -363,9 +346,9 @@ Nessun’altra finestra aperta
 Trascina una finestra su un’altra per scambiarle. Rilasciata sulla barra o su un bordo, fluttua liberamente; «Lascia fluttuare la finestra» la riporta indietro. Gli spazi vengono dalla pagina Generale.
 Due finestre si scambiano di posto – rilasciane una sull’altra o usa i tasti.
 Interruttore principale per il trascinamento e i tasti.
-Trascina una finestra sopra il centro di un’altra – l’anteprima mostra due frecce – e rilascia. Con l’affiancamento automatico basta un punto qualsiasi sopra l’altra finestra.
+Rilascia una finestra sopra un’altra: le due si scambiano di posto.
 Finestre principali: %1
-KSnapUnity: %1
+KWin Manager: %1
 Affiancamento automatico attivo
 Affiancamento automatico disattivato
 Apri l’editor delle impostazioni
@@ -379,3 +362,177 @@ Cambia modalità con:
 Il tasto si cambia nell’editor delle impostazioni. Entrambe le modalità richiedono l’affiancamento automatico e la barra o i bordi dello schermo.
 Impostazioni rapide
 Colori della barra:
+Anteprima dello scambio
+Durante il trascinamento si illumina il posto dell’altra finestra.
+Aggancia agli angoli dello schermo
+Disattivato: una finestra aderisce a un solo bordo dello schermo alla volta e non viene mai attirata in un angolo.
+Usa i riquadri di KWin (sperimentale)
+KWin sposta da sé le finestre vicine quando trascini un bordo, in sincronia. La distanza è uguale ai bordi dello schermo, le finestre non scorrono. La tua disposizione a riquadri (Meta+T) ritorna quando l’affiancamento termina. «Una alla volta» e una singola finestra più stretta restano come prima.
+Sensibilità propria nella modalità 1
+Stabilisci quanto una finestra deve coprire l’altra. Disattivato: come nella modalità 2.
+Sovrapposizione
+Quanto dell’altra finestra deve essere coperto prima dello scambio.
+%1 ora è fluttuante.
+Solo questa volta
+Sempre per questa applicazione
+Anima lo scambio
+Entrambe le finestre scorrono al loro nuovo posto, allo stesso modo nelle modalità 1 e 2. La durata è quella dell’affiancamento automatico (0 ms: nessuna animazione).
+Creato da SeaQ. Non affiliato a KDE.
+%1 è stato sostituito da KWin Manager. Le tue impostazioni sono state riprese.
+Movimento
+Anima le finestre
+Le finestre scivolano e cambiano dimensione in modo fluido quando si agganciano, si scambiano o si dispongono.
+KWin Manager Glide non è installato. Le finestre scivolano comunque nella disposizione automatica e negli scambi, ma non quando si agganciano.
+KWin Manager Glide è installato ma disattivato.
+Attiva effetto
+L’effetto di massimizzazione di KDE salta con le finestre a tutta altezza. KWin Manager Glide può animare la massimizzazione al suo posto.
+Lascia che Glide animi la massimizzazione
+Selettore finestre
+Dopo un aggancio lo spazio libero mostra le altre finestre. Fai clic su una per riempirlo, oppure trascinala in un angolo per riempirne solo una parte.
+Mostra il selettore finestre
+Dopo un aggancio con la barra o un bordo dello schermo.
+Mostra dopo un aggancio da tastiera
+Anche quando una finestra viene agganciata con una scorciatoia.
+In pausa mentre la disposizione automatica ordina le finestre: lì ogni finestra ha il suo posto.
+Fai clic su una finestra: riempie lo spazio libero. Trascinala nella parte alta o bassa (sinistra o destra se lo spazio è largo): riempie quella metà, fino a un ottavo dello schermo. Se resta una sola finestra, riempie da sola il resto; se ne restano più, il selettore riappare. Le frecce scelgono, Invio posiziona, Esc chiude. La X chiude una finestra normalmente.
+Tieni premuto per sovrapporre
+Modalità 1: tieni una finestra per un momento sopra un’altra e viene appoggiata sopra invece di scambiarsi.
+Rilascia prima e le finestre si scambiano.
+Mostra dopo la massimizzazione
+Il selettore occupa una metà. Una finestra scelta lì manda quella massimizzata nell’altra metà.
+Destra
+Sinistra
+In basso
+Completamente sincrono
+KWin sposta da sé le finestre vicine, nello stesso fotogramma. Funziona per le finestre agganciate quando il margine esterno è metà dello spazio; altrimenti le vicine seguono come prima.
+Informazioni
+Avanzate
+Ogni finestra riceve il suo posto automaticamente.
+I tuoi layout
+La finestra 1 riceve la zona 1 e così via; le finestre in più condividono l’ultima zona. Con meno finestre che zone si usa «Principale e pila», così non restano buchi.
+Modifica layout
+Finestra principale
+Dimensione principale
+Per «Principale e pila».
+Lato principale
+Regole di layout, finestra singola, sperimentale
+Finestra singola
+Sperimentale
+In pausa
+Attivo
+Comune a tutte le funzioni.
+Tra le finestre
+Al bordo dello schermo
+Finestre
+Ripristina la dimensione allontanandola
+Anteprime nel colore d’accento
+Disattivato: cornice neutra.
+Aggancia
+Sposta e disponi le finestre con la tastiera.
+Panoramica
+Scegli come vengono disposte le finestre.
+Tu posizioni le finestre. Si agganciano al loro posto.
+Le finestre si dispongono da sole.
+La disposizione automatica è disattivata. Attivala per usare entrambe le modalità.
+Barra di aggancio e bordi dello schermo sono disattivati. Attivane uno per usare entrambe le modalità.
+Cambia…
+Attiva o disattiva una funzione in cima alla sua pagina.
+Trascina una finestra in alto e scegli un posto.
+Spingi una finestra contro un bordo o un angolo.
+Dopo un aggancio, riempi lo spazio libero con le altre finestre.
+Le finestre si attaccano tra loro e allo schermo.
+Due finestre si scambiano il posto.
+%1 è disattivato. Attivalo per cambiare queste impostazioni.
+In pausa in modalità Aggancio.
+In pausa in modalità Disposizione.
+Attiva
+Passa a Disposizione
+Passa ad Aggancio
+Barra di aggancio
+Bordi dello schermo
+Entrambe le modalità
+Magnete delle finestre
+Scambiare le finestre
+Configurazione
+%1 ripristinato
+Valori predefiniti ripristinati
+Valori predefiniti
+Spingi una finestra contro un bordo o un angolo per posizionarla.
+Adatta attorno alle finestre
+Tieni premuto per espandere
+Mostra dove finisce la finestra
+Sospendi i bordi dello schermo di KDE
+Evita reazioni doppie. Le impostazioni di KDE restano invariate.
+Distanza, ritardo, dimensione angoli
+Distanza dal bordo
+Ritardo sul bordo
+Per quanto spingere prima che reagisca.
+Ripristina %1
+Cerca
+Nessun risultato
+Prova sullo schermo
+Aspetto
+Stile
+Usa il colore d’accento di sistema
+Disattiva prima il colore di sistema.
+Dimensione
+Mostra i nomi
+Nomi di layout e zone nella barra.
+%1 nella barra
+Comportamento
+Prima una piccola maniglia
+La barra si apre quando ti avvicini.
+Distanza della maniglia
+Dove appare la maniglia.
+Forma, apertura, chiusura, animazione
+Forma
+Larghezza dei layout
+Tutti
+Opacità
+Apertura
+Distanza dall’alto
+Dove si apre la barra.
+Larghezza attiva
+Parte del bordo superiore che reagisce.
+Ritardo
+Chiusura
+Distanza di chiusura
+Quanto può allontanarsi la finestra.
+Ritardo di chiusura
+Morbido
+Dissolvenza
+Distanza di scorrimento
+Durata apertura
+Durata chiusura
+Trascina per scambiare
+Rilasciare una finestra su un’altra
+Evidenzia l’altra finestra
+Comune a tutte le funzioni.
+Sovrapposizione in modalità Aggancio
+Sovrapposizione personalizzata
+Disattivato: come in modalità Disposizione.
+Sovrapposizione necessaria
+Quanto deve essere coperto prima che le finestre si scambino.
+Modifica scorciatoie
+Annulla
+Attacca a
+Altre finestre
+Mantieni lo spazio tra finestre
+Usa lo spazio da Generale: %1 px.
+Angoli
+Forza
+Quanto vicino deve essere un bordo per attaccarsi.
+Resistenza alla sovrapposizione
+Ferma una finestra prima che ne copra un’altra.
+Ridimensionamento collegato
+Funziona anche quando il magnete finestre è disattivato.
+Mantieni i bordi allineati
+Scuoti per staccare
+Scuoti il mouse per ridimensionare una sola finestra.
+Sfuma le altre finestre
+Sospendi l’aggancio finestre di KDE
+Lato
+Curva
+App escluse
+Senza animazione
+Classi di finestra che KWin Manager Glide non anima, separate da virgole.

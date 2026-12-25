@@ -122,16 +122,11 @@ Parapamje
 Shfaq parapamjet me ngjyrën theksuese
 KDE ka veprimet e veta për skajet e ekranit dhe ngjitjen e vet të dritareve. Nëse e njëjta veçori është ndezur këtu, fikni atë të KDE-së: Rregullime sistemi → Administrim dritaresh → Skajet e ekranit, dhe Sjellje dritaresh → Lëvizje.
 Shtyjeni një dritare drejt një skaji ose cepi të ekranit dhe ajo e mbush atë pjesë. Punon me ose pa shiritin.
-Ekran i plotë
-Gjysma e sipërme
 Fikur
 Skaje dhe cepa
 Përdor skajet e ekranit
-I pavarur nga shiriti. Çdo skaj ndizet më vete.
+I pavarur nga shiriti.
 Skaji i sipërm
-Skaji i majtë dhe i djathtë: gjysma e ekranit
-Skaji i poshtëm: gjysma e poshtme
-Cepat: çereku i ekranit
 Mbushje e zgjuar
 Përshtatu me dritaret tashmë të ngjitura
 Nëse poshtë ka tashmë një dritare, skaji i sipërm jep gjysmën e sipërme në vend që të maksimizojë. Edhe gjysmat dhe çerekët i lënë të lira dritaret e ngjitura.
@@ -279,8 +274,6 @@ Spirale nga brenda
 Minimizo
 Paraparje e drejtpërdrejtë
 Fikur
-Skaji i sipërm: ekran i plotë
-Skaji i sipërm: gjysma e sipërme
 Skaji i sipërm: maksimizo
 Tërhiq një dritare drejt një skaji…
 Skaji i majtë: gjysma e majtë
@@ -307,28 +300,18 @@ Shiriti dhe skajet janë fikur – punon vetëm mënyra 2 dhe shkurtorja e mëny
 Ndërro mënyrën
 Pa tast
 Ndrysho tastin
-KSnapUnity – Redaktori i rregullimeve
+KWin Manager – Redaktori i rregullimeve
 Mënyra aktive
 Shiriti i ngjitjes dhe skajet e ekranit
 Kliko ose shtyp %1 për të ndërruar mënyrën.
 Vetëm një mënyrë është e ndezur.
 Dy dritare ndërrojnë vendet: lësho njërën mbi tjetrën, ose me tast.
-Maksimizimi dhe pllakëzimi i vetë KDE-së në skaje – me konturin e tij – pushojnë sa kohë punon KSnapUnity, që të shfaqet vetëm një paraparje. Rregullimet e KDE-së nuk ndryshojnë: fike këtë, çaktivizo ose hiq KSnapUnity dhe sjellja e KDE-së kthehet.
-Kështu vetëm një magnet tërheq dritaren. Rregullimet e KDE-së nuk ndryshojnë: fike këtë, çaktivizo ose hiq KSnapUnity dhe ngjitja e KDE-së kthehet.
-Snap Smarter. Work Better.
-K për KWin · Snap për ngjitje më të zgjuar · Unity për gjithçka në një sistem
-Unified
-Të gjitha veçoritë e dritareve në një sistem.
-Natural
-Sjellje intuitive dhe e natyrshme e dritareve.
-Intelligent
-Renditje dhe dallim i zgjuar.
-Skema ngjitjeje dhe rregullim automatik.
-Your Workflow
-Përshtatet me mënyrën si punon.
+Maksimizimi dhe pllakëzimi i vetë KDE-së në skaje – me konturin e tij – pushojnë sa kohë punon KWin Manager, që të shfaqet vetëm një paraparje. Rregullimet e KDE-së nuk ndryshojnë: fike këtë, çaktivizo ose hiq KWin Manager dhe sjellja e KDE-së kthehet.
+Kështu vetëm një magnet tërheq dritaren. Rregullimet e KDE-së nuk ndryshojnë: fike këtë, çaktivizo ose hiq KWin Manager dhe ngjitja e KDE-së kthehet.
+Ngjit më me mend. Puno më mirë.
 Ngjitja dhe rregullimi automatik punojnë si dy mënyra – një shkurtore ndërron mes tyre.
-Mbështet KSnapUnity
-Nëse të pëlqen KSnapUnity, mund të mbështesësh zhvillimin e tij – faleminderit!
+Mbështet KWin Manager
+Nëse të pëlqen KWin Manager, mund të mbështesësh zhvillimin e tij – faleminderit!
 Skema të vetat
 Çdo skemë që ndërton në faqen Skemat mund të rregullojë edhe dritare – shfaqet më lart. Dritarja 1 merr zonën 1 e kështu me radhë; dritaret e tepërta ndajnë zonën e fundit. Me më pak dritare se zona përdoret „Kryesore dhe stivë“, që të mos mbeten vrima.
 Hap ndërtuesin e skemave
@@ -363,9 +346,9 @@ Asnjë dritare tjetër e hapur
 Tërhiq një dritare mbi një tjetër për t’i ndërruar. Nëse e lëshon në shirit ose skaj ekrani, pluskon e lirë; „Lëre dritaren të pluskojë“ e kthen. Hapësirat vijnë nga faqja Të përgjithshme.
 Dy dritare ndërrojnë vendet – lësho njërën mbi tjetrën ose përdor tastet.
 Çelësi kryesor për tërheqjen dhe tastet.
-Tërhiq një dritare mbi mesin e një tjetre – paraparja tregon dy shigjeta – dhe lëshoje. Me rregullim automatik mjafton kudo mbi dritaren tjetër.
+Lëshoje një dritare mbi një tjetër dhe të dyja ndërrojnë vendet.
 Dritare kryesore: %1
-KSnapUnity: %1
+KWin Manager: %1
 Rregullimi automatik ndezur
 Rregullimi automatik fikur
 Hap redaktorin e rregullimeve
@@ -379,3 +362,177 @@ Ndërro mënyrën me:
 Tasti ndryshohet te redaktori i rregullimeve. Të dyja mënyrat kërkojnë rregullimin automatik dhe shiritin ose skajet e ekranit.
 Rregullime të shpejta
 Ngjyrat e shiritit:
+Parapamja e ndërrimit
+Gjatë tërheqjes ndizet vendi i dritares tjetër.
+Ngjitje në qoshet e ekranit
+Joaktive: një dritare ngjitet vetëm në një skaj të ekranit njëherësh dhe nuk tërhiqet kurrë në qoshe.
+Përdor pllakat e vetë KWin (eksperimentale)
+KWin i lëviz vetë fqinjët kur tërheq një skaj – njëkohësisht. Hapësira është e njëjtë në skajet e ekranit, dritaret nuk rrëshqasin. Rregullimi yt i pllakave (Meta+T) kthehet kur ndalon rregullimi. “Një nga një” dhe një dritare e vetme më e ngushtë mbeten si më parë.
+Ndjeshmëri e vetë në mënyrën 1
+Vendos sa duhet ta mbulojë një dritare tjetrën. Joaktive: si në mënyrën 2.
+Mbivendosje
+Sa nga dritarja tjetër duhet të mbulohet para ndërrimit.
+%1 tani pluskon.
+Vetëm këtë herë
+Gjithmonë për këtë aplikacion
+Animo ndërrimin
+Të dyja dritaret rrëshqasin te vendi i ri, njësoj në mënyrën 1 dhe 2. Kohëzgjatja është ajo e rregullimit automatik (0 ms: pa animacion).
+Bërë nga SeaQ. Nuk lidhet me KDE.
+%1 u zëvendësua nga KWin Manager. Rregullimet tuaja u morën.
+Lëvizje
+Animo dritaret
+Dritaret rrëshqasin dhe ndryshojnë madhësi butësisht kur ngjiten, këmbehen ose rregullohen.
+KWin Manager Glide nuk është i instaluar. Dritaret rrëshqasin ende në rregullimin automatik dhe në këmbim, por jo kur ngjiten.
+KWin Manager Glide është i instaluar, por i fikur.
+Aktivizo efektin
+Efekti i vetë KDE për maksimizim kërcen me dritaret me lartësi të plotë. KWin Manager Glide mund ta animojë maksimizimin në vend të tij.
+Lëre Glide të animojë maksimizimin
+Zgjedhësi i dritareve
+Pas ngjitjes, hapësira e lirë tregon dritaret e tjera. Klikoni njërën që të mbushë hapësirën, ose tërhiqeni në një qoshe që të mbushë vetëm një pjesë.
+Shfaq zgjedhësin e dritareve
+Pas ngjitjes me shiritin ose me një skaj të ekranit.
+Shfaq pas ngjitjes me tastierë
+Edhe kur një dritare ngjitet me shkurtore tastiere.
+Pezulluar ndërsa rregullimi automatik rendit dritaret: atje çdo dritare ka vendin e saj.
+Klikoni një dritare: mbush hapësirën e lirë. Tërhiqeni në pjesën e sipërme ose të poshtme (majtas ose djathtas në hapësirë të gjerë): mbush atë gjysmë, deri në një të tetën e ekranit. Nëse mbetet një dritare, ajo mbush vetë pjesën tjetër; nëse mbeten më shumë, zgjedhësi shfaqet sërish. Shigjetat zgjedhin, Enter vendos, Esc mbyll. X e mbyll dritaren si zakonisht.
+Mbaj për ta vënë sipër
+Mënyra 1: mbani një dritare një çast mbi një tjetër dhe ajo vendoset sipër në vend që të këmbehet.
+Lëshojeni më shpejt dhe dritaret këmbehen.
+Shfaq pas maksimizimit
+Zgjedhësi zë gjysmën. Dritarja e zgjedhur atje e dërgon të maksimizuarën në gjysmën tjetër.
+Djathtas
+Majtas
+Poshtë
+Plotësisht njëkohësisht
+KWin vetë i lëviz dritaret fqinje, në të njëjtën kornizë. Funksionon për dritaret e ngjitura kur mënjana e jashtme është gjysma e hapësirës; përndryshe fqinjët ndjekin si më parë.
+Rreth
+Të avancuara
+Çdo dritare merr vendin e saj automatikisht.
+Paraqitjet tuaja
+Dritarja 1 merr zonën 1 e kështu me radhë; dritaret shtesë ndajnë zonën e fundit. Kur ka më pak dritare se zona përdoret “Kryesore dhe grumbull”, që të mos mbeten vrima.
+Përpuno paraqitjet
+Dritarja kryesore
+Madhësia kryesore
+Për “Kryesore dhe grumbull”.
+Ana kryesore
+Rregulla paraqitjeje, dritare e vetme, eksperimentale
+Dritare e vetme
+Eksperimentale
+Pezulluar
+Aktiv
+E përbashkët për të gjitha veçoritë.
+Mes dritareve
+Deri në skajin e ekranit
+Dritaret
+Rikthe madhësinë kur tërhiqet larg
+Paraparje me ngjyrën e theksit
+Fikur: kornizë neutrale.
+Ngjit
+Lëvizni dhe rregulloni dritaret me tastierë.
+Përmbledhje
+Zgjidhni si rregullohen dritaret tuaja.
+Ju i vendosni dritaret. Ato ngjiten në vend.
+Dritaret rregullohen vetë.
+Rregullimi është i fikur. Ndizeni që të përdorni të dyja mënyrat.
+Shiriti i ngjitjes dhe skajet e ekranit janë të fikura. Ndizni njërin që të përdorni të dyja mënyrat.
+Ndrysho…
+Ndizni ose fikni një veçori në krye të faqes së saj.
+Tërhiqni një dritare lart dhe zgjidhni një vend.
+Shtyni një dritare në një skaj ose qoshe.
+Pas ngjitjes mbushni hapësirën e lirë me dritaret e tjera.
+Dritaret ngjiten me njëra-tjetrën dhe me ekranin.
+Dy dritare këmbejnë vendet.
+%1 është i fikur. Ndizeni që të ndryshoni këto rregullime.
+Pezulluar në mënyrën Ngjitje.
+Pezulluar në mënyrën Rregullim.
+Ndiz
+Kalo te Rregullimi
+Kalo te Ngjitja
+Shiriti i ngjitjes
+Skajet e ekranit
+Të dyja mënyrat
+Magneti i dritareve
+Ndërrimi i dritareve
+Rregullim
+%1 u rivendos
+Vlerat parazgjedhje u rikthyen
+Vlerat parazgjedhje
+Shtyni një dritare në një skaj ose qoshe për ta vendosur.
+Përshtat rreth dritareve
+Mbaj për ta zgjeruar
+Trego ku do të bjerë dritarja
+Pezullo skajet e ekranit të KDE
+Shmang reagimet e dyfishta. Rregullimet e KDE mbeten të pandryshuara.
+Largësia, vonesa, madhësia e qosheve
+Largësia nga skaji
+Vonesa në skaj
+Sa gjatë të shtyni para se të reagojë.
+Rivendos %1
+Kërko
+S’ka përfundime
+Provo në ekran
+Pamja
+Stili
+Përdor ngjyrën e theksit të sistemit
+Fikni fillimisht ngjyrën e sistemit.
+Madhësia
+Shfaq emrat
+Emrat e paraqitjeve dhe zonave në shirit.
+%1 në shirit
+Sjellja
+Fillimisht një dorezë e vogël
+Shiriti hapet kur afroheni.
+Largësia e dorezës
+Ku shfaqet doreza.
+Forma, hapja, mbyllja, animacioni
+Forma
+Gjerësia e paraqitjeve
+Të gjitha
+Patejdukshmëria
+Hapja
+Largësia nga lart
+Ku hapet shiriti.
+Gjerësia aktive
+Pjesa e skajit të sipërm që reagon.
+Vonesa
+Mbyllja
+Largësia e mbylljes
+Sa larg mund të largohet dritarja.
+Vonesa e mbylljes
+E butë
+Zbehje
+Largësia e rrëshqitjes
+Kohëzgjatja e hapjes
+Kohëzgjatja e mbylljes
+Tërhiq për të këmbyer
+Lësho një dritare mbi një tjetër
+Thekso dritaren tjetër
+E përbashkët për të gjitha veçoritë.
+Mbivendosja në mënyrën Ngjitje
+Mbivendosje vetjake
+Fikur: si në mënyrën Rregullim.
+Mbivendosja e nevojshme
+Sa duhet të mbulohet para se dritaret të këmbehen.
+Përpuno shkurtoret
+Zhbëj
+Ngjitu te
+Dritaret e tjera
+Mbaj hapësirën mes dritareve
+Përdor hapësirën nga Të përgjithshme: %1 px.
+Qoshet
+Forca
+Sa afër duhet të jetë një skaj për t’u ngjitur.
+Qëndresa ndaj mbivendosjes
+Ndal një dritare para se të mbulojë një tjetër.
+Ndryshim i lidhur i madhësisë
+Funksionon edhe kur magneti i dritareve është i fikur.
+Mbaj skajet të radhitura
+Shkunde për ta liruar
+Shkundni miun për të ndryshuar madhësinë e vetëm një dritareje.
+Zbeh dritaret e tjera
+Pezullo ngjitjen e dritareve të KDE
+Ana
+Kurba
+Aplikacione të përjashtuara
+Pa animacion
+Klasat e dritareve që KWin Manager Glide nuk i prek, të ndara me presje.

@@ -122,16 +122,11 @@ Virschauen
 Virschauen an der Akzentfaarf weisen
 KDE huet seng eege Bildschierm-Kanten-Aktiounen an säin eegent Arasten. Wann déiselwecht Funktioun hei un ass, schalt déi vu KDE aus: Systemastellungen → Fënsterverwaltung → Bildschierm-Kanten, an Fënsterverhalen → Réckelen.
 Dréck eng Fënster géint eng Kant oder en Eck vum Bildschierm, an si fëllt deen Deel aus. Geet mat oder ouni Snap-Leescht.
-Vollbild
-Iewescht Hällef
 Aus
 Kanten an Ecken
 Bildschierm-Kanten benotzen
-Onofhängeg vun der Snap-Leescht. All Kant léisst sech eleng schalten.
+Onofhängeg vun der Snap-Leescht.
 Iewescht Kant
-Lénks a riets Kant: halwe Bildschierm
-Ënnescht Kant: ënnescht Hällef
-Ecken: e Véierel vum Bildschierm
 Intelligent Fëllen
 U Fënsteren upassen, déi schonn agerast sinn
 Läit ënnen schonn eng Fënster, gëtt déi iewescht Kant déi iewescht Hällef amplaz ze maximéieren. Och Hälften a Véierele loossen agerast Fënstere fräi.
@@ -279,8 +274,6 @@ Spiral no bannen
 Minimiséieren
 Live-Virschau
 Ausgeschalt
-Ieweschte Rand: ganze Bildschierm
-Ieweschte Rand: iewescht Hallschent
 Ieweschte Rand: maximéieren
 Zitt eng Fënster géint e Rand …
 Lénke Rand: lénks Hallschent
@@ -307,28 +300,18 @@ Snap-Leescht a Kante sinn aus – nëmme Modus 2 leeft, an d’Modus-Tast mécht
 Modus wiesselen
 Keng Tast
 Tast änneren
-KSnapUnity – Astellungseditor
+KWin Manager – Astellungseditor
 Aktive Modus
 Snap-Leescht a Bildschierm-Kanten
 Klick oder dréck %1, fir de Modus ze wiesselen.
 Nëmmen ee Modus ass an.
 Zwou Fënstere tauschen d’Plazen: eng op déi aner zéien oder mat enger Tast.
-KDE säin eegent Maximéieren a Kachelen un de Kanten – mat sengem Ëmress – mécht Paus, soulaang KSnapUnity leeft, fir datt nëmmen eng Virschau erschéngt. Deng KDE-Astellunge bleiwen onverännert: schalt dat aus, desaktivéier oder läsch KSnapUnity an d’KDE-Verhalen ass zeréck.
-Sou zitt nëmmen ee Magnéit un enger Fënster. Deng KDE-Astellunge bleiwen onverännert: schalt dat aus, desaktivéier oder läsch KSnapUnity an d’KDE-Arasten ass zeréck.
-Snap Smarter. Work Better.
-K fir KWin · Snap fir méi schlau Arasten · Unity fir alles an engem System
-Unified
-All Fënsterfunktiounen an engem System.
-Natural
-Intuitiivt, natierlecht Fënsterverhalen.
-Intelligent
-Schlau Uerdnen an Erkennen.
-Snap-Layouten an automatesch Kachelen.
-Your Workflow
-Passt sech denger Aarbechtsweis un.
+KDE säin eegent Maximéieren a Kachelen un de Kanten – mat sengem Ëmress – mécht Paus, soulaang KWin Manager leeft, fir datt nëmmen eng Virschau erschéngt. Deng KDE-Astellunge bleiwen onverännert: schalt dat aus, desaktivéier oder läsch KWin Manager an d’KDE-Verhalen ass zeréck.
+Sou zitt nëmmen ee Magnéit un enger Fënster. Deng KDE-Astellunge bleiwen onverännert: schalt dat aus, desaktivéier oder läsch KWin Manager an d’KDE-Arasten ass zeréck.
+Méi clever upaken. Besser schaffen.
 Arasten an automatesch Kachelen lafen als zwee Modi – eng Tastekombinatioun wiesselt tëscht hinnen.
-KSnapUnity ënnerstëtzen
-Wann der KSnapUnity gefält, kanns de d’Entwécklung ënnerstëtzen – merci!
+KWin Manager ënnerstëtzen
+Wann der KWin Manager gefält, kanns de d’Entwécklung ënnerstëtzen – merci!
 Eege Layouten
 All Layout, deen s de op der Säit Layouten bauls, kann och Fënsteren uerdnen – en erschéngt uewen. Fënster 1 kritt Zon 1 a sou weider; weider Fënsteren deelen déi lescht Zon. Mat manner Fënstere wéi Zonen gëtt „Haapt a Stapel“ benotzt, fir datt keng Lächer entstinn.
 Layout-Baukaste opmaachen
@@ -363,9 +346,9 @@ Keng aner Fënster op
 Zitt eng Fënster op eng aner, fir se ze tauschen. Op der Snap-Leescht oder engem Rand lassgelooss, schwieft se fräi; „Fënster schwiewe loossen“ hëlt se zeréck. D’Ofstänn kommen vun der Säit Allgemeng.
 Zwou Fënstere tauschen d’Plazen – eng op déi aner zéien oder d’Taste benotzen.
 Haaptschalter fir d’Zéien an d’Tasten.
-Zitt eng Fënster iwwer d’Mëtt vun enger anerer – d’Virschau weist zwee Feiler – a looss lass. Beim automatesche Kachelen geet iergendwou iwwer der anerer Fënster.
+Looss eng Fënster iwwer enger anerer lass – déi zwee tauschen d’Plazen.
 Haaptfënsteren: %1
-KSnapUnity: %1
+KWin Manager: %1
 Automatesch Kachelen un
 Automatesch Kachelen aus
 Astellungseditor opmaachen
@@ -379,3 +362,177 @@ Modus wiessele mat:
 D’Tast ännerst de am Astellungseditor. Béid Modi brauchen dat automatescht Kachelen an d’Snap-Leescht oder d’Bildschierm-Kanten.
 Quick-Astellungen
 Faarwe vun der Snap-Leescht:
+Virschau beim Tauschen
+Beim Zéien liicht d’Plaz vun der anerer Fënster op.
+An de Bildschiermecken aklappen
+Aus: eng Fënster hält ëmmer nëmmen un enger Bildschiermkant a gëtt ni an en Eck gezunn.
+KWin seng eege Kachelen benotzen (experimentell)
+KWin zitt d’Noperen selwer mat, wann s du eng Kant zéis – gläichzäiteg. Den Ofstand ass um Bildschiermrand gläich grouss, Fënstere rutschen net. Deng eegen Kachel-Opdeelung (Meta+T) kënnt zréck, soubal d’Kachelen ophält. „Eng nom aneren“ an eng méi schmuel eenzel Fënster bleiwen um ale Wee.
+Eegen Empfindlechkeet am Modus 1
+Leeë fest, wéi wäit eng Fënster déi aner muss iwwerdecken. Aus: wéi am Modus 2.
+Iwwerdeckung
+Sou vill vun der anerer Fënster muss iwwerdeckt sinn, ier getosch gëtt.
+%1 schwieft elo.
+Nëmmen dës Kéier
+Ëmmer fir dës App
+Fënstertausch animéieren
+Béid Fënstere rutschen op hir nei Plaz, am Modus 1 an am Modus 2 gläich. D’Dauer ass déi vum automateschen Uerdnen (0 ms: keng Animatioun).
+Gemaach vum SeaQ. Net mat KDE verbonnen.
+%1 gouf duerch KWin Manager ersat. Är Astellungen goufen iwwerholl.
+Beweegung
+Fënsteren animéieren
+Fënstere rutschen a verännere mëll hir Gréisst, wa se aschnappen, tauschen oder arrangéiert ginn.
+KWin Manager Glide ass net installéiert. Fënstere rutschen nach ëmmer beim automateschen Arrangéieren an Tauschen, awer net beim Aschnappen.
+KWin Manager Glide ass installéiert, mee ausgeschalt.
+Effekt aschalten
+Dem KDE säin eegene Maximéieren-Effekt spréngt bei Fënstere mat voller Héicht. KWin Manager Glide kann d'Maximéieren amplaz animéieren.
+Glide d'Maximéieren animéiere loossen
+Fënsterauswiel
+Nom Aschnappen weist de fräie Plaz Är aner Fënsteren. Klickt eng un fir d'Plaz ze fëllen, oder zitt se an en Eck fir nëmmen en Deel ze fëllen.
+Fënsterauswiel weisen
+Nom Aschnappe mat der Leescht oder engem Bildschierm-Rand.
+Och nom Aschnappe mat der Tastatur weisen
+Och wann eng Fënster mat engem Tastekierzel aschnappt.
+Pauséiert, wärend d'automatescht Arrangéieren d'Fënstere sortéiert: do huet all Fënster hir Plaz.
+Klickt eng Fënster un: si fëllt déi fräi Plaz. Zitt se an den ieweschten oder ënneschten Deel (bei enger breeder Plaz no lénks oder riets): si fëllt déi Hallschent, bis zu engem Aachtel vum Bildschierm. Bleift eng Fënster iwwreg, fëllt se de Rescht eleng; bei méi kënnt d'Auswiel nees. Pfeiltaste wielen, Enter setzt, Esc mécht zou. Den X mécht eng Fënster normal zou.
+Halen fir driwwer ze leeën
+Modus 1: haalt eng Fënster e Moment iwwer enger anerer, da gëtt se driwwer geluecht amplaz ze tauschen.
+Méi séier lassloossen an d'Fënstere tauschen.
+Nom Maximéiere weisen
+D'Auswiel hëlt eng Hallschent. Eng Fënster, déi do gewielt gëtt, schéckt déi maximéiert an déi aner Hallschent.
+Riets
+Lénks
+Ënnen
+Komplett synchron
+KWin beweegt d'Nopeschfënstere selwer, am selwechte Bild. Geet bei agesnappte Fënsteren, wann de baussenzege Rand d'Hallschent vum Ofstand ass; soss suivéieren d'Noperen wéi virdrun.
+Iwwer
+Erweidert
+All Fënster kritt automatesch hir Plaz.
+Är Layouten
+Fënster 1 kritt Zon 1 a sou weider; zousätzlech Fënstere deelen déi lescht Zon. Mat manner Fënstere wéi Zonen gëtt „Haapt a Stapel“ benotzt, fir datt keng Lächer bleiwen.
+Layouten änneren
+Haaptfënster
+Haaptgréisst
+Fir „Haapt a Stapel“.
+Haaptsäit
+Layout-Reegelen, eenzel Fënster, experimentell
+Eenzel Fënster
+Experimentell
+Pauséiert
+Un
+Gëllt fir all Funktiounen.
+Tëscht Fënsteren
+Bis zum Bildschierm-Rand
+Fënsteren
+Gréisst beim Ewechzéien zrécksetzen
+Virschauen an der Akzentfaarf
+Aus: neutrale Rumm.
+Aschnappen
+Fënstere mat der Tastatur réckelen an arrangéieren.
+Iwwersiicht
+Wielt, wéi Är Fënsteren arrangéiert ginn.
+Dir setzt d'Fënsteren. Si schnappen op hir Plaz.
+Fënsteren arrangéiere sech selwer.
+Arrangéieren ass aus. Schalt et un, fir béid Modi ze benotzen.
+Snap-Leescht a Bildschierm-Rand sinn aus. Schalt eent dovun un, fir béid Modi ze benotzen.
+Änneren…
+Eng Funktioun schalt Dir uewen op hirer Säit un oder aus.
+Zitt eng Fënster no uewen a wielt eng Plaz.
+Dréckt eng Fënster géint e Rand oder en Eck.
+Nom Aschnappen déi fräi Plaz mat Ären anere Fënstere fëllen.
+Fënsteren hale beieneen an um Bildschierm.
+Zwou Fënstere tauschen d'Plaz.
+%1 ass aus. Schalt et un, fir dës Astellungen z'änneren.
+Am Modus Aschnappe pauséiert.
+Am Modus Arrangéiere pauséiert.
+Aschalten
+Op Arrangéiere wiesselen
+Op Aschnappe wiesselen
+Snap-Leescht
+Bildschierm-Kanten
+Béid Modi
+Fënster-Magnéit
+Fënsteren tauschen
+Ariichtung
+%1 zréckgesat
+Standardwäerter zréckgesat
+Standardwäerter
+Dréckt eng Fënster géint e Rand oder en Eck, fir se ze setzen.
+Ronderëm Fënsteren upassen
+Halen fir ze vergréisseren
+Weisen, wou d'Fënster landt
+KDE-Bildschierm-Rand pauséieren
+Verhënnert duebel Reaktiounen. Är KDE-Astellunge bleiwen onverännert.
+Ofstand, Verzögerung, Eckgréisst
+Randofstand
+Randverzögerung
+Wéi laang Dir drécke musst, bis et reagéiert.
+%1 zrécksetzen
+Sichen
+Keng Resultater
+Um Bildschierm testen
+Ausgesinn
+Stil
+Akzentfaarf vum System benotzen
+Schalt fir d'éischt d'Systemfaarf aus.
+Gréisst
+Nimm weisen
+Layout- an Zonennimm an der Leescht.
+%1 an der Leescht
+Verhalen
+Fir d'éischt e klenge Grëff
+D'Leescht mécht op, wann Dir méi no kommt.
+Grëffofstand
+Wou de Grëff erschéngt.
+Form, Opmaachen, Zoumaachen, Animatioun
+Form
+Layoutbreet
+All
+Deckkraaft
+Opmaachen
+Ofstand vun uewen
+Wou d'Leescht opgeet.
+Aktiv Breet
+Deel vum ieweschte Rand, dee reagéiert.
+Verzögerung
+Zoumaachen
+Ofstand fir zouzemaachen
+Wéi wäit d'Fënster sech ewechbeweege kann.
+Verzögerung beim Zoumaachen
+Mëll
+Iwwerblenden
+Rutschwee
+Dauer beim Opmaachen
+Dauer beim Zoumaachen
+Zéie fir ze tauschen
+Eng Fënster op eng aner falen loossen
+Déi aner Fënster ervirhiewen
+Gëllt fir all Funktiounen.
+Iwwerdeckung am Modus Aschnappen
+Eegen Iwwerdeckung
+Aus: wéi am Modus Arrangéieren.
+Néideg Iwwerdeckung
+Wéi vill bedeckt muss sinn, ier d'Fënstere tauschen.
+Tastekierzelen änneren
+Réckgängeg
+Halen un
+Anere Fënsteren
+Fënsterofstand halen
+Benotzt den Ofstand aus Allgemeng: %1 px.
+Ecken
+Stäerkt
+Wéi no e Rand muss sinn, fir ze halen.
+Widderstand géint Iwwerdecken
+Hält eng Fënster un, ier se eng aner bedeckt.
+Gemeinsam Gréissténnerung
+Geet och, wann de Fënstermagnéit aus ass.
+Kanten an enger Linn halen
+Rëselen fir ze léisen
+Rëselt d'Maus, fir nëmmen eng Fënster an der Gréisst z'änneren.
+Aner Fënsteren ausblenden
+KDE-Fënsteraschnappe pauséieren
+Säit
+Kurv
+Ausgeholl Programmer
+Net animéiert
+Fënsterklassen, déi KWin Manager Glide a Rou léisst, mat Kommaen getrennt.

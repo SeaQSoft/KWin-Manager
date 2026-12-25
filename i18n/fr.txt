@@ -122,16 +122,11 @@ Aperçus
 Afficher les aperçus dans la couleur d’accentuation
 KDE possède ses propres actions de bord d’écran et son propre ancrage des fenêtres. Si la même fonction est active ici, désactivez celle de KDE : Configuration du système → Gestion des fenêtres → Bords de l’écran, et Comportement des fenêtres → Déplacement.
 Poussez une fenêtre contre un bord ou un coin de l’écran et elle remplit cette partie. Fonctionne avec ou sans la barre d’ancrage.
-Plein écran
-Moitié haute
 Désactivé
 Bords et coins
 Utiliser les bords de l’écran
-Indépendant de la barre d’ancrage. Chaque bord s’active séparément.
+Indépendant de la barre d’ancrage.
 Bord supérieur
-Bords gauche et droit : moitié de l’écran
-Bord inférieur : moitié basse
-Coins : quart de l’écran
 Remplissage intelligent
 S’adapter aux fenêtres déjà ancrées
 Si une fenêtre occupe le bas, le bord supérieur donne la moitié haute au lieu d’agrandir. Les moitiés et les quarts laissent aussi les fenêtres ancrées visibles.
@@ -279,8 +274,6 @@ Spirale intérieure
 Réduire
 Aperçu en direct
 Désactivé
-Bord haut : plein écran
-Bord haut : moitié haute
 Bord haut : maximiser
 Faites glisser une fenêtre contre un bord…
 Bord gauche : moitié gauche
@@ -307,28 +300,18 @@ La barre et les bords sont désactivés – seul le mode 2 fonctionne et le racc
 Changer de mode
 Aucune touche
 Changer la touche
-KSnapUnity – Éditeur de réglages
+KWin Manager – Éditeur de réglages
 Mode actif
 Barre d’ancrage et bords de l’écran
 Cliquez ou appuyez sur %1 pour changer de mode.
 Un seul mode est activé.
 Deux fenêtres échangent leurs places : déposez l’une sur l’autre, ou par touche.
-La maximisation et la mosaïque propres à KDE sur les bords – avec leur contour – sont en pause tant que KSnapUnity fonctionne, pour qu’un seul aperçu apparaisse. Vos réglages KDE ne changent pas : désactivez ceci, désactivez ou supprimez KSnapUnity et le comportement de KDE revient.
-Ainsi un seul aimant tire sur une fenêtre. Vos réglages KDE ne changent pas : désactivez ceci, désactivez ou supprimez KSnapUnity et l’ancrage de KDE revient.
-Snap Smarter. Work Better.
-K pour KWin · Snap pour un ancrage plus malin · Unity pour tout dans un seul système
-Unified
-Toutes les fonctions de fenêtres dans un seul système.
-Natural
-Un comportement des fenêtres intuitif et naturel.
-Intelligent
-Disposition et détection intelligentes.
-Dispositions d’ancrage et disposition automatique.
-Your Workflow
-S’adapte à votre façon de travailler.
+La maximisation et la mosaïque propres à KDE sur les bords – avec leur contour – sont en pause tant que KWin Manager fonctionne, pour qu’un seul aperçu apparaisse. Vos réglages KDE ne changent pas : désactivez ceci, désactivez ou supprimez KWin Manager et le comportement de KDE revient.
+Ainsi un seul aimant tire sur une fenêtre. Vos réglages KDE ne changent pas : désactivez ceci, désactivez ou supprimez KWin Manager et l’ancrage de KDE revient.
+Accrochez mieux. Travaillez mieux.
 L’ancrage et la disposition automatique fonctionnent comme deux modes – un raccourci passe de l’un à l’autre.
-Soutenir KSnapUnity
-Si vous aimez KSnapUnity, vous pouvez soutenir son développement – merci !
+Soutenir KWin Manager
+Si vous aimez KWin Manager, vous pouvez soutenir son développement – merci !
 Dispositions personnelles
 Chaque disposition créée sur la page Dispositions peut aussi ranger les fenêtres – elle apparaît ci-dessus. La fenêtre 1 prend la zone 1, et ainsi de suite ; les fenêtres en plus partagent la dernière zone. Avec moins de fenêtres que de zones, « Principale et pile » est utilisé, pour éviter les trous.
 Ouvrir le créateur de dispositions
@@ -363,9 +346,9 @@ Aucune autre fenêtre ouverte
 Glissez une fenêtre sur une autre pour les échanger. Déposée sur la barre ou un bord de l’écran, elle flotte librement ; « Laisser flotter la fenêtre » la ramène. Les espacements viennent de la page Général.
 Deux fenêtres échangent leurs places – déposez l’une sur l’autre ou utilisez les touches.
 Interrupteur principal pour le glisser et les touches.
-Glissez une fenêtre au-dessus du centre d’une autre – l’aperçu montre deux flèches – et lâchez. Avec la disposition automatique, n’importe où sur l’autre fenêtre suffit.
+Relâchez une fenêtre au-dessus d’une autre : les deux échangent leurs places.
 Fenêtres principales : %1
-KSnapUnity: %1
+KWin Manager : %1
 Disposition automatique activée
 Disposition automatique désactivée
 Ouvrir l’éditeur de réglages
@@ -379,3 +362,177 @@ Changer de mode avec :
 La touche se change dans l’éditeur de réglages. Les deux modes demandent la disposition automatique et la barre ou les bords de l’écran.
 Réglages rapides
 Couleurs de la barre :
+Aperçu de l’échange
+Pendant le glissement, la place de l’autre fenêtre s’allume.
+Aimanter dans les coins de l’écran
+Désactivé : une fenêtre ne colle qu’à un seul bord d’écran à la fois et n’est jamais attirée dans un coin.
+Utiliser les tuiles de KWin (expérimental)
+KWin déplace lui-même les voisines quand vous tirez un bord – en même temps. L’écart est le même aux bords de l’écran, les fenêtres ne glissent pas. Votre propre disposition en tuiles (Meta+T) revient quand la disposition automatique s’arrête. « Une à la fois » et une fenêtre seule plus étroite gardent l’ancienne méthode.
+Sensibilité propre en mode 1
+Définissez à quel point une fenêtre doit couvrir l’autre. Désactivé : comme en mode 2.
+Recouvrement
+Part de l’autre fenêtre qui doit être couverte avant l’échange.
+%1 flotte maintenant.
+Seulement cette fois
+Toujours pour cette application
+Animer l’échange
+Les deux fenêtres glissent vers leur nouvelle place, de la même façon en mode 1 et en mode 2. La durée est celle de la disposition automatique (0 ms : pas d’animation).
+Créé par SeaQ. Sans lien avec KDE.
+%1 a été remplacé par KWin Manager. Vos réglages ont été repris.
+Mouvement
+Animer les fenêtres
+Les fenêtres glissent et changent de taille en douceur lorsqu’elles s’accrochent, s’échangent ou se rangent.
+KWin Manager Glide n’est pas installé. Les fenêtres glissent toujours en pavage automatique et lors des échanges, mais pas lors de l’accrochage.
+KWin Manager Glide est installé mais désactivé.
+Activer l’effet
+L’effet d’agrandissement de KDE saute avec les fenêtres pleine hauteur. KWin Manager Glide peut animer l’agrandissement à la place.
+Laisser Glide animer l’agrandissement
+Sélecteur de fenêtres
+Après un accrochage, l’espace libre affiche vos autres fenêtres. Cliquez-en une pour remplir l’espace, ou faites-la glisser dans un coin pour n’en remplir qu’une partie.
+Afficher le sélecteur de fenêtres
+Après un accrochage avec la barre ou un bord d’écran.
+Afficher après un accrochage au clavier
+Aussi lorsqu’une fenêtre est accrochée avec un raccourci clavier.
+En pause pendant le pavage automatique : chaque fenêtre y a sa place.
+Cliquez une fenêtre : elle remplit l’espace libre. Faites-la glisser vers la partie haute ou basse (gauche ou droite si l’espace est large) : elle remplit cette moitié, jusqu’à un huitième de l’écran. S’il ne reste qu’une fenêtre, elle remplit le reste d’elle-même ; s’il en reste plusieurs, le sélecteur réapparaît. Les flèches choisissent, Entrée place, Échap ferme. Le X ferme une fenêtre normalement.
+Maintenir pour superposer
+Mode 1 : gardez une fenêtre un instant au-dessus d’une autre et elle est posée par-dessus au lieu d’être échangée.
+Relâchez plus vite et les fenêtres s’échangent.
+Afficher après l’agrandissement
+Le sélecteur occupe une moitié. Une fenêtre choisie là envoie la fenêtre agrandie dans l’autre moitié.
+Droite
+Gauche
+Bas
+Entièrement synchrone
+KWin déplace lui-même les fenêtres voisines, dans la même image. Fonctionne pour les fenêtres accrochées quand la marge extérieure vaut la moitié de l’espacement ; sinon les voisines suivent comme avant.
+À propos
+Avancé
+Chaque fenêtre reçoit sa place automatiquement.
+Vos dispositions
+La fenêtre 1 reçoit la zone 1 et ainsi de suite ; les fenêtres en plus partagent la dernière zone. Avec moins de fenêtres que de zones, « Principale et pile » est utilisé pour éviter les trous.
+Modifier les dispositions
+Fenêtre principale
+Taille principale
+Pour « Principale et pile ».
+Côté principal
+Règles de disposition, fenêtre seule, expérimental
+Fenêtre seule
+Expérimental
+En pause
+Activé
+Commun à toutes les fonctions.
+Entre les fenêtres
+Jusqu’au bord de l’écran
+Fenêtres
+Restaurer la taille en éloignant la fenêtre
+Aperçus dans la couleur d’accentuation
+Désactivé : cadre neutre.
+Accrocher
+Déplacer et ranger les fenêtres au clavier.
+Vue d’ensemble
+Choisissez comment vos fenêtres sont rangées.
+Vous placez les fenêtres. Elles s’accrochent à leur place.
+Les fenêtres se rangent d’elles-mêmes.
+Le pavage est désactivé. Activez-le pour utiliser les deux modes.
+La barre d’accrochage et les bords d’écran sont désactivés. Activez-en un pour utiliser les deux modes.
+Modifier…
+Activez ou désactivez une fonction en haut de sa page.
+Faites glisser une fenêtre vers le haut et choisissez une place.
+Poussez une fenêtre contre un bord ou un coin.
+Après un accrochage, remplissez l’espace libre avec vos autres fenêtres.
+Les fenêtres collent entre elles et à l’écran.
+Deux fenêtres échangent leur place.
+%1 est désactivé. Activez-le pour modifier ces réglages.
+En pause en mode Accrochage.
+En pause en mode Pavage.
+Activer
+Passer au pavage
+Passer à l’accrochage
+Barre d’ancrage
+Bords de l’écran
+Les deux modes
+Aimant de fenêtres
+Échanger les fenêtres
+Configuration
+%1 réinitialisé
+Valeurs par défaut restaurées
+Valeurs par défaut
+Poussez une fenêtre contre un bord ou un coin pour la placer.
+S’ajuster autour des fenêtres
+Maintenir pour agrandir
+Montrer où la fenêtre arrive
+Suspendre les bords d’écran de KDE
+Évite les doubles réactions. Vos réglages KDE restent inchangés.
+Distance, délai, taille des coins
+Distance au bord
+Délai au bord
+Combien de temps pousser avant que cela réagisse.
+Réinitialiser %1
+Rechercher
+Aucun résultat
+Tester à l’écran
+Apparence
+Style
+Utiliser la couleur d’accentuation du système
+Désactivez d’abord la couleur du système.
+Taille
+Afficher les noms
+Noms des dispositions et des zones dans la barre.
+%1 dans la barre
+Comportement
+Petite poignée d’abord
+La barre s’ouvre quand vous vous approchez.
+Distance de la poignée
+Où la poignée apparaît.
+Forme, ouverture, fermeture, animation
+Forme
+Largeur des dispositions
+Toutes
+Opacité
+Ouverture
+Distance depuis le haut
+Où la barre s’ouvre.
+Largeur active
+Partie du bord supérieur qui réagit.
+Délai
+Fermeture
+Distance de fermeture
+Jusqu’où la fenêtre peut s’éloigner.
+Délai de fermeture
+Douce
+Fondu
+Distance de glissement
+Durée d’ouverture
+Durée de fermeture
+Glisser pour échanger
+Déposer une fenêtre sur une autre
+Mettre l’autre fenêtre en évidence
+Commun à toutes les fonctions.
+Chevauchement en mode Accrochage
+Chevauchement personnalisé
+Désactivé : comme en mode Pavage.
+Chevauchement requis
+Quelle part doit être couverte avant que les fenêtres s’échangent.
+Modifier les raccourcis
+Annuler
+Coller à
+Autres fenêtres
+Garder l’espacement
+Utilise l’espacement de Général : %1 px.
+Coins
+Force
+À quelle distance un bord doit être pour coller.
+Résistance au chevauchement
+Arrête une fenêtre avant qu’elle n’en couvre une autre.
+Redimensionnement lié
+Fonctionne même si l’aimant de fenêtres est désactivé.
+Garder les bords alignés
+Secouer pour détacher
+Secouez la souris pour ne redimensionner qu’une fenêtre.
+Estomper les autres fenêtres
+Suspendre l’accrochage des fenêtres de KDE
+Côté
+Courbe
+Applications exclues
+Sans animation
+Classes de fenêtres que KWin Manager Glide n'anime pas, séparées par des virgules.

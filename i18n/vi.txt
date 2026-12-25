@@ -122,16 +122,11 @@ Xem trước
 Hiện xem trước bằng màu nhấn
 KDE có các hành động cạnh màn hình riêng và cơ chế gắn cửa sổ riêng. Nếu tính năng tương tự đang bật ở đây, hãy tắt tính năng của KDE: Thiết lập hệ thống → Quản lý cửa sổ → Cạnh màn hình, và Hành vi cửa sổ → Di chuyển.
 Đẩy cửa sổ vào cạnh hoặc góc màn hình và nó sẽ lấp đầy phần đó. Hoạt động có hoặc không có thanh gắn.
-Toàn màn hình
-Nửa trên
 Tắt
 Cạnh và góc
 Dùng cạnh màn hình
-Độc lập với thanh gắn. Mỗi cạnh có thể bật riêng.
+Độc lập với thanh gắn.
 Cạnh trên
-Cạnh trái và phải: nửa màn hình
-Cạnh dưới: nửa dưới
-Góc: một phần tư màn hình
 Lấp đầy thông minh
 Thích ứng với cửa sổ đã được gắn
 Nếu bên dưới đã có cửa sổ, cạnh trên sẽ cho nửa trên thay vì phóng to. Các nửa và phần tư cũng chừa các cửa sổ đã gắn.
@@ -279,8 +274,6 @@ Xoắn vào trong
 Thu nhỏ
 Xem trước trực tiếp
 Đã tắt
-Cạnh trên: toàn màn hình
-Cạnh trên: nửa trên
 Cạnh trên: phóng to
 Kéo cửa sổ vào một cạnh…
 Cạnh trái: nửa trái
@@ -307,28 +300,18 @@ Thanh gắn và các cạnh đang tắt – chỉ chế độ 2 chạy và phím
 Chuyển chế độ
 Không có phím
 Đổi phím
-KSnapUnity – Trình sửa thiết lập
+KWin Manager – Trình sửa thiết lập
 Chế độ hiện tại
 Thanh gắn và cạnh màn hình
 Nhấp hoặc nhấn %1 để chuyển chế độ.
 Chỉ có một chế độ đang bật.
 Hai cửa sổ đổi chỗ: thả cái này lên cái kia, hoặc bằng phím.
-Tính năng phóng to và xếp ô riêng của KDE ở các cạnh – kèm đường viền – tạm dừng khi KSnapUnity chạy, để chỉ có một bản xem trước. Thiết lập KDE của bạn không đổi: tắt mục này, vô hiệu hoá hoặc gỡ KSnapUnity thì hành vi của KDE quay lại.
-Nhờ đó chỉ một nam châm kéo cửa sổ. Thiết lập KDE của bạn không đổi: tắt mục này, vô hiệu hoá hoặc gỡ KSnapUnity thì tính năng gắn của KDE quay lại.
-Snap Smarter. Work Better.
-K là KWin · Snap là gắn thông minh hơn · Unity là mọi thứ trong một hệ thống
-Unified
-Mọi tính năng cửa sổ trong một hệ thống.
-Natural
-Hành vi cửa sổ trực quan và tự nhiên.
-Intelligent
-Sắp xếp và nhận biết thông minh.
-Bố cục gắn và xếp ô tự động.
-Your Workflow
-Hợp với cách bạn làm việc.
+Tính năng phóng to và xếp ô riêng của KDE ở các cạnh – kèm đường viền – tạm dừng khi KWin Manager chạy, để chỉ có một bản xem trước. Thiết lập KDE của bạn không đổi: tắt mục này, vô hiệu hoá hoặc gỡ KWin Manager thì hành vi của KDE quay lại.
+Nhờ đó chỉ một nam châm kéo cửa sổ. Thiết lập KDE của bạn không đổi: tắt mục này, vô hiệu hoá hoặc gỡ KWin Manager thì tính năng gắn của KDE quay lại.
+Gắn thông minh hơn. Làm việc tốt hơn.
 Gắn và xếp ô tự động chạy thành hai chế độ – một phím tắt chuyển qua lại.
-Ủng hộ KSnapUnity
-Nếu bạn thích KSnapUnity, bạn có thể ủng hộ việc phát triển – cảm ơn!
+Ủng hộ KWin Manager
+Nếu bạn thích KWin Manager, bạn có thể ủng hộ việc phát triển – cảm ơn!
 Bố cục riêng
 Mỗi bố cục bạn tạo ở trang Bố cục cũng có thể sắp xếp cửa sổ – nó hiện ở trên. Cửa sổ 1 vào vùng 1, cứ thế tiếp tục; cửa sổ dư chia nhau vùng cuối. Khi cửa sổ ít hơn số vùng, „Chính và chồng“ được dùng để không có khoảng trống.
 Mở trình tạo bố cục
@@ -363,9 +346,9 @@ Không có cửa sổ nào khác đang mở
 Kéo một cửa sổ lên cửa sổ khác để đổi chỗ. Thả lên thanh gắn hoặc cạnh màn hình thì nó trôi tự do; „Cho cửa sổ trôi“ đưa nó trở lại. Khoảng cách lấy từ trang Chung.
 Hai cửa sổ đổi chỗ – thả cái này lên cái kia hoặc dùng phím.
 Công tắc chính cho kéo và phím.
-Kéo cửa sổ lên giữa cửa sổ khác – bản xem trước hiện hai mũi tên – rồi thả. Khi xếp ô tự động, chỗ nào trên cửa sổ kia cũng được.
+Thả một cửa sổ lên trên cửa sổ khác và hai cửa sổ sẽ đổi chỗ cho nhau.
 Cửa sổ chính: %1
-KSnapUnity: %1
+KWin Manager: %1
 Bật xếp ô tự động
 Tắt xếp ô tự động
 Mở trình sửa thiết lập
@@ -379,3 +362,177 @@ Chuyển chế độ bằng:
 Đổi phím trong trình sửa thiết lập. Cả hai chế độ cần xếp ô tự động và thanh gắn hoặc cạnh màn hình.
 Thiết lập nhanh
 Màu thanh gắn:
+Xem trước khi hoán đổi
+Khi kéo, vị trí của cửa sổ kia sẽ sáng lên.
+Bám vào góc màn hình
+Tắt: cửa sổ chỉ bám vào một cạnh màn hình mỗi lần và không bao giờ bị kéo vào góc.
+Dùng ô riêng của KWin (thử nghiệm)
+KWin tự di chuyển các cửa sổ bên cạnh khi bạn kéo một cạnh – cùng lúc. Khoảng cách ở các cạnh màn hình là như nhau, cửa sổ không trượt. Bố cục ô của riêng bạn (Meta+T) sẽ trở lại khi việc xếp ô dừng. “Từng cái một” và một cửa sổ đơn hẹp hơn vẫn theo cách cũ.
+Độ nhạy riêng ở chế độ 1
+Quyết định cửa sổ phải che cửa sổ kia bao nhiêu. Tắt: giống chế độ 2.
+Độ chồng lấp
+Phần cửa sổ kia cần bị che trước khi hoán đổi.
+%1 hiện đang nổi.
+Chỉ lần này
+Luôn áp dụng cho ứng dụng này
+Tạo hiệu ứng khi hoán đổi
+Cả hai cửa sổ trượt đến vị trí mới, giống nhau ở chế độ 1 và 2. Thời lượng bằng với xếp ô tự động (0 ms: không có hiệu ứng).
+Do SeaQ tạo. Không liên kết với KDE.
+%1 đã được thay bằng KWin Manager. Cài đặt của bạn đã được chuyển sang.
+Chuyển động
+Tạo hoạt ảnh cho cửa sổ
+Cửa sổ trượt và đổi kích thước mượt mà khi gắn, hoán đổi hoặc xếp.
+Chưa cài KWin Manager Glide. Cửa sổ vẫn trượt khi tự động xếp và hoán đổi, nhưng không trượt khi gắn.
+Đã cài KWin Manager Glide nhưng đang tắt.
+Bật hiệu ứng
+Hiệu ứng phóng to của KDE bị giật với cửa sổ cao hết màn hình. KWin Manager Glide có thể tạo hoạt ảnh phóng to thay thế.
+Để Glide tạo hoạt ảnh phóng to
+Bộ chọn cửa sổ
+Sau khi gắn, vùng trống hiển thị các cửa sổ khác của bạn. Nhấp vào một cửa sổ để lấp vùng trống, hoặc kéo nó vào một góc để chỉ lấp một phần.
+Hiện bộ chọn cửa sổ
+Sau khi gắn bằng thanh hoặc cạnh màn hình.
+Hiện sau khi gắn bằng bàn phím
+Cả khi cửa sổ được gắn bằng phím tắt.
+Tạm dừng trong khi tự động xếp sắp xếp cửa sổ: ở đó mỗi cửa sổ đều có chỗ.
+Nhấp vào một cửa sổ: nó lấp vùng trống. Kéo nó lên phần trên hoặc dưới (sang trái hoặc phải nếu vùng rộng): nó lấp nửa đó, nhỏ đến một phần tám màn hình. Nếu còn một cửa sổ, nó tự lấp phần còn lại; nếu còn nhiều, bộ chọn hiện lại. Phím mũi tên để chọn, Enter để đặt, Esc để đóng. Nút X đóng cửa sổ như bình thường.
+Giữ để đặt chồng lên
+Chế độ 1: giữ một cửa sổ trên cửa sổ khác một lúc, nó sẽ được đặt chồng lên thay vì hoán đổi.
+Thả nhanh hơn thì các cửa sổ hoán đổi.
+Hiện sau khi phóng to
+Bộ chọn chiếm một nửa. Cửa sổ được chọn ở đó sẽ đưa cửa sổ đã phóng to sang nửa kia.
+Phải
+Trái
+Dưới
+Đồng bộ hoàn toàn
+KWin tự di chuyển các cửa sổ kề bên trong cùng một khung hình. Áp dụng cho cửa sổ đã gắn khi lề ngoài bằng một nửa khoảng cách; nếu không, các cửa sổ kề bên đi theo như trước.
+Giới thiệu
+Nâng cao
+Mỗi cửa sổ tự động có chỗ của mình.
+Bố cục của bạn
+Cửa sổ 1 nhận vùng 1, cứ thế tiếp tục; cửa sổ dư dùng chung vùng cuối. Khi có ít cửa sổ hơn vùng, “Chính và chồng” được dùng để không còn khoảng trống.
+Sửa bố cục
+Cửa sổ chính
+Kích thước chính
+Cho “Chính và chồng”.
+Phía chính
+Quy tắc bố cục, một cửa sổ, thử nghiệm
+Một cửa sổ
+Thử nghiệm
+Tạm dừng
+Bật
+Dùng chung cho mọi tính năng.
+Giữa các cửa sổ
+Đến cạnh màn hình
+Cửa sổ
+Khôi phục kích thước khi kéo ra
+Xem trước bằng màu nhấn
+Tắt: khung trung tính.
+Gắn
+Di chuyển và xếp cửa sổ bằng bàn phím.
+Tổng quan
+Chọn cách cửa sổ được sắp xếp.
+Bạn đặt cửa sổ. Chúng gắn vào vị trí.
+Cửa sổ tự sắp xếp.
+Xếp lát đang tắt. Bật lên để dùng cả hai chế độ.
+Thanh gắn và cạnh màn hình đang tắt. Bật một cái để dùng cả hai chế độ.
+Đổi…
+Bật hoặc tắt một tính năng ở đầu trang của nó.
+Kéo cửa sổ lên trên và chọn chỗ.
+Đẩy cửa sổ vào cạnh hoặc góc.
+Sau khi gắn, lấp vùng trống bằng các cửa sổ khác.
+Cửa sổ dính vào nhau và vào màn hình.
+Hai cửa sổ đổi chỗ.
+%1 đang tắt. Bật lên để đổi các cài đặt này.
+Tạm dừng ở chế độ Gắn.
+Tạm dừng ở chế độ Xếp lát.
+Bật
+Chuyển sang Xếp lát
+Chuyển sang Gắn
+Thanh gắn
+Cạnh màn hình
+Cả hai chế độ
+Nam châm cửa sổ
+Hoán đổi cửa sổ
+Thiết lập
+Đã đặt lại %1
+Đã khôi phục mặc định
+Khôi phục mặc định
+Đẩy cửa sổ vào cạnh hoặc góc để đặt nó.
+Khớp quanh cửa sổ
+Giữ để mở rộng
+Hiện nơi cửa sổ sẽ đến
+Tạm dừng cạnh màn hình của KDE
+Tránh phản ứng kép. Cài đặt KDE của bạn không đổi.
+Khoảng cách, độ trễ, kích thước góc
+Khoảng cách tới cạnh
+Độ trễ ở cạnh
+Phải đẩy bao lâu trước khi phản ứng.
+Đặt lại %1
+Tìm kiếm
+Không có kết quả
+Thử trên màn hình
+Giao diện
+Kiểu
+Dùng màu nhấn của hệ thống
+Hãy tắt màu hệ thống trước.
+Kích thước
+Hiện tên
+Tên bố cục và vùng trên thanh.
+%1 trên thanh
+Hành vi
+Tay nắm nhỏ trước
+Thanh mở khi bạn đến gần.
+Khoảng cách tay nắm
+Nơi tay nắm xuất hiện.
+Hình dạng, mở, đóng, hoạt ảnh
+Hình dạng
+Độ rộng bố cục
+Tất cả
+Độ mờ đục
+Mở
+Khoảng cách từ trên
+Nơi thanh mở ra.
+Độ rộng hoạt động
+Phần cạnh trên có phản ứng.
+Độ trễ
+Đóng
+Khoảng cách để đóng
+Cửa sổ có thể đi xa bao nhiêu.
+Độ trễ khi đóng
+Mượt
+Mờ dần
+Khoảng trượt
+Thời gian mở
+Thời gian đóng
+Kéo để hoán đổi
+Thả cửa sổ lên cửa sổ khác
+Làm nổi cửa sổ kia
+Dùng chung cho mọi tính năng.
+Chồng lấn ở chế độ Gắn
+Chồng lấn riêng
+Tắt: như ở chế độ Xếp lát.
+Chồng lấn cần thiết
+Phải che bao nhiêu trước khi các cửa sổ hoán đổi.
+Sửa phím tắt
+Hoàn tác
+Dính vào
+Cửa sổ khác
+Giữ khoảng cách cửa sổ
+Dùng khoảng cách từ Chung: %1 px.
+Góc
+Độ mạnh
+Cạnh phải gần bao nhiêu để dính.
+Chống chồng lấn
+Dừng cửa sổ trước khi nó che cửa sổ khác.
+Đổi kích thước liên kết
+Vẫn hoạt động khi nam châm cửa sổ tắt.
+Giữ các cạnh thẳng hàng
+Lắc để thả
+Lắc chuột để chỉ đổi kích thước một cửa sổ.
+Làm mờ các cửa sổ khác
+Tạm dừng gắn cửa sổ của KDE
+Phía
+Đường cong
+Ứng dụng loại trừ
+Không có hiệu ứng
+Các lớp cửa sổ mà KWin Manager Glide bỏ qua, phân cách bằng dấu phẩy.

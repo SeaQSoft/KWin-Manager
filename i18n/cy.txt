@@ -122,16 +122,11 @@ Rhagolygon
 Dangos rhagolygon yn y lliw acen
 Mae gan KDE ei weithredoedd ymyl sgrin ei hun a’i snapio ffenestri ei hun. Os yw’r un nodwedd ymlaen yma, trowch un KDE i ffwrdd: Gosodiadau’r System → Rheoli Ffenestri → Ymylon y Sgrin, ac Ymddygiad Ffenestri → Symud.
 Gwthiwch ffenestr yn erbyn ymyl neu gornel y sgrin ac mae’n llenwi’r rhan honno. Yn gweithio gyda’r bar neu hebddo.
-Sgrin lawn
-Hanner uchaf
 I ffwrdd
 Ymylon a chorneli
 Defnyddio ymylon y sgrin
-Yn annibynnol ar y bar. Gellir troi pob ymyl ymlaen ar wahân.
+Yn annibynnol ar y bar.
 Ymyl uchaf
-Ymyl chwith a de: hanner y sgrin
-Ymyl isaf: hanner isaf
-Corneli: chwarter y sgrin
 Llenwi clyfar
 Addasu o gwmpas ffenestri sydd eisoes wedi’u snapio
 Os oes ffenestr ar y gwaelod eisoes, mae’r ymyl uchaf yn rhoi’r hanner uchaf yn lle mwyafu. Mae hanerau a chwarteri hefyd yn gadael ffenestri wedi’u snapio yn rhydd.
@@ -279,8 +274,6 @@ Troell i mewn
 Lleihau
 Rhagolwg byw
 Wedi’i ddiffodd
-Ymyl uchaf: sgrin lawn
-Ymyl uchaf: hanner uchaf
 Ymyl uchaf: mwyhau
 Llusgwch ffenestr at ymyl…
 Ymyl chwith: hanner chwith
@@ -307,28 +300,18 @@ Mae’r bar a’r ymylon wedi’u diffodd – dim ond modd 2 sy’n rhedeg ac ni
 Newid modd
 Dim allwedd
 Newid allwedd
-KSnapUnity – Golygydd gosodiadau
+KWin Manager – Golygydd gosodiadau
 Modd gweithredol
 Bar snapio ac ymylon y sgrin
 Cliciwch neu pwyswch %1 i newid modd.
 Dim ond un modd sydd ymlaen.
 Mae dwy ffenestr yn cyfnewid lle: gollwng un ar y llall, neu ag allwedd.
-Mae mwyhau a theilsio KDE ei hun ar yr ymylon – gyda’i amlinell – yn oedi tra mae KSnapUnity yn rhedeg, fel mai dim ond un rhagolwg sy’n ymddangos. Nid yw eich gosodiadau KDE yn newid: diffoddwch hyn, analluogwch neu dynnwch KSnapUnity ac mae ymddygiad KDE yn ôl.
-Felly dim ond un magnet sy’n tynnu ffenestr. Nid yw eich gosodiadau KDE yn newid: diffoddwch hyn, analluogwch neu dynnwch KSnapUnity ac mae snapio KDE yn ôl.
-Snap Smarter. Work Better.
-K am KWin · Snap am snapio callach · Unity am bopeth mewn un system
-Unified
-Holl nodweddion ffenestri mewn un system.
-Natural
-Ymddygiad ffenestri greddfol a naturiol.
-Intelligent
-Trefnu a chanfod clyfar.
-Cynlluniau snapio a theilsio awtomatig.
-Your Workflow
-Yn gweddu i’r ffordd rydych chi’n gweithio.
+Mae mwyhau a theilsio KDE ei hun ar yr ymylon – gyda’i amlinell – yn oedi tra mae KWin Manager yn rhedeg, fel mai dim ond un rhagolwg sy’n ymddangos. Nid yw eich gosodiadau KDE yn newid: diffoddwch hyn, analluogwch neu dynnwch KWin Manager ac mae ymddygiad KDE yn ôl.
+Felly dim ond un magnet sy’n tynnu ffenestr. Nid yw eich gosodiadau KDE yn newid: diffoddwch hyn, analluogwch neu dynnwch KWin Manager ac mae snapio KDE yn ôl.
+Glynwch yn glyfrach. Gweithiwch yn well.
 Mae snapio a theilsio awtomatig yn rhedeg fel dau fodd – un llwybr byr yn newid rhyngddynt.
-Cefnogi KSnapUnity
-Os ydych chi’n hoffi KSnapUnity, gallwch gefnogi ei ddatblygiad – diolch!
+Cefnogi KWin Manager
+Os ydych chi’n hoffi KWin Manager, gallwch gefnogi ei ddatblygiad – diolch!
 Cynlluniau eich hun
 Gall pob cynllun a adeiladwch ar y dudalen Cynlluniau drefnu ffenestri hefyd – mae’n ymddangos uchod. Mae ffenestr 1 yn cael parth 1 ac ati; mae rhagor o ffenestri yn rhannu’r parth olaf. Gyda llai o ffenestri na pharthau defnyddir „Prif a phentwr“, fel nad oes tyllau.
 Agor yr adeiladwr cynlluniau
@@ -363,9 +346,9 @@ Dim ffenestr arall ar agor
 Llusgwch ffenestr ar un arall i’w cyfnewid. Gollyngwch hi ar y bar neu ymyl y sgrin ac mae’n arnofio’n rhydd; mae „Gadael i’r ffenestr arnofio“ yn dod â hi’n ôl. Daw’r bylchau o’r dudalen Cyffredinol.
 Mae dwy ffenestr yn cyfnewid lle – gollwng un ar y llall neu defnyddio’r allweddi.
 Prif switsh ar gyfer llusgo a’r allweddi.
-Llusgwch ffenestr dros ganol un arall – mae’r rhagolwg yn dangos dwy saeth – a gollwng. Gyda theilsio awtomatig mae unrhyw le dros y ffenestr arall yn gwneud y tro.
+Gollyngwch ffenestr dros un arall ac mae'r ddwy'n cyfnewid lle.
 Prif ffenestri: %1
-KSnapUnity: %1
+KWin Manager: %1
 Teilsio awtomatig ymlaen
 Teilsio awtomatig i ffwrdd
 Agor y golygydd gosodiadau
@@ -379,3 +362,177 @@ Newid modd gyda:
 Newidiwch yr allwedd yn y golygydd gosodiadau. Mae angen teilsio awtomatig a’r bar neu ymylon y sgrin ar y ddau fodd.
 Gosodiadau cyflym
 Lliwiau’r bar:
+Rhagolwg cyfnewid
+Wrth lusgo, mae lle'r ffenestr arall yn goleuo.
+Snapio i gorneli'r sgrin
+I ffwrdd: mae ffenestr yn glynu wrth un ymyl sgrin ar y tro yn unig ac ni chaiff ei thynnu i gornel byth.
+Defnyddio teils KWin ei hun (arbrofol)
+Mae KWin yn symud y cymdogion ei hun pan fyddwch yn llusgo ymyl – ar yr un pryd. Mae'r bwlch yr un fath wrth ymylon y sgrin, nid yw ffenestri'n llithro. Daw eich cynllun teils eich hun (Meta+T) yn ôl pan fydd y teilsio'n stopio. Mae “Un ar y tro” ac un ffenestr gulach yn cadw'r hen ffordd.
+Sensitifrwydd ei hun ym modd 1
+Penderfynwch faint mae'n rhaid i ffenestr orchuddio'r llall. I ffwrdd: yr un fath â modd 2.
+Gorgyffwrdd
+Faint o'r ffenestr arall sy'n rhaid ei orchuddio cyn cyfnewid.
+Mae %1 yn arnofio nawr.
+Y tro hwn yn unig
+Bob amser i'r ap hwn
+Animeiddio cyfnewid
+Mae'r ddwy ffenestr yn llithro i'w lle newydd, yr un fath ym modd 1 a modd 2. Yr hyd yw un y teilsio awtomatig (0 ms: dim animeiddio).
+Gwnaed gan SeaQ. Dim cysylltiad â KDE.
+Cafodd %1 ei ddisodli gan KWin Manager. Cafodd eich gosodiadau eu cymryd drosodd.
+Symud
+Animeiddio ffenestri
+Mae ffenestri'n llithro ac yn newid maint yn llyfn pan fyddan nhw'n glynu, yn cyfnewid neu'n cael eu trefnu.
+Nid yw KWin Manager Glide wedi'i osod. Mae ffenestri'n dal i lithro wrth drefnu'n awtomatig a chyfnewid, ond nid wrth lynu.
+Mae KWin Manager Glide wedi'i osod ond wedi'i ddiffodd.
+Galluogi'r effaith
+Mae effaith mwyhau KDE ei hun yn neidio gyda ffenestri uchder llawn. Gall KWin Manager Glide animeiddio'r mwyhau yn ei le.
+Gadael i Glide animeiddio mwyhau
+Dewisydd ffenestri
+Ar ôl glynu, mae'r lle gwag yn dangos eich ffenestri eraill. Cliciwch un i lenwi'r lle, neu ei llusgo i gornel i lenwi rhan yn unig.
+Dangos y dewisydd ffenestri
+Ar ôl glynu gyda'r bar neu ymyl y sgrin.
+Dangos ar ôl glynu gyda'r bysellfwrdd
+Hefyd pan fydd ffenestr yn glynu gyda llwybr byr bysellfwrdd.
+Wedi oedi tra bo'r trefnu awtomatig yn trefnu'r ffenestri: yno mae lle i bob ffenestr.
+Cliciwch ffenestr: mae'n llenwi'r lle gwag. Llusgwch hi i'r rhan uchaf neu isaf (chwith neu dde mewn lle llydan): mae'n llenwi'r hanner hwnnw, i lawr i wythfed o'r sgrin. Os oes un ffenestr ar ôl, mae'n llenwi'r gweddill ei hun; os oes mwy, mae'r dewisydd yn ymddangos eto. Mae'r saethau'n dewis, Enter yn gosod, Esc yn cau. Mae'r X yn cau ffenestr yn y ffordd arferol.
+Daliwch i'w gosod ar ben
+Modd 1: daliwch ffenestr ennyd uwchben un arall ac fe'i gosodir ar ei phen yn lle cyfnewid.
+Gollyngwch yn gynt ac mae'r ffenestri'n cyfnewid.
+Dangos ar ôl mwyhau
+Mae'r dewisydd yn cymryd hanner. Mae ffenestr a ddewisir yno'n anfon yr un wedi'i mwyhau i'r hanner arall.
+De
+Chwith
+Gwaelod
+Cwbl gydamserol
+Mae KWin ei hun yn symud y ffenestri cyfagos, yn yr un ffrâm. Yn gweithio i ffenestri wedi glynu pan fo'r ymyl allanol yn hanner y bwlch; fel arall mae'r cymdogion yn dilyn fel o'r blaen.
+Ynghylch
+Uwch
+Mae pob ffenestr yn cael ei lle yn awtomatig.
+Eich cynlluniau
+Mae ffenestr 1 yn cael parth 1 ac yn y blaen; mae ffenestri ychwanegol yn rhannu'r parth olaf. Gyda llai o ffenestri na pharthau defnyddir “Prif a phentwr”, fel na fydd tyllau.
+Golygu cynlluniau
+Prif ffenestr
+Maint y brif
+Ar gyfer “Prif a phentwr”.
+Ochr y brif
+Rheolau cynllun, ffenestr unigol, arbrofol
+Ffenestr unigol
+Arbrofol
+Wedi oedi
+Ymlaen
+Yn gyffredin i bob nodwedd.
+Rhwng ffenestri
+At ymyl y sgrin
+Ffenestri
+Adfer y maint wrth ei llusgo i ffwrdd
+Rhagolygon yn y lliw acen
+I ffwrdd: ffrâm niwtral.
+Glynu
+Symud a threfnu ffenestri gyda'r bysellfwrdd.
+Trosolwg
+Dewiswch sut mae'ch ffenestri'n cael eu trefnu.
+Chi sy'n gosod y ffenestri. Maen nhw'n glynu yn eu lle.
+Mae'r ffenestri'n trefnu eu hunain.
+Mae trefnu i ffwrdd. Trowch ef ymlaen i ddefnyddio'r ddau fodd.
+Mae'r bar glynu ac ymylon y sgrin i ffwrdd. Trowch un ymlaen i ddefnyddio'r ddau fodd.
+Newid…
+Trowch nodwedd ymlaen neu i ffwrdd ar frig ei thudalen.
+Llusgwch ffenestr i fyny a dewis lle.
+Gwthiwch ffenestr yn erbyn ymyl neu gornel.
+Ar ôl glynu, llenwch y lle gwag â'ch ffenestri eraill.
+Mae ffenestri'n glynu wrth ei gilydd ac wrth y sgrin.
+Mae dwy ffenestr yn cyfnewid lle.
+Mae %1 i ffwrdd. Trowch ef ymlaen i newid y gosodiadau hyn.
+Wedi oedi yn y modd Glynu.
+Wedi oedi yn y modd Trefnu.
+Troi ymlaen
+Newid i Drefnu
+Newid i Lynu
+Bar snapio
+Ymylon y sgrin
+Y ddau fodd
+Magnet ffenestri
+Cyfnewid ffenestri
+Gosod
+Ailosodwyd %1
+Adferwyd y rhagosodiadau
+Rhagosodiadau
+Gwthiwch ffenestr yn erbyn ymyl neu gornel i'w gosod.
+Ffitio o gwmpas ffenestri
+Daliwch i ehangu
+Dangos lle bydd y ffenestr yn glanio
+Oedi ymylon sgrin KDE
+Yn osgoi ymatebion dwbl. Mae'ch gosodiadau KDE yn aros yr un fath.
+Pellter, oedi, maint corneli
+Pellter yr ymyl
+Oedi'r ymyl
+Pa mor hir i wthio cyn iddo ymateb.
+Ailosod %1
+Chwilio
+Dim canlyniadau
+Profi ar y sgrin
+Golwg
+Arddull
+Defnyddio lliw acen y system
+Diffoddwch liw'r system yn gyntaf.
+Maint
+Dangos enwau
+Enwau cynlluniau a pharthau yn y bar.
+%1 yn y bar
+Ymddygiad
+Dolen fach yn gyntaf
+Mae'r bar yn agor pan ddewch chi'n nes.
+Pellter y ddolen
+Lle mae'r ddolen yn ymddangos.
+Siâp, agor, cau, animeiddio
+Siâp
+Lled y cynlluniau
+Y cyfan
+Didreiddedd
+Agor
+Pellter o'r brig
+Lle mae'r bar yn agor.
+Lled gweithredol
+Y rhan o'r ymyl uchaf sy'n ymateb.
+Oedi
+Cau
+Pellter cau
+Pa mor bell y caiff y ffenestr symud i ffwrdd.
+Oedi cau
+Llyfn
+Pylu
+Pellter llithro
+Hyd agor
+Hyd cau
+Llusgo i gyfnewid
+Gollwng ffenestr ar un arall
+Amlygu'r ffenestr arall
+Yn gyffredin i bob nodwedd.
+Gorgyffwrdd yn y modd Glynu
+Gorgyffwrdd personol
+I ffwrdd: fel yn y modd Trefnu.
+Gorgyffwrdd angenrheidiol
+Faint sy'n rhaid ei orchuddio cyn i'r ffenestri gyfnewid.
+Golygu llwybrau byr
+Dadwneud
+Glynu wrth
+Ffenestri eraill
+Cadw'r bwlch rhwng ffenestri
+Yn defnyddio'r bwlch o Cyffredinol: %1 px.
+Corneli
+Cryfder
+Pa mor agos sy'n rhaid i ymyl fod i lynu.
+Gwrthiant gorgyffwrdd
+Yn atal ffenestr cyn iddi orchuddio un arall.
+Newid maint cysylltiedig
+Yn gweithio hyd yn oed pan fo magnet y ffenestri i ffwrdd.
+Cadw'r ymylon mewn llinell
+Ysgwyd i ryddhau
+Ysgydwch y llygoden i newid maint un ffenestr yn unig.
+Pylu ffenestri eraill
+Oedi glynu ffenestri KDE
+Ochr
+Cromlin
+Apiau a adawyd allan
+Heb animeiddio
+Dosbarthiadau ffenestr nad yw KWin Manager Glide yn eu symud, wedi'u gwahanu â choma.

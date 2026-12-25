@@ -122,16 +122,11 @@ Vistas previas
 Mostrar las vistas previas en el color de acento
 KDE tiene sus propias acciones de borde de pantalla y su propio acople de ventanas. Si la misma función está activa aquí, desactiva la de KDE: Preferencias del sistema → Gestión de ventanas → Bordes de la pantalla, y Comportamiento de las ventanas → Movimiento.
 Empuja una ventana contra un borde o una esquina de la pantalla y ocupará esa parte. Funciona con o sin la barra de acople.
-Pantalla completa
-Mitad superior
 Desactivado
 Bordes y esquinas
 Usar los bordes de la pantalla
-Independiente de la barra de acople. Cada borde se activa por separado.
+Independiente de la barra de acople.
 Borde superior
-Bordes izquierdo y derecho: media pantalla
-Borde inferior: mitad inferior
-Esquinas: un cuarto de la pantalla
 Relleno inteligente
 Ajustarse a las ventanas ya acopladas
 Si hay una ventana abajo, el borde superior da la mitad superior en lugar de maximizar. Las mitades y los cuartos también dejan libres las ventanas acopladas.
@@ -279,8 +274,6 @@ Espiral interior
 Minimizar
 Vista previa en vivo
 Desactivado
-Borde superior: pantalla completa
-Borde superior: mitad superior
 Borde superior: maximizar
 Arrastra una ventana contra un borde…
 Borde izquierdo: mitad izquierda
@@ -307,28 +300,18 @@ La barra y los bordes están desactivados – solo funciona el modo 2 y el atajo
 Cambiar de modo
 Sin tecla
 Cambiar tecla
-KSnapUnity – Editor de ajustes
+KWin Manager – Editor de ajustes
 Modo activo
 Barra de acople y bordes de la pantalla
 Haz clic o pulsa %1 para cambiar de modo.
 Solo hay un modo activado.
 Dos ventanas intercambian su lugar: suelta una sobre la otra, o con tecla.
-El maximizado y mosaico propios de KDE en los bordes – con su contorno – se pausan mientras funciona KSnapUnity, para que solo aparezca una vista previa. Tus ajustes de KDE no cambian: desactiva esto, desactiva o quita KSnapUnity y vuelve el comportamiento de KDE.
-Así solo un imán tira de una ventana. Tus ajustes de KDE no cambian: desactiva esto, desactiva o quita KSnapUnity y vuelve el acople de KDE.
-Snap Smarter. Work Better.
-K de KWin · Snap de acople más inteligente · Unity de todo en un sistema
-Unified
-Todas las funciones de ventanas en un sistema.
-Natural
-Comportamiento de ventanas intuitivo y natural.
-Intelligent
-Organización y detección inteligentes.
-Diseños de acople y mosaico automático.
-Your Workflow
-Se adapta a tu forma de trabajar.
+El maximizado y mosaico propios de KDE en los bordes – con su contorno – se pausan mientras funciona KWin Manager, para que solo aparezca una vista previa. Tus ajustes de KDE no cambian: desactiva esto, desactiva o quita KWin Manager y vuelve el comportamiento de KDE.
+Así solo un imán tira de una ventana. Tus ajustes de KDE no cambian: desactiva esto, desactiva o quita KWin Manager y vuelve el acople de KDE.
+Ajusta mejor. Trabaja mejor.
 El acople y el mosaico automático funcionan como dos modos – un atajo cambia entre ellos.
-Apoya KSnapUnity
-Si te gusta KSnapUnity, puedes apoyar su desarrollo – ¡gracias!
+Apoya KWin Manager
+Si te gusta KWin Manager, puedes apoyar su desarrollo – ¡gracias!
 Diseños propios
 Cada diseño que crees en la página Diseños también puede organizar ventanas – aparece arriba. La ventana 1 ocupa la zona 1 y así sucesivamente; las demás comparten la última zona. Con menos ventanas que zonas se usa «Principal y pila», para que no queden huecos.
 Abrir el creador de diseños
@@ -363,9 +346,9 @@ No hay otra ventana abierta
 Arrastra una ventana sobre otra para intercambiarlas. Si la sueltas en la barra o en un borde, flota libremente; «Dejar flotar la ventana» la devuelve. Los espacios vienen de la página General.
 Dos ventanas intercambian su lugar – suelta una sobre la otra o usa las teclas.
 Interruptor principal para arrastrar y las teclas.
-Arrastra una ventana sobre el centro de otra – la vista previa muestra dos flechas – y suelta. Con el mosaico automático basta cualquier punto sobre la otra ventana.
+Suelta una ventana sobre otra y las dos intercambian sus lugares.
 Ventanas principales: %1
-KSnapUnity: %1
+KWin Manager: %1
 Mosaico automático activado
 Mosaico automático desactivado
 Abrir el editor de ajustes
@@ -379,3 +362,177 @@ Cambiar de modo con:
 La tecla se cambia en el editor de ajustes. Ambos modos necesitan el mosaico automático y la barra o los bordes de la pantalla.
 Ajustes rápidos
 Colores de la barra:
+Vista previa del intercambio
+Al arrastrar, se ilumina el lugar de la otra ventana.
+Ajustar en las esquinas de la pantalla
+Desactivado: una ventana se pega solo a un borde de la pantalla a la vez y nunca se lleva a una esquina.
+Usar los mosaicos propios de KWin (experimental)
+KWin mueve las vecinas por sí mismo al arrastrar un borde, a la vez. El espacio es igual en los bordes de la pantalla y las ventanas no se deslizan. Tu propia distribución de mosaicos (Meta+T) vuelve cuando termina el mosaico. «Una a la vez» y una sola ventana más estrecha siguen como antes.
+Sensibilidad propia en el modo 1
+Decide cuánto debe cubrir una ventana a la otra. Desactivado: igual que en el modo 2.
+Superposición
+Cuánto de la otra ventana debe quedar cubierto antes de intercambiarlas.
+%1 ahora flota.
+Solo esta vez
+Siempre para esta aplicación
+Animar el intercambio
+Las dos ventanas se deslizan a su nuevo lugar, igual en el modo 1 y en el modo 2. La duración es la del mosaico automático (0 ms: sin animación).
+Hecho por SeaQ. Sin relación con KDE.
+%1 fue sustituido por KWin Manager. Se conservaron tus ajustes.
+Movimiento
+Animar ventanas
+Las ventanas se deslizan y cambian de tamaño suavemente al ajustarse, intercambiarse u ordenarse.
+KWin Manager Glide no está instalado. Las ventanas siguen deslizándose en el mosaico automático y al intercambiarse, pero no al ajustarse.
+KWin Manager Glide está instalado pero desactivado.
+Activar efecto
+El efecto de maximizar de KDE salta con ventanas de altura completa. KWin Manager Glide puede animar la maximización en su lugar.
+Dejar que Glide anime la maximización
+Selector de ventanas
+Tras ajustar una ventana, el espacio libre muestra tus otras ventanas. Haz clic en una para llenarlo o arrástrala a una esquina para llenar solo una parte.
+Mostrar el selector de ventanas
+Tras ajustar con la barra o un borde de la pantalla.
+Mostrar tras ajustar con el teclado
+También cuando una ventana se ajusta con un atajo de teclado.
+En pausa mientras el mosaico automático ordena las ventanas: allí cada ventana tiene su sitio.
+Haz clic en una ventana: llena el espacio libre. Arrástrala a la parte superior o inferior (izquierda o derecha si el espacio es ancho): llena esa mitad, hasta un octavo de la pantalla. Si queda una sola ventana, llena el resto sola; si quedan varias, el selector vuelve a aparecer. Las flechas eligen, Intro coloca, Esc cierra. La X cierra una ventana de forma normal.
+Mantener para superponer
+Modo 1: mantén una ventana un momento sobre otra y se coloca encima en lugar de intercambiarse.
+Suelta más rápido y las ventanas se intercambian.
+Mostrar tras maximizar
+El selector ocupa una mitad. Una ventana elegida allí manda la maximizada a la otra mitad.
+Derecha
+Izquierda
+Abajo
+Totalmente sincronizado
+KWin mueve él mismo las ventanas vecinas, en el mismo fotograma. Funciona con ventanas ajustadas cuando el margen exterior es la mitad del espacio; si no, las vecinas siguen como antes.
+Acerca de
+Avanzado
+Cada ventana recibe su sitio automáticamente.
+Tus diseños
+La ventana 1 recibe la zona 1 y así sucesivamente; las ventanas de más comparten la última zona. Con menos ventanas que zonas se usa «Principal y pila» para que no queden huecos.
+Editar diseños
+Ventana principal
+Tamaño principal
+Para «Principal y pila».
+Lado principal
+Reglas de diseño, ventana única, experimental
+Ventana única
+Experimental
+En pausa
+Activado
+Común a todas las funciones.
+Entre ventanas
+Al borde de la pantalla
+Ventanas
+Restaurar el tamaño al apartarla
+Vistas previas en color de acento
+Desactivado: marco neutro.
+Ajustar
+Mover y ordenar ventanas con el teclado.
+Resumen
+Elige cómo se ordenan tus ventanas.
+Tú colocas las ventanas. Se ajustan a su sitio.
+Las ventanas se ordenan solas.
+El mosaico está desactivado. Actívalo para usar ambos modos.
+La barra de ajuste y los bordes de pantalla están desactivados. Activa uno para usar ambos modos.
+Cambiar…
+Activa o desactiva una función en la parte superior de su página.
+Arrastra una ventana hacia arriba y elige un sitio.
+Empuja una ventana contra un borde o una esquina.
+Tras ajustar, llena el espacio libre con tus otras ventanas.
+Las ventanas se pegan entre sí y a la pantalla.
+Dos ventanas intercambian su sitio.
+%1 está desactivado. Actívalo para cambiar estos ajustes.
+En pausa en modo Ajuste.
+En pausa en modo Mosaico.
+Activar
+Cambiar a Mosaico
+Cambiar a Ajuste
+Barra de acople
+Bordes de la pantalla
+Ambos modos
+Imán de ventanas
+Intercambiar ventanas
+Configuración
+%1 restablecido
+Valores predeterminados restaurados
+Valores predeterminados
+Empuja una ventana contra un borde o una esquina para colocarla.
+Ajustar alrededor de ventanas
+Mantener para ampliar
+Mostrar dónde cae la ventana
+Pausar los bordes de pantalla de KDE
+Evita reacciones dobles. Tus ajustes de KDE no cambian.
+Distancia, retardo, tamaño de esquina
+Distancia al borde
+Retardo en el borde
+Cuánto tiempo empujar antes de que reaccione.
+Restablecer %1
+Buscar
+Sin resultados
+Probar en pantalla
+Aspecto
+Estilo
+Usar el color de acento del sistema
+Desactiva primero el color del sistema.
+Tamaño
+Mostrar nombres
+Nombres de diseños y zonas en la barra.
+%1 en la barra
+Comportamiento
+Primero un asa pequeña
+La barra se abre cuando te acercas.
+Distancia del asa
+Dónde aparece el asa.
+Forma, apertura, cierre, animación
+Forma
+Ancho de los diseños
+Todos
+Opacidad
+Apertura
+Distancia desde arriba
+Dónde se abre la barra.
+Ancho activo
+Parte del borde superior que reacciona.
+Retardo
+Cierre
+Distancia para cerrar
+Cuánto puede alejarse la ventana.
+Retardo de cierre
+Suave
+Fundido
+Distancia de deslizamiento
+Duración de apertura
+Duración de cierre
+Arrastrar para intercambiar
+Soltar una ventana sobre otra
+Resaltar la otra ventana
+Común a todas las funciones.
+Solapamiento en modo Ajuste
+Solapamiento propio
+Desactivado: igual que en modo Mosaico.
+Solapamiento necesario
+Cuánto debe quedar cubierto antes de que las ventanas se intercambien.
+Editar atajos
+Deshacer
+Pegar a
+Otras ventanas
+Mantener el espacio entre ventanas
+Usa el espacio de General: %1 px.
+Esquinas
+Fuerza
+Lo cerca que debe estar un borde para pegarse.
+Resistencia al solapamiento
+Detiene una ventana antes de que tape otra.
+Cambio de tamaño enlazado
+Funciona aunque el imán de ventanas esté desactivado.
+Mantener los bordes alineados
+Agitar para soltar
+Agita el ratón para cambiar el tamaño de una sola ventana.
+Atenuar las demás ventanas
+Pausar el ajuste de ventanas de KDE
+Lado
+Curva
+Aplicaciones excluidas
+Sin animación
+Clases de ventana que KWin Manager Glide no anima, separadas por comas.
