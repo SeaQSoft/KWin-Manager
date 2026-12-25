@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The settings of KWin Manager Glide, in kwinrc [Effect-kwinmanager_glide].
+     KWin Manager writes them (settings editor → General → Motion). -->
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="">
+        <entry name="Active" type="Bool">
+            <label>Animate windows</label>
+            <default>true</default>
+        </entry>
+        <entry name="Duration" type="UInt">
+            <label>Duration in milliseconds</label>
+            <default>220</default>
+        </entry>
+        <entry name="Curve" type="UInt">
+            <label>0 smooth, 1 quick, 2 bouncy, 3 dynamic, 4 soft, 5 linear</label>
+            <default>0</default>
+        </entry>
+        <entry name="Exclude" type="String">
+            <label>Window classes that never glide, separated by commas</label>
+            <default>krunner,yakuake</default>
+        </entry>
+        <entry name="Debug" type="Bool">
+            <label>Write every decision to the journal</label>
+            <default>false</default>
+        </entry>
+    </group>
+</kcfg>

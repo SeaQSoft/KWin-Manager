@@ -1,5 +1,106 @@
 # Changelog
 
+All notable changes to KWin Manager (formerly KSnapUnity). Dates are release dates.
+
+## 2.5.0 – 2026-12-25 – KWin Manager
+
+**Update note:** KSnapUnity is now **KWin Manager** with the new script id `kwinmanager`. Install it like a new script: on its first start it takes over your settings, layouts and keys from KSnapUnity and switches the old script off. Log out and back in once.
+
+**New**
+- **Window Picker:** after a snap, the free room shows your other windows – click one to fill the room, or drag it into a part of it. Optional after keyboard snapping and after maximizing (with a fixed side)
+- **Fully in sync resizing:** snapped windows that touch move their shared edge in the same frame while you drag
+- **Hold to lay it over:** in snapping mode, hold a window over another one for a moment to lay it on top instead of swapping
+- **KWin Manager Glide:** an optional KWin effect that lets windows glide and resize smoothly when they snap, swap, tile or maximize. Switched on only with your consent, from the *General* page
+- **Motion curve:** choose how windows move – smooth, quick, bouncy, dynamic, soft or linear (*General* → *Motion*), for Glide and for the script's own tiling and swap animation
+- Glide keeps the blur behind see-through windows while they move, animates dialogs too, leaves windows on other desktops alone and skips apps you list (*Apps left out*, by default KRunner and Yakuake)
+- `Esc` cancels a drag or a resize: the window and its neighbours go back to where they were
+
+**Settings editor – rebuilt**
+- New layout with a sidebar, an *Overview* page with mode cards and every feature at a glance
+- Search across all settings and shortcuts, also by keys
+- Every page has the feature switch at the top; features of the other mode show *Paused*
+- Reset button on each changed setting, *Restore Defaults* per page with *Undo*
+- Rarely needed settings sit under *Advanced*
+- Typing works in the search field and in the layout name
+- Modes are called *Snapping* and *Tiling*
+
+**Fixes**
+- A window snapped while maximized no longer keeps the maximized size as its old size
+- Maximizing right after snapping is no longer undone; maximizing a tiled window pauses tiling for it and it returns to its tile afterwards
+- The minimum size of an application is respected when it snaps
+- Windows that are fully covered no longer count when free room is measured
+- Separate virtual desktops per screen are respected
+- *Fit around windows* follows the window to another screen
+- Releasing a window while the snap bar slides in hits the zone that is drawn
+- A key that another program uses is never taken silently; changing the key scheme no longer reports our own keys as conflicts
+- *Restore default layouts* keeps the layouts' ids, deleted layouts leave the tiling rules
+- Neighbours that resize together no longer let go on slow mouse turns
+
+**Inside**
+- Tests against KWin 6.8; 611 automatic tests plus rule, layer and reference checks
+- All new texts in 62 languages
+
+## 2.4.4 – one way to swap, rebuilt inside
+**Update note:** the script id is now `ksnapunity` (was `kdesnaplayout`). Install 2.4.4 like a new script – on its first start it takes over your settings, layouts and keys and switches the old script off. Log out and back in once.
+
+**Swap windows – the same in both modes**
+- One key for swapping in both modes: `Ctrl`+`Alt`+`Shift`+arrow. In mode 2 the snap keys (`Ctrl`+`Alt`+arrow) no longer swap
+- New option **Animate swapping** (on by default): both windows glide to their new places – by drag and by key, tiled, floating or mixed, also out of KDE's own tiles
+- **Show swap preview** is on by default and lights up only when a swap is really possible
+- **Own sensitivity in mode 1** (on by default) with an *Overlap* slider: how much of the other window has to be covered
+- A window grabbed while it still glides stays with the cursor; no more gap after swapping
+
+**Automatic tiling**
+- Pull a window out of the tiling by hand and KSnapUnity asks: *Only this time* or *Always for this app*
+- **Use KWin's own tiles** is marked experimental and switched off once for everyone; tiles it left behind are cleared when you leave mode 2 (windows no longer jump back into them)
+- Own layouts show up in the layout lists at once
+- Automatic tiling is on by default
+
+**Snap bar and screen edges**
+- With the one-stage bar, zones count only once the bar has slid in; a zone under a resting cursor lights up by itself
+- The preview never glides across the screen when the cursor moves to another monitor
+- One preview for everything: bar zone before screen edge before swap target
+
+**Fixes**
+- A window grabbed right after `Meta`+arrow (or a snap key) is no longer pulled back
+- *Always floating → Add an open application* opens again
+- Arranging can no longer get stuck after an error (minimize/full screen kept working)
+- KDE's own edge tiling follows the switches at once
+- Taking over old shortcuts: if the new action refuses a key, the old one keeps it and it is tried again on the next start
+
+**Inside**
+- Rebuilt into small typed parts with a drag state machine, no part depends on another in a ring; views get only what they show (see `ARCHITECTURE.md`)
+- 375 automatic tests plus rule, layer and reference checks
+- Real errors always go to the journal; details with `debugLog=true`
+- Package one third smaller (981 → 657 KB): the English texts are stored once instead of in every language file
+- All texts in 62 languages
+
+## 2.4.2 – lighter
+- Only the language in use is loaded at start (one small file in `contents/lang/` instead of all 62 languages at once) – less memory
+- The see-through overlay only opens while dragging when it has something to show (snap bar, edge or swap preview); in tiling mode it stays closed
+- While dragging, the list of windows is collected once instead of on every mouse step
+
+## 2.4.1 – smoother magnet
+- **Fast moves pass:** dragged quickly, a window glides past edges and windows; it only snaps when you slow down near them
+- **No flicker at the border:** a snapped edge lets go a few pixels further out than it snapped in
+- **No more pull into corners:** a window sticks to one screen edge at a time; new option *Snap into screen corners* (off by default)
+- **Lining up only with neighbours:** edges line up with a window right above/below or beside – no more jumping onto windows further away
+- Touching windows follow a resized one at most once per frame, always with the newest size (smoother on fast mice); tiled windows the same
+- Dropdown lists in the editor open right below the box, as wide as the box
+
+## 2.4.0 – rebuilt inside
+- The script is split into small parts (`ui/core`, `ui/view`, `ui/settings`, `code/`); `main.qml` went from 2184 to 244 lines, the settings page from 2698 to 274 – same look, same behavior
+- Central logging (`journalctl --user -f | grep kdesnaplayout`, more with `debugLog=true`)
+- Quick settings: a mode key with a backslash or a quote no longer breaks writing them
+- Tests are part of the repository (`bash tests/run.sh`), plus rule and reference checks in `tools/`
+
+## 2.3.6
+- **Swap windows fixed:** a dragged window could pick itself as the swap target – the blue box showed its own start position and on drop it jumped back or became full screen. Windows are now compared by id
+- Swapping only arms after the cursor moved a bit and rested over the other window for a moment; passing over a window no longer swaps
+- On drop the target is checked again; hidden windows, windows of other activities, maximized windows and windows on another screen are never a target
+- The switch "Drop a window onto another one" now also applies in tiling mode
+- New option **Show swap preview** (off by default); the arrow symbol is gone
+
 ## 2.3.5
 - **Tool tips are no windows:** resting the mouse on a title bar button (e.g. "Close") no longer opens an empty tile that pushes the windows aside – tool tips, menus and pop-ups are left alone by tiling, magnet and snapping
 - **Live resize in tiling mode:** while you drag the edge of a tiled window, the other windows follow at once instead of after letting go
