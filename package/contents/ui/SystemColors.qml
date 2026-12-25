@@ -4,11 +4,11 @@ import org.kde.kirigami as Kirigami
 // Container for the editor. Inside a Plasma dialog, Kirigami controls would
 // otherwise take their colors from the Plasma style, which can be dark while
 // the color scheme is light. Here every color is set from the system color
-// scheme (app.sysPalette), and the children inherit it.
+// scheme (vm.sysPalette), and the children inherit it.
 Item {
     id: box
-    property var app
-    readonly property var p: app.sysPalette
+    property var vm
+    readonly property var p: vm.sysPalette
 
     Kirigami.Theme.inherit: false
     Kirigami.Theme.colorSet: Kirigami.Theme.Window

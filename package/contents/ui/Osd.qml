@@ -1,11 +1,13 @@
 import QtQuick
+import "core"
+import "../code/constants.js" as C
 import org.kde.plasma.core as PlasmaCore
 
 // Short message on the screen, e.g. the active mode or the new tiling layout.
 PlasmaCore.Dialog {
     id: dlg
-    title: "KSnapUnity OSD"     // our own window: never snapped or tiled
-    property var app
+    title: C.OSD_TITLE     // our own window: never snapped or tiled
+    property ColorScheme colors          // the editor's colors (ui)
     property string text: ""
     location: PlasmaCore.Types.Floating
     type: PlasmaCore.Dialog.OnScreenDisplay
@@ -14,7 +16,7 @@ PlasmaCore.Dialog {
     outputOnly: true
     visible: false
 
-    readonly property var ui: app ? app.ui : null
+    readonly property var ui: colors ? colors.ui : null
 
     Item {
         id: body
@@ -25,7 +27,8 @@ PlasmaCore.Dialog {
         Rectangle {
             anchors.fill: parent
             radius: 12
-            color: dlg.ui ? Qt.rgba(dlg.ui.window.r, dlg.ui.window.g, dlg.ui.window.b, 0.94) : "#202020"
+            color: dlg.ui ? Qt.rgba(dlg.ui.window.r, dlg.ui.window.g, dlg.ui.window.b, 0.94) :
+                    "#202020"
             border.width: 1
             border.color: dlg.ui ? dlg.ui.line : "#40ffffff"
         }

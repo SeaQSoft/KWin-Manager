@@ -97,7 +97,8 @@ ColumnLayout {
                 delegate: Rectangle {
                     id: zoneRect
                     required property int index
-                    readonly property var zd: ed.geo.zones[index] || ({ path: "", x: 0, y: 0, w: 0, h: 0 })
+                    readonly property var zd: ed.geo.zones[index] ||
+                            ({ path: "", x: 0, y: 0, w: 0, h: 0 })
                     readonly property bool sel: zd.path === ed.selected
                     readonly property real g: 4
                     x: Math.round(zd.x * area.width) + g
@@ -106,7 +107,8 @@ ColumnLayout {
                     height: Math.max(4, Math.round(zd.h * area.height) - 2 * g)
                     radius: 6
                     color: sel ? Qt.rgba(ed.accent.r, ed.accent.g, ed.accent.b, 0.35)
-                               : (zoneMouse.containsMouse ? Qt.lighter(ed.zoneColor, 1.15) : ed.zoneColor)
+                               : (zoneMouse.containsMouse ? Qt.lighter(ed.zoneColor, 1.15) :
+                                       ed.zoneColor)
                     border.width: sel ? 2 : 1
                     border.color: sel ? ed.accent : ed.lineColor
                     Behavior on color { ColorAnimation { duration: 90 } }
@@ -124,7 +126,8 @@ ColumnLayout {
                         Label {
                             anchors.horizontalCenter: parent.horizontalCenter
                             visible: zoneRect.width > 70 && zoneRect.height > 50
-                            text: Math.round(zoneRect.zd.w * 100) + " × " + Math.round(zoneRect.zd.h * 100) + " %"
+                            text: Math.round(zoneRect.zd.w * 100) + " × " +
+                                    Math.round(zoneRect.zd.h * 100) + " %"
                             opacity: 0.7
                             color: ed.fg
                         }
@@ -149,7 +152,8 @@ ColumnLayout {
                 delegate: Item {
                     id: div
                     required property int index
-                    readonly property var d: ed.geo.dividers[index] || ({ path: "", d: "v", nx: 0, ny: 0, nw: 0, nh: 0, pos: 0, r: 0.5 })
+                    readonly property var d: ed.geo.dividers[index] ||
+                            ({ path: "", d: "v", nx: 0, ny: 0, nw: 0, nh: 0, pos: 0, r: 0.5 })
                     readonly property bool vert: d.d === "v"
                     readonly property bool active: dm.pressed || dm.containsMouse
                     x: vert ? Math.round(d.pos * area.width) - 7 : Math.round(d.nx * area.width)
@@ -183,7 +187,8 @@ ColumnLayout {
                             anchors.centerIn: parent
                             color: ed.accentText
                             font.bold: true
-                            text: Math.round(div.d.r * 100) + " / " + (100 - Math.round(div.d.r * 100))
+                            text: Math.round(div.d.r * 100) + " / " +
+                                    (100 - Math.round(div.d.r * 100))
                         }
                     }
 
@@ -196,8 +201,10 @@ ColumnLayout {
                         onPositionChanged: function (mouse) {
                             if (!pressed) return;
                             const p = mapToItem(area, mouse.x, mouse.y);
-                            const r = div.vert ? (p.x / area.width - div.d.nx) / Math.max(0.0001, div.d.nw)
-                                               : (p.y / area.height - div.d.ny) / Math.max(0.0001, div.d.nh);
+                            const r = div.vert ?
+                                    (p.x / area.width - div.d.nx) / Math.max(0.0001, div.d.nw)
+                                               : (p.y / area.height - div.d.ny) / Math.max(0.0001,
+                                                       div.d.nh);
                             ed.tree = L.setRatio(ed.tree, div.d.path, L.snapRatio(r, ed.snapping));
                         }
                     }
@@ -210,7 +217,8 @@ ColumnLayout {
         Layout.fillWidth: true
         wrapMode: Text.WordWrap
         opacity: 0.65
-        text: I.tr("Click a zone to select it · double-click to split · drag the dividers") + "  ·  "
+        text: I.tr("Click a zone to select it · double-click to split · drag the dividers") +
+                "  ·  "
               + I.tr("%1 of %2 zones", ed.zoneCount, ed.maxZones)
     }
 }

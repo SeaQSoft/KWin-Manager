@@ -1,4 +1,5 @@
 import QtQuick
+import "../code/debug.js" as D
 import QtCore
 import org.kde.ksvg as KSvg
 
@@ -18,7 +19,11 @@ Item {
 
     // sized by DecoButton; Aurorae stretches the element over the button too
 
-    readonly property string home: String(StandardPaths.writableLocation(StandardPaths.GenericDataLocation)).replace(/^file:\/\//, "")
+    readonly property string home:
+
+            String(StandardPaths.writableLocation(StandardPaths.GenericDataLocation))
+
+            .replace(/^file:\/\//, "")
 
     property string path: ""
     onThemeNameChanged: resolve()
@@ -26,7 +31,8 @@ Item {
     Component.onCompleted: resolve()
     function resolve() {
         path = findFile(themeName, file);
-        console.info("[kdesnaplayout] aurorae", themeName, file, "->", path || "not found", "element:", pick(state3) || "none");
+        D.info("aurorae", themeName + " " + file + " -> " + (path || "not found") +
+                " element: " + (pick(state3) || "none"));
     }
 
     KSvg.Svg {
@@ -48,7 +54,8 @@ Item {
 
     function findFile(theme, f) {
         if (!theme) return "";
-        const dirs = [home + "/aurorae/themes/" + theme, "/usr/local/share/aurorae/themes/" + theme, "/usr/share/aurorae/themes/" + theme];
+        const dirs = [home + "/aurorae/themes/" + theme, "/usr/local/share/aurorae/themes/" + theme,
+                "/usr/share/aurorae/themes/" + theme];
         const names = f === "restore" ? ["restore", "maximize"] : [f];
         for (let n = 0; n < names.length; n++) {
             for (let d = 0; d < dirs.length; d++) {

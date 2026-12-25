@@ -2,10 +2,10 @@
 <!-- Quick settings behind the gear icon in System Settings → KWin Scripts.
      The big button opens the settings editor; below are the most used
      switches. Source strings are English; System Settings translates them
-     through the .mo files in contents/locale (domain "kdesnaplayout"). -->
+     through the .mo files in contents/locale (domain "kwinmanager"). -->
 <ui version="4.0">
- <class>KDESnapLayoutQuickMenu</class>
- <widget class="QWidget" name="KDESnapLayoutQuickMenu">
+ <class>KWinManagerQuickMenu</class>
+ <widget class="QWidget" name="KWinManagerQuickMenu">
   <property name="geometry">
    <rect><x>0</x><y>0</y><width>520</width><height>520</height></rect>
   </property>

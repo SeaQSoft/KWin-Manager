@@ -1,5 +1,6 @@
 import QtQuick
 import "../code/i18n.js" as I
+import "../code/barmetrics.js" as M
 
 // The snap bar itself. Collapsed it is just a small handle, expanded it
 // shows a thumbnail for every layout.
@@ -22,18 +23,21 @@ Item {
     property int easingType: Easing.OutCubic
 
     readonly property real s: uiScale
-    readonly property int pad: Math.round(12 * s)
-    readonly property int gapT: Math.round(12 * s)
-    readonly property int tw: Math.max(24, Math.round(thumbW * s))
-    readonly property int th: Math.max(14, Math.round(tw * aspect))
     readonly property int count: layouts ? layouts.length : 0
-    readonly property int cols: Math.max(1, perRow > 0 ? Math.min(perRow, count) : count)
-    readonly property int rows: Math.max(1, Math.ceil(count / cols))
-    readonly property int nameH: showName ? Math.round(24 * s) : 0
-    readonly property int fullW: pad * 2 + cols * tw + (cols - 1) * gapT
-    readonly property int fullH: pad * 2 + rows * th + (rows - 1) * gapT + nameH
-    readonly property int pillW: Math.round(Math.min(fullW, 132 * s))
-    readonly property int pillH: Math.round(16 * s)
+    // sizes come from barmetrics.js - the controller finds zones with the same numbers
+    readonly property var m: M.metrics({ scale: s, thumbW: thumbW, aspect: aspect,
+            perRow: perRow, showName: showName, count: count })
+    readonly property int pad: m.pad
+    readonly property int gapT: m.gap
+    readonly property int tw: m.tw
+    readonly property int th: m.th
+    readonly property int cols: m.cols
+    readonly property int rows: m.rows
+    readonly property int nameH: m.nameH
+    readonly property int fullW: m.fullW
+    readonly property int fullH: m.fullH
+    readonly property int pillW: m.pillW
+    readonly property int pillH: m.pillH
 
     readonly property color cBg: theme ? theme.barBg : "#2b2b2b"
     readonly property color cBorder: theme ? theme.barBorder : Qt.rgba(1, 1, 1, 0.1)
@@ -44,8 +48,10 @@ Item {
 
     width: expanded ? fullW : pillW
     height: expanded ? fullH : pillH
-    Behavior on width  { NumberAnimation { duration: bar.animDuration; easing.type: bar.easingType } }
-    Behavior on height { NumberAnimation { duration: bar.animDuration; easing.type: bar.easingType } }
+    Behavior on width  { NumberAnimation { duration: bar.animDuration;
+            easing.type: bar.easingType } }
+    Behavior on height { NumberAnimation { duration: bar.animDuration;
+            easing.type: bar.easingType } }
 
     // Soft shadow built from a few transparent rings. A real blur would need
     // an extra layer and costs more than it's worth for a short-lived popup.
@@ -104,7 +110,6 @@ Item {
                 columnSpacing: bar.gapT
 
                 Repeater {
-                    id: rep
                     model: bar.layouts
 
                     delegate: Item {
@@ -120,12 +125,19 @@ Item {
                             delegate: Rectangle {
                                 required property var modelData
                                 required property int index
-                                readonly property bool hot: thumb.layoutHot && index === bar.hoverZone
+                                readonly property bool hot: thumb.layoutHot &&
+                                        index === bar.hoverZone
                                 readonly property real g: Math.max(1, Math.round(1.5 * bar.s))
-                                readonly property int x1: Math.round(modelData.x * thumb.width + (modelData.x > 0.001 ? g : 0))
-                                readonly property int y1: Math.round(modelData.y * thumb.height + (modelData.y > 0.001 ? g : 0))
-                                readonly property int x2: Math.round((modelData.x + modelData.w) * thumb.width - (modelData.x + modelData.w < 0.999 ? g : 0))
-                                readonly property int y2: Math.round((modelData.y + modelData.h) * thumb.height - (modelData.y + modelData.h < 0.999 ? g : 0))
+                                readonly property int x1: Math.round(modelData.x * thumb.width +
+                                        (modelData.x > 0.001 ? g : 0))
+                                readonly property int y1: Math.round(modelData.y * thumb.height +
+                                        (modelData.y > 0.001 ? g : 0))
+                                readonly property int x2: Math.round((modelData.x +
+                                        modelData.w) * thumb.width - (modelData.x +
+                                        modelData.w < 0.999 ? g : 0))
+                                readonly property int y2: Math.round((modelData.y +
+                                        modelData.h) * thumb.height - (modelData.y +
+                                        modelData.h < 0.999 ? g : 0))
                                 x: x1
                                 y: y1
                                 width: Math.max(2, x2 - x1)
@@ -153,28 +165,11 @@ Item {
                 opacity: 0.85
                 font.pixelSize: Math.round(12 * bar.s)
                 text: (bar.hoverLayout >= 0 && bar.hoverLayout < bar.count)
-                      ? bar.layouts[bar.hoverLayout].name + (bar.hoverZone >= 0 ? "  ·  " + I.tr("Zone %1", bar.hoverZone + 1) : "")
+                      ? bar.layouts[bar.hoverLayout].name +
+                              (bar.hoverZone >= 0 ? "  ·  " + I.tr("Zone %1", bar.hoverZone + 1) :
+                              "")
                       : I.tr("Drop the window onto a zone")
             }
         }
-    }
-
-    // Which layout/zone sits under (px, py)? Coordinates are in fromItem space.
-    function hit(fromItem, px, py) {
-        if (!expanded) return { layout: -1, zone: -1 };
-        for (let i = 0; i < rep.count; i++) {
-            const t = rep.itemAt(i);
-            if (!t) continue;
-            const p = t.mapFromItem(fromItem, px, py);
-            if (p.x < 0 || p.y < 0 || p.x >= t.width || p.y >= t.height) continue;
-            const zx = p.x / t.width, zy = p.y / t.height;
-            const zs = layouts[i].zones;
-            for (let j = 0; j < zs.length; j++) {
-                const z = zs[j];
-                if (zx >= z.x && zx < z.x + z.w && zy >= z.y && zy < z.y + z.h)
-                    return { layout: i, zone: j };
-            }
-        }
-        return { layout: -1, zone: -1 };
     }
 }

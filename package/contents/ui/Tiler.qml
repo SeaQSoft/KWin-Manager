@@ -1,7 +1,9 @@
 import QtQuick
-import org.kde.kwin
+import QtQml.Models
+import "../code/debug.js" as D
 import "../code/tiling.js" as T
-import "../code/layouts.js" as L
+import "../code/constants.js" as C
+import "core"
 import "../code/i18n.js" as I
 
 // Automatic tiling. Keeps an order of windows per screen and gives every
@@ -9,48 +11,74 @@ import "../code/i18n.js" as I
 // be swapped or promoted to the main place. Moves are animated.
 Item {
     id: tiler
-    property var app
-    readonly property var cfg: app ? app.settings : null
-    readonly property bool active: !!app && app.tilingMode
+    required property SettingsStore settings
+    required property KWinAdapter adapter
+    required property SnapMemory snaps
+    required property Modes modes
+    required property DragContext dragInfo
+    required property ListModel layoutModel   // the own layouts (layout builder)
+    required property GlideLink motion        // Glide on: the compositor animates
+    // something worth a short note on screen (layout changed, ...)
+    signal message(string text)
+    // the user took a window out of the tiling by hand (may be remembered for its app)
+    signal floatedByHand(var w)
+
+    readonly property var cfg: settings
+    readonly property bool active: modes.tilingMode
 
     property var order: []           // internal ids, first = main window
     property var floating: ({})      // id -> true: the user took it out
     property var placed: ({})        // id -> rect we gave it last time
-    property var gone: ({})          // id -> true: closed, never adopt again
+    property var gone: ({})          // id -> time it closed: never adopt again
+                                     // (forgotten a while later, see forgetGone)
     property string lastActive: ""   // last tiled window that had the focus
     property bool applying: false
 
     function key(w) { return String(w.internalId); }
 
-    function floatApps() {
-        return String(cfg.tileFloatApps || "").toLowerCase().split(/[,\s]+/).filter(function (s) { return s !== ""; });
-    }
+    // "Always floating" as a set, worked out again only when the setting changes
+    // "Always floating" apps (a set) and taking windows out by hand
+    TileFloating { id: floatingPart; tiler: tiler }
+    readonly property var floatSet: floatingPart.floatSet
+    function floatByHand(w) { floatingPart.floatByHand(w); }
+    function alwaysFloat(cls) { floatingPart.alwaysFloat(cls); }
 
     // windows that take part: normal, resizable, on this desktop, not
     // minimized/fullscreen/closing, not excluded and not floated by the user
     function tileable(w) {
-        if (!w || !app) return false;
+        if (!w) return false;
         try {
             if (w.deleted || gone[key(w)]) return false;
             if (!w.normalWindow || w.transient || w.minimized || w.fullScreen) return false;
+            if (w.maximizeMode === 3) return false;     // maximized: a pause, keeps its place
             if (w.resizeable === false) return false;
             if (w.skipTaskbar) return false;
-            if (app.notAppWindow(w)) return false;
-            const apps = floatApps();
-            if (apps.length) {
-                const rc = String(w.resourceClass || "").toLowerCase(), rn = String(w.resourceName || "").toLowerCase();
-                for (let i = 0; i < apps.length; i++) if (rc === apps[i] || rn === apps[i]) return false;
-            }
+            if (adapter.notAppWindow(w)) return false;
+            if (floatSet[String(w.resourceClass || "").toLowerCase()] ||
+                    floatSet[String(w.resourceName || "").toLowerCase()]) return false;
         } catch (e) { return false; }
         if (floating[key(w)]) return false;
-        if (app.isExcluded(w)) return false;
-        return app.onCurrentDesktop(w);
+        if (adapter.isExcluded(w)) return false;
+        return adapter.onCurrentDesktop(w) && adapter.onCurrentActivity(w);
     }
 
-    function isTiled(w) { return active && tileable(w) && order.indexOf(key(w)) >= 0; }
+    // place of every id in `order`, worked out again only when the order changes
+    readonly property var orderIndex: {
+        const m = {};
+        for (let i = 0; i < order.length; i++) m[order[i]] = i;
+        return m;
+    }
+    // place of w in a list of windows (compared by id, never by object)
+    function indexIn(list, w) {
+        const id = key(w);
+        for (let i = 0; i < list.length; i++) if (list[i] && key(list[i]) === id) return i;
+        return -1;
+    }
+    function indexOf(w) { const i = orderIndex[key(w)]; return i === undefined ? -1 : i; }
+    function isTiled(w) { return active && orderIndex[key(w)] !== undefined && tileable(w); }
 
     // where a new window joins: 0 at the end, 1 main place, 2 after the active one
-    function insertMode() { return cfg.tileInsert > 0 ? cfg.tileInsert : (cfg.tileNewFirst ? 1 : 0); }
+    function insertMode() { return cfg.tileInsert; }
 
     function track(w) {
         if (!w) return;
@@ -66,31 +94,63 @@ Item {
     }
     function untrack(w) {
         const id = key(w);
+        kwin.release(w);
         order = order.filter(function (x) { return x !== id; });
         const f = Object.assign({}, floating); delete f[id]; floating = f;
         delete placed[id];
-        delete anims[id];
-        gone[id] = true;
+        delete animator.anims[id];
+        gone[id] = Date.now();
+        forgetGone();                // also in mode 1, where retile never runs
         if (lastActive === id) lastActive = "";
     }
 
-    function revive(w) { try { delete gone[key(w)]; } catch (e) {} }
+    // a closed window lingers only for its close animation; after that its id
+    // never comes back, so it does not have to be kept
+    function forgetGone() {
+        const now = Date.now();
+        for (const id in gone) if (now - gone[id] > C.TILE_FORGET_GONE_MS) delete gone[id];
+    }
+    function revive(w) { if (w) delete gone[key(w)]; }
     function schedule() { if (active) retileTimer.restart(); }
-    Timer { id: retileTimer; interval: 30; onTriggered: tiler.retile() }
+    property bool waiting: false     // a retile came in during a drag
+    // the drag or resize is over: catch up on a retile that had to wait
+    Connections {
+        target: tiler.dragInfo
+        function onDragWinChanged() { tiler.catchUp(); }
+        function onResizeWinChanged() { tiler.catchUp(); }
+    }
+    function catchUp() { if (waiting && !dragInfo.dragWin && !dragInfo.resizeWin) schedule(); }
+
+    // ------------------------------------------------ for the Tile* parts
+    function setOrder(o) { order = o; }
+    function setFloatingMap(f) { floating = f; }
+    function beginApply() { applying = true; }
+    function endApply() { applying = false; }
+    function save() { settings.save(); }
+    // the name of a layout as shown to the user (built-in or own)
+    function layoutName(id) {
+        if (!T.isZones(id)) return I.tr(T.LAYOUTS[T.layoutIndex(id)].text);
+        const o = choice.ownLayout(id);
+        return I.layoutName(o ? o.name : String(id).substring(6));
+    }
+    Timer { id: retileTimer; interval: C.RETILE_SOON_MS; onTriggered: tiler.retile() }
 
     // every live window by id (closed windows linger in the stacking order
     // during their close animation – they must not keep their place)
     function byId() {
         const map = {};
-        let list = [];
-        try { list = Workspace.windowList(); } catch (e) { list = Workspace.stackingOrder || []; }
+        const list = adapter.windows();
         for (let i = 0; i < list.length; i++) {
             const w = list[i];
-            try { if (w && !w.deleted) map[key(w)] = w; } catch (e) {}
+            try {
+                if (w && !w.deleted) map[key(w)] = w;
+            } catch (e) { D.quiet("Tiler", "window closing", e); }
         }
         return map;
     }
-    function outputKey(w) { try { return w.output ? String(w.output.name) : ""; } catch (e) { return ""; } }
+    function outputKey(w) { try {
+        return w.output ? String(w.output.name) : "";
+    } catch (e) { return ""; } }
 
     // windows of one screen in order: [w]
     function windowsOn(outKey, map) {
@@ -103,53 +163,13 @@ Item {
         return out;
     }
 
-    // ------------------------------------------------------------ layouts
-    // built-in layouts plus the own layouts of the layout builder
-    function allLayouts() {
-        const out = T.LAYOUTS.map(function (l) { return { id: l.id, text: l.text, own: false }; });
-        const m = app.layoutModel;
-        for (let i = 0; m && i < m.count; i++) {
-            const o = m.get(i);
-            if (L.zones(L.parseTree(o.tree)).length >= 2) out.push({ id: "zones:" + o.name, text: o.name, own: true });
-        }
-        return out;
-    }
-    function zonesOf(id) {
-        if (!T.isZones(id)) return null;
-        const name = String(id).substring(6);
-        const m = app.layoutModel;
-        for (let i = 0; m && i < m.count; i++) {
-            const o = m.get(i);
-            if (o.name !== name) continue;
-            // the biggest zone is the main place, like in the built-in
-            // layouts; equal ones go left to right, top to bottom
-            return L.zones(L.parseTree(o.tree)).slice().sort(function (a, b) {
-                const d = b.w * b.h - a.w * a.h;
-                if (Math.abs(d) > 0.0001) return d;
-                return Math.abs(a.x - b.x) > 0.0001 ? a.x - b.x : a.y - b.y;
-            });
-        }
-        return null;
-    }
-    function rules() {
-        if (!cfg.tileRulesOn) return [];
-        try { return JSON.parse(cfg.tileRules || "[]"); } catch (e) { return []; }
-    }
-    // the layout for n windows (layout by window count, if switched on)
-    function layoutFor(n) {
-        const id = T.layoutFor(n, cfg.tileLayout, rules());
-        if (T.isZones(id) && !zonesOf(id)) return "tile";     // own layout was deleted
-        return id;
-    }
+    TileLayouts { id: choicePart; tiler: tiler }
+    property alias choice: choicePart
+    readonly property var layoutChoices: choicePart.all     // for the editor
+    function refreshLayouts() { choice.refresh(); }
+    function zonesOf(id) { return choice.zonesOf(id); }
 
-    function options(kind) {
-        return { margin: cfg.edgeMargin, gap: cfg.windowGap, ratio: cfg.tileRatio / 100, masters: cfg.tileMasters,
-                 flip: cfg.tileFlip, single: cfg.tileSingleWidth / 100, singleNoGap: cfg.tileSingleNoGap,
-                 zones: zonesOf(kind) };
-    }
-    function rectsFor(kind, n, area) { return T.arrange(kind, n, area, options(kind)); }
-
-    function areaFor(w) { return app.areaOf(w); }
+    function areaFor(w) { return adapter.areaOf(w); }
 
     // pick up windows that appeared while tiling was off
     function adoptAll() {
@@ -157,274 +177,122 @@ Item {
         for (const id in map) if (tileable(map[id])) track(map[id]);
     }
 
-    function retile() {
+    // animate: this arrangement glides (true) or jumps (false) whatever the
+    // tiling animation says - a swap follows "Animate windows" too
+    function retile(animate) {
         if (!active) return;
         // never pull at a window the user is dragging or resizing
-        if (app.dragWin || app.resizeWin) { retileTimer.restart(); return; }
+        // (waits until the drag or resize is over - see onPhaseChanged below)
+        if (dragInfo.dragWin || dragInfo.resizeWin) { waiting = true; return; }
+        waiting = false;
         adoptAll();
         const done = {};
         const map = byId();
         // drop ids of windows that are gone
         order = order.filter(function (id) { return !!map[id]; });
+        forgetGone();
         applying = true;
-        const laid = {};
-        for (let i = 0; i < order.length; i++) {
-            const w = map[order[i]];
-            if (!w || !tileable(w)) continue;
-            const ok = outputKey(w);
-            if (done[ok]) continue;
-            done[ok] = true;
-            const list = windowsOn(ok, map);
-            const rects = rectsFor(layoutFor(list.length), list.length, areaFor(w));
-            for (let j = 0; j < list.length; j++) { place(list[j], rects[j]); laid[key(list[j])] = true; }
-            // "one at a time": the active window stays in front
-            if (layoutFor(list.length) === "monocle") {
-                const aw = Workspace.activeWindow;
-                try { if (aw && list.indexOf(aw) >= 0) Workspace.raiseWindow(aw); } catch (e) {}
+        // `applying` must never stay on: a window closing half way would else
+        // stop every later retile from its own state changes (WindowHooks)
+        try {
+            const laid = {};
+            for (let i = 0; i < order.length; i++) {
+                const w = map[order[i]];
+                if (!w || !tileable(w)) continue;
+                const ok = outputKey(w);
+                if (done[ok]) continue;
+                done[ok] = true;
+                layoutScreen(w, windowsOn(ok, map), laid, animate);
             }
+            laidOut = laid;
+        } finally {
+            applying = false;
         }
-        laidOut = laid;
-        applying = false;
     }
 
-    function place(w, r) {
+    // the windows of one screen (w: one of them) into their places
+    function layoutScreen(w, list, laid, animate) {
+        const mark = function (x) { laid[key(x)] = true; };
+        if (useKwinTiles && kwin.layOut(w, list)) { list.forEach(mark); return; }
+        const kind = choice.layoutFor(list.length);
+        const rects = choice.rectsFor(kind, list.length, areaFor(w));
+        for (let j = 0; j < list.length; j++) {
+            place(list[j], rects[j], animate);
+            mark(list[j]);
+        }
+        // "one at a time": the active window stays in front
+        if (kind !== "monocle") return;
+        const aw = adapter.activeWindow();
+        try {
+            if (aw && list.some(function (o) { return adapter.sameWin(o, aw); })) adapter.raise(aw);
+        } catch (e) { D.quiet("Tiler", "window closing", e); }
+    }
+
+    // ---------------------------------------------------- KWin's own tiles
+    // (setting "Use KWin's tiles"): KWin moves the neighbours itself. The gap
+    // is KWin's padding, so it is the same at the screen edges.
+    readonly property bool useKwinTiles: active && !!cfg && cfg.tileKwinTiles
+    KwinTiles { id: kwinPart; tiler: tiler }
+    property alias kwin: kwinPart
+    // w now belongs to the tiling at rect r: not a snap any more
+    function notePlaced(w, r) {
+        placed[key(w)] = { x: r.x, y: r.y, width: r.width, height: r.height };
+        snaps.removeId(key(w));
+    }
+    onUseKwinTilesChanged: { if (!useKwinTiles) kwin.stop(); schedule(); }
+    Component.onDestruction: kwin.stop()
+
+    function place(w, r, animate) {
         if (!r) return;
-        const rc = Qt.rect(Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height));
-        try { if (w.tile) w.tile = null; } catch (e) {}
-        try { if (app.isMaximized(w, app.areaOf(w))) w.setMaximize(false, false); } catch (e) {}
+        const rc = adapter.wholeRect(r);
+        kwin.release(w);
+        adapter.freeWindow(w);
         const id = key(w);
         // only windows that were in the last layout glide; one that just came
         // back (restored from the taskbar, new, other desktop) is set at once –
         // KWin's restore animation is still running and must not be disturbed
         const known = !!laidOut[id];
-        placed[id] = { x: rc.x, y: rc.y, width: rc.width, height: rc.height };
-        delete app.snapped[id];
-        const now = anims[id] ? anims[id].to : w.frameGeometry;
-        if (app.sameRect(now, rc)) return;
+        notePlaced(w, rc);
+        const now = animator.anims[id] ? animator.anims[id].to : w.frameGeometry;
+        if (adapter.sameRect(now, rc)) return;
         // a new window appears right in its place; the others glide
-        if (known && cfg.tileAnimate && cfg.tileAnimMs > 0 && app.dragWin !== w && app.resizeWin !== w) animate(w, rc);
-        else { delete anims[id]; w.frameGeometry = rc; }
+        const held = adapter.sameWin(dragInfo.dragWin, w) ||
+                adapter.sameWin(dragInfo.resizeWin, w);
+        const glide = animate === undefined ? cfg.tileAnimate : animate;
+        if (known && glide && cfg.tileAnimMs > 0 && !held && !motion.active)
+            animator.animate(w, rc);
+        else { delete animator.anims[id]; w.frameGeometry = rc; }
     }
 
-    // ---------------------------------------------------------- animation
-    // Apps redraw slowly when their size changes every frame – that made the
-    // windows wobble. So the size changes once, right away, and only the
-    // position glides (ease out). The edge that moves least stays put at the
-    // start, so the window does not first jump somewhere else.
-    property var anims: ({})
+    TileAnimator { id: animatorPart; tiler: tiler }
+    property alias animator: animatorPart
     property var laidOut: ({})       // ids placed by the last retile
-    function animate(w, to) {
-        const g = w.frameGeometry;
-        let sx = g.x, sy = g.y;
-        if (Math.round(g.width) !== to.width || Math.round(g.height) !== to.height) {
-            sx = to.x >= g.x ? g.x : g.x + g.width - to.width;
-            sy = to.y >= g.y ? g.y : g.y + g.height - to.height;
-            // never start further away than the target is
-            sx = Math.round(Math.min(Math.max(sx, Math.min(g.x, to.x)), Math.max(g.x, to.x)));
-            sy = Math.round(Math.min(Math.max(sy, Math.min(g.y, to.y)), Math.max(g.y, to.y)));
-            w.frameGeometry = Qt.rect(sx, sy, to.width, to.height);
-        }
-        if (sx === to.x && sy === to.y) { delete anims[key(w)]; return; }
-        anims[key(w)] = { w: w, from: { x: sx, y: sy }, to: to, t0: Date.now() - 16 };
-        if (!animTimer.running) { animStep(); animTimer.start(); }
-    }
-    function animStep() {
-        const now = Date.now(), dur = Math.max(1, cfg.tileAnimMs);
-        let left = 0;
-        for (const id in anims) {
-            const a = anims[id];
-            const p = Math.min(1, (now - a.t0) / dur);
-            const e = 1 - Math.pow(1 - p, 3);
-            try {
-                if (a.w.deleted) { delete anims[id]; continue; }
-                if (p >= 1) { a.w.frameGeometry = a.to; delete anims[id]; continue; }
-                a.w.frameGeometry = Qt.rect(Math.round(a.from.x + (a.to.x - a.from.x) * e),
-                                            Math.round(a.from.y + (a.to.y - a.from.y) * e),
-                                            a.to.width, a.to.height);
-                left++;
-            } catch (err) { delete anims[id]; }
-        }
-        if (!left) animTimer.stop();
-    }
-    Timer { id: animTimer; interval: 16; repeat: true; onTriggered: tiler.animStep() }
-    // jump every running glide to its end (no window is left half way)
-    function finishAnims() {
-        for (const id in anims) { try { if (!anims[id].w.deleted) anims[id].w.frameGeometry = anims[id].to; } catch (e) {} }
-        anims = ({});
-        animTimer.stop();
-    }
-    function animating(w) { return !!anims[key(w)]; }
 
-    // ------------------------------------------------------------ actions
-    function swap(a, b) {
-        const ia = order.indexOf(key(a)), ib = order.indexOf(key(b));
-        if (ia < 0 || ib < 0) return false;
-        const o = order.slice();
-        o[ia] = key(b); o[ib] = key(a);
-        order = o;
-        retile();
-        return true;
-    }
-
-    // a takes b's place in the order, b floats where a was
-    function replace(a, b) {
-        const ib = order.indexOf(key(b));
-        if (ib < 0) return;
-        const o = order.slice();
-        o[ib] = key(a);
-        order = o.filter(function (x, i) { return x !== key(a) || i === ib; });
-        const f = Object.assign({}, floating); delete f[key(a)]; f[key(b)] = true; floating = f;
-        retile();
-    }
-
-    function promote(w) {
-        if (!isTiled(w)) return;
-        const id = key(w);
-        const list = windowsOn(outputKey(w));
-        if (!list.length) return;
-        const first = key(list[0]);
-        if (first === id) {
-            // already main: swap with the next one, like the classic tilers
-            if (list.length > 1) swap(w, list[1]);
-            return;
-        }
-        swap(w, list[0]);
-    }
-
-    // one step forward (d = 1) or back (d = -1) in the order of its screen
-    function moveInOrder(w, d) {
-        if (!isTiled(w)) return;
-        const list = windowsOn(outputKey(w));
-        const i = list.indexOf(w);
-        if (i < 0 || list.length < 2) return;
-        swap(w, list[(i + d + list.length) % list.length]);
-    }
+    TileActions { id: actionsPart; tiler: tiler }
+    property alias actions: actionsPart
 
     function setFloating(w, on) {
         const f = Object.assign({}, floating);
-        if (on) f[key(w)] = true; else { delete f[key(w)]; track(w); }
+        if (on) { f[key(w)] = true; kwin.release(w); } else { delete f[key(w)]; track(w); }
         floating = f;
-        delete anims[key(w)];
+        delete animator.anims[key(w)];
         schedule();
     }
 
-    function toggleFloat(w) {
-        if (!w) return;
-        const on = !floating[key(w)];
-        setFloating(w, on);
-        if (on) {
-            // float in the middle at a comfortable size
-            const a = app.areaOf(w);
-            const cw = Math.round(a.width * 0.6), ch = Math.round(a.height * 0.65);
-            w.frameGeometry = Qt.rect(Math.round(a.x + (a.width - cw) / 2), Math.round(a.y + (a.height - ch) / 2), cw, ch);
-        }
-    }
+    TileResize { id: resizerPart; tiler: tiler }
+    property alias resizer: resizerPart
+    function resized(w, r) { if (!kwin.owned[key(w)]) resizer.resized(w, r); }
+    function liveResize(w, r) { if (!kwin.owned[key(w)]) resizer.liveResize(w, r); }
 
-    function cycleLayout() {
-        const all = allLayouts();
-        let i = -1;
-        for (let k = 0; k < all.length; k++) if (all[k].id === cfg.tileLayout) i = k;
-        cfg.tileLayout = all[(i + 1) % all.length].id;
-        app.saveSettings();
-        retile();
-        app.showOsd(app.trLayoutName(cfg.tileLayout));
-    }
-
-    function changeRatio(d) {
-        cfg.tileRatio = Math.max(15, Math.min(85, cfg.tileRatio + d));
-        app.saveSettings();
-        retile();
-    }
-
-    function changeMasters(d) {
-        cfg.tileMasters = Math.max(1, Math.min(4, cfg.tileMasters + d));
-        app.saveSettings();
-        retile();
-        app.showOsd(I.tr("Main windows: %1", cfg.tileMasters));
-    }
-
-    // the main size a hand resize asks for (ratio 0.15–0.85), or null
-    function mainRatio(w, r, list) {
-        const idx = list.indexOf(w);
-        const kind = layoutFor(list.length);
-        const a = areaFor(w), o = options(kind);
-        let main = null;
-        if (kind === "tile" || kind === "spiral" || kind === "dwindle") {
-            const m = kind === "tile" ? Math.min(cfg.tileMasters, list.length) : 1;
-            if (idx >= 0 && idx < m) main = r;
-            else if (idx >= m) {
-                // a stack window: its inner edge is the border of the main area
-                main = cfg.tileFlip ? { x: r.x + r.width + o.gap, y: r.y, width: a.x + a.width - o.margin - (r.x + r.width + o.gap), height: r.height }
-                                    : { x: a.x + o.margin, y: r.y, width: r.x - o.gap - (a.x + o.margin), height: r.height };
-            }
-        } else if (kind === "centered" && idx === 0) main = r;
-        if (!main || list.length < 2) return null;
-        return T.ratioFrom(kind, main, a, o);
-    }
-
-    // after a hand resize: keep the new main size, put the others back
-    function resized(w, r) {
-        liveTimer.stop(); livePending = null;
-        if (!isTiled(w)) return;
-        const ratio = mainRatio(w, r, windowsOn(outputKey(w)));
-        if (ratio !== null) { cfg.tileRatio = Math.round(ratio * 100); app.saveSettings(); }
-        schedule();
-    }
-
-    // while an edge is dragged the other windows follow right away,
-    // at most once per frame and without the glide
-    property var livePending: null
-    function liveResize(w, r) {
-        if (!isTiled(w)) return;
-        livePending = { w: w, r: r };
-        if (!liveTimer.running) liveTimer.start();
-    }
-    Timer { id: liveTimer; interval: 16; onTriggered: tiler.liveApply() }
-    function liveApply() {
-        const p = livePending; livePending = null;
-        if (!p || !isTiled(p.w)) return;
-        const list = windowsOn(outputKey(p.w));
-        const ratio = mainRatio(p.w, p.r, list);
-        if (ratio === null) return;
-        const kind = layoutFor(list.length);
-        const o = options(kind); o.ratio = ratio;
-        const rects = T.arrange(kind, list.length, areaFor(p.w), o);
-        applying = true;
-        for (let j = 0; j < list.length; j++) {
-            const o2 = list[j], r = rects[j];
-            if (o2 === p.w || !r) continue;
-            const rc = Qt.rect(Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height));
-            delete anims[key(o2)];
-            placed[key(o2)] = { x: rc.x, y: rc.y, width: rc.width, height: rc.height };
-            try { if (!app.sameRect(o2.frameGeometry, rc)) o2.frameGeometry = rc; } catch (e) {}
-        }
-        applying = false;
-    }
-
-    onActiveChanged: if (active) { adoptAll(); retile(); } else { finishAnims(); placed = ({}); laidOut = ({}); }
+    onActiveChanged: if (active) { adoptAll(); retile(); } else { animator.finishAnims();
+            placed = ({}); laidOut = ({}); }
     Component.onCompleted: if (active) schedule()
 
-    Connections {
-        target: tiler.cfg
-        function onTileLayoutChanged() { tiler.schedule(); }
-        function onTileRatioChanged() { tiler.schedule(); }
-        function onTileMastersChanged() { tiler.schedule(); }
-        function onTileFlipChanged() { tiler.schedule(); }
-        function onTileSingleWidthChanged() { tiler.schedule(); }
-        function onTileSingleNoGapChanged() { tiler.schedule(); }
-        function onTileRulesOnChanged() { tiler.schedule(); }
-        function onTileRulesChanged() { tiler.schedule(); }
-        function onTileFloatAppsChanged() { tiler.schedule(); }
-        function onWindowGapChanged() { tiler.schedule(); }
-        function onEdgeMarginChanged() { tiler.schedule(); }
-        function onLayoutsJsonChanged() { tiler.schedule(); }
-    }
-    Connections {
-        target: Workspace
-        function onCurrentDesktopChanged() { tiler.schedule(); }
-        function onScreensChanged() { tiler.schedule(); }
-        function onWindowActivated(w) {
-            try { if (w && tiler.order.indexOf(tiler.key(w)) >= 0) tiler.lastActive = tiler.key(w); } catch (e) {}
-        }
+    // what makes the windows be arranged anew (settings, desktop, screens)
+    TileWatch { tiler: tiler }
+    function noteActive(w) {
+        try {
+            if (w && order.indexOf(key(w)) >= 0) lastActive = key(w);
+        } catch (e) { D.quiet("Tiler", "window closing", e); }
     }
 }

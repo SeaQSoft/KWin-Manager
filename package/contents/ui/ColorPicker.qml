@@ -1,7 +1,6 @@
 import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts
-import "../code/i18n.js" as I
 
 // Inline color picker: saturation/value square, hue strip and a hex field.
 // Kept inside the editor window on purpose; separate dialog windows are

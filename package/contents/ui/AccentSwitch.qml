@@ -11,19 +11,22 @@ Switch {
     spacing: 8
     implicitWidth: s.text !== "" ? implicitContentWidth + leftPadding + rightPadding
                                  : indicator.implicitWidth + leftPadding + rightPadding
-    implicitHeight: Math.max(indicator.implicitHeight, implicitContentHeight) + topPadding + bottomPadding
+    implicitHeight: Math.max(indicator.implicitHeight, implicitContentHeight) + topPadding +
+            bottomPadding
 
     indicator: Rectangle {
         implicitWidth: 40
         implicitHeight: 22
-        x: s.text !== "" ? (s.mirrored ? s.width - width - s.rightPadding : s.leftPadding) : s.leftPadding
+        x: s.text !== "" ? (s.mirrored ? s.width - width - s.rightPadding : s.leftPadding) :
+                s.leftPadding
         y: s.topPadding + (s.availableHeight - height) / 2
         radius: height / 2
         opacity: s.enabled ? 1 : 0.45
         color: s.checked ? (s.hovered ? Qt.lighter(s.accent, 1.08) : s.accent)
                          : Qt.rgba(s.ink.r, s.ink.g, s.ink.b, s.hovered ? 0.24 : 0.17)
         border.width: 1
-        border.color: s.checked ? Qt.darker(s.accent, 1.12) : Qt.rgba(s.ink.r, s.ink.g, s.ink.b, 0.22)
+        border.color: s.checked ? Qt.darker(s.accent, 1.12) :
+                Qt.rgba(s.ink.r, s.ink.g, s.ink.b, 0.22)
         Behavior on color { ColorAnimation { duration: 120 } }
         Rectangle {
             width: 18

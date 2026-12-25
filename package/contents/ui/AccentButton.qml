@@ -18,7 +18,8 @@ Button {
     spacing: 6
     icon.width: 16
     icon.height: 16
-    implicitWidth: Math.max(implicitBackgroundWidth, implicitContentWidth + leftPadding + rightPadding)
+    implicitWidth: Math.max(implicitBackgroundWidth, implicitContentWidth + leftPadding +
+            rightPadding)
     implicitHeight: Math.max(32, implicitContentHeight + topPadding + bottomPadding)
     hoverEnabled: true
 
@@ -27,7 +28,8 @@ Button {
         implicitHeight: 32
         radius: 7
         color: !b.enabled ? Qt.rgba(b.ink.r, b.ink.g, b.ink.b, 0.05)
-             : b.solid ? (b.down ? Qt.darker(b.accent, 1.15) : (b.hovered ? Qt.lighter(b.accent, 1.08) : b.accent))
+             : b.solid ? (b.down ? Qt.darker(b.accent, 1.15) :
+                     (b.hovered ? Qt.lighter(b.accent, 1.08) : b.accent))
              : Qt.rgba(b.accent.r, b.accent.g, b.accent.b, b.hovered ? 0.24 : 0.12)
         border.width: 1
         border.color: !b.enabled ? Qt.rgba(b.ink.r, b.ink.g, b.ink.b, 0.12)
@@ -52,6 +54,7 @@ Button {
         icon: b.icon
         text: b.text
         font: b.font
-        color: !b.enabled ? Qt.rgba(b.ink.r, b.ink.g, b.ink.b, 0.4) : (b.solid ? b.accentText : b.ink)
+        color: !b.enabled ? Qt.rgba(b.ink.r, b.ink.g, b.ink.b, 0.4) :
+                (b.solid ? b.accentText : b.ink)
     }
 }
