@@ -1,6 +1,7 @@
 import QtQuick
 import org.kde.kwin
 import "../../code/debug.js" as D
+import "../../code/constants.js" as C
 
 // KWin Manager Glide is a second package: a KWin effect that lets windows
 // glide and resize in the compositor. This part only asks KWin about it and
@@ -12,6 +13,10 @@ QtObject {
     required property SettingsStore settings
     readonly property string effectId: "kwinmanager_glide"
 
+    // the store page opened by "Install Glide" (KDE registers no program for
+    // kns:// links, so it is the web page); empty = no button
+    property string storeId: C.GLIDE_STORE_ID
+    readonly property string storeUrl: storeId ? "https://store.kde.org/p/" + storeId : ""
     property bool installed: false        // KWin knows the effect
     property bool loaded: false           // it runs right now
     property bool kdeMaximize: false      // KDE's own maximize effect runs
@@ -44,7 +49,7 @@ QtObject {
     function send(c, args) {
         try { c.arguments = args; c.call(); } catch (e) { D.error("glide", "KWin not asked", e); }
     }
-    // what runs right now (start, editor opened, every kwinrc look)
+    // what runs right now (start, and while the General page is shown)
     function refresh() {
         send(askSupported, [effectId]);
         send(askLoaded, [effectId]);

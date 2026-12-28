@@ -6,14 +6,14 @@
             }
         ],
         "Category": "Window Management",
-        "Description": "2 modes, 6 features: smart snapping and automatic tiling.",
+        "Description": "2 modes, 7 features: smart snapping and automatic tiling.",
         "EnabledByDefault": false,
         "Icon": "preferences-system-windows",
         "Id": "kwinmanager",
         "License": "GPL-3.0-or-later",
         "Name": "KWin Manager",
-        "Version": "2.5.0",
-        "Description[de]": "2 Modi, 6 Funktionen: smartes Einrasten und automatisches Anordnen.",
+        "Version": "2.6.0",
+        "Description[de]": "2 Modi, 7 Funktionen: smartes Einrasten und automatisches Anordnen.",
         "Website": "https://gitlab.com/seaqstudio/kwinmanager",
         "BugReportUrl": "https://gitlab.com/seaqstudio/kwinmanager/-/issues"
     },

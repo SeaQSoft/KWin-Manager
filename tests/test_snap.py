@@ -111,7 +111,7 @@ cursor(960, 150)
 wait(60)
 check("handle shown inside peek distance", prop("barState") == 1, prop("barState"))
 tl = sample(300)
-check("handle slid down to slide distance", abs(tl[-1][2] - (0 + 12)) < 2 or abs(tl[-1][2] - (32 + 12)) < 2, tl[-1])
+check("handle slid down to slide distance", abs(tl[-1][2] - (0 + 24)) < 2 or abs(tl[-1][2] - (32 + 24)) < 2, tl[-1])
 
 # reach trigger distance -> open after showDelay
 cursor(960, 40)
@@ -121,7 +121,7 @@ widths = [t[4] for t in tl]
 check("bar width animates (expands)", len(set(widths)) > 3, widths[:8])
 
 shown_y = get_bar().property("y")
-check("bar sits below the top panel + slide distance", abs(shown_y - (32 + 12)) < 1.5, shown_y)
+check("bar sits below the top panel + slide distance", abs(shown_y - (32 + 24)) < 1.5, shown_y)
 overlay.contentItem().grabToImage if False else None
 img = overlay.grabWindow() if hasattr(overlay, "grabWindow") else None
 if img: img.copy(560, 0, 800, 220).save(OUT + "/1_open.png")
@@ -200,7 +200,7 @@ def y_at(tl, frac, dur, start_state_from):
 profiles = {}
 for style, name in enumerate(["smooth", "quick", "bouncy", "dynamic", "soft", "linear"]):
     tin, tout = run_open(style)
-    hid, shown = -tin[0][2] if tin[0][2] < 0 else 0, 44
+    hid, shown = -tin[0][2] if tin[0][2] < 0 else 0, 56
     mid_in = y_at(tin, 0.35, 400, 0)
     mid_out = y_at(tout, 0.5, 300, 2)
     peak = max(t[2] for t in tin)
@@ -208,8 +208,8 @@ for style, name in enumerate(["smooth", "quick", "bouncy", "dynamic", "soft", "l
 print("curve profile (y at 35% of slide-in, y at 50% of slide-out, max y):")
 for k, v in profiles.items(): print("   ", k, v)
 check("curves give different motion", len(set(round(v[0] or 0) for v in profiles.values())) >= 4, profiles)
-check("bouncy curve overshoots", profiles["bouncy"][2] > 44.5, profiles["bouncy"])
-check("linear is not overshooting", profiles["linear"][2] <= 44.5, profiles["linear"])
+check("bouncy curve overshoots", profiles["bouncy"][2] > 56.5, profiles["bouncy"])
+check("linear is not overshooting", profiles["linear"][2] <= 56.5, profiles["linear"])
 
 # slide-in uses slideInDuration, slide-out uses slideOutDuration
 cfg("easingStyle", 5)

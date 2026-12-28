@@ -213,5 +213,20 @@ if pops:
     check("... what is typed searches", sf.property("text") == "corner" and len(SB.property("results").toVariant()) > 0, sf.property("text"))
     QTest.keyClick(pops[0], Qt.Key_Escape); wait(150)
     check("... Esc clears and closes", sf.property("text") == "" and not pops[0].isVisible())
+# "Install Glide" (General page): only with a store number and while Glide is missing
+pages.setProperty("currentIndex", names.index("general")); wait(300)
+gl = J.property("tiling").property("motion").toQObject()
+def shown(text):
+    return [c for c in root.findChildren(QQuickItem) if c.property("text") == text and
+            c.inherits("QQuickAbstractButton") and c.isVisible()]
+gl.setProperty("storeId", ""); wait(100)
+check("Install Glide: hidden without a store number", not shown("Install Glide"))
+gl.setProperty("storeId", "1234567"); wait(100)
+check("Install Glide: shown while Glide is missing", len(shown("Install Glide")) == 1)
+WSJ = eng.newQObject(eng.singletonInstance("org.kde.kwin", "Workspace"))
+known = eng.newObject(); known.setProperty("maximize", True); known.setProperty("kwinmanager_glide", True)
+WSJ.setProperty("effectsKnown", known); wait(2300)
+check("Glide installed while the page is open: seen, Enable Effect offered",
+      not shown("Install Glide") and len(shown("Enable Effect")) == 1)
 print("\n%d/%d checks passed" % (sum(results), len(results)))
 app.quit()

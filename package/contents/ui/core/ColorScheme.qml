@@ -17,14 +17,14 @@ QtObject {
                 (systemMode && C.luma(sysPal.window) < 0.5)
         readonly property color accent: settings.useSystemAccent ? sysPal.highlight :
                 settings.customAccent
-        readonly property color barBg: systemMode ? sysPal.window : (dark ? "#2b2b2b" : "#f9f9f9")
-        readonly property color barBorder: dark ? Qt.rgba(1, 1, 1, 0.10) : Qt.rgba(0, 0, 0, 0.10)
+        readonly property color barBg: systemMode ? sysPal.window : (dark ? "#2c2c2c" : "#f3f3f3")
+        readonly property color barBorder: dark ? Qt.rgba(1, 1, 1, 0.10) : Qt.rgba(0, 0, 0, 0.08)
         readonly property color text: systemMode ? sysPal.windowText :
                 (dark ? "#ffffff" : "#1a1a1a")
         readonly property color zone: systemMode ?
-                C.mix(sysPal.window, sysPal.windowText, dark ? 0.30 : 0.20)
-                                                 : (dark ? "#575757" : "#d0d0d0")
-        readonly property color zoneBorder: dark ? Qt.rgba(1, 1, 1, 0.12) : Qt.rgba(0, 0, 0, 0.10)
+                C.mix(sysPal.window, sysPal.windowText, dark ? 0.12 : 0.09)
+                                                 : (dark ? "#454545" : "#e0e0e0")
+        readonly property color zoneBorder: dark ? Qt.rgba(1, 1, 1, 0.34) : Qt.rgba(0, 0, 0, 0.34)
     }
 
     // Colors of the settings window. Always taken from the system,

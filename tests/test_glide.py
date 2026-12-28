@@ -47,6 +47,12 @@ check("Glide not installed: found as not installed, not running", g("installed")
 check("KDE's own maximize effect is seen running", g("kdeMaximize") is True)
 check("nothing is switched on by itself", not any("loadEffect" in l or "Plugins" in l for l in log()), log())
 
+# the store page behind "Install Glide"
+glide().setProperty("storeId", "")
+check("no store number: no page, no button", g("storeUrl") == "", g("storeUrl"))
+glide().setProperty("storeId", "1234567")
+check("store number: its page in the KDE Store", g("storeUrl") == "https://store.kde.org/p/1234567", g("storeUrl"))
+
 # installed, but off
 known = eng.newObject(); known.setProperty("maximize", True); known.setProperty("kwinmanager_glide", True)
 WS.setProperty("effectsKnown", known)

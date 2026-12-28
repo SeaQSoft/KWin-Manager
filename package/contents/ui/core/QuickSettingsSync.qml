@@ -134,7 +134,7 @@ Item {
     // yourself stay.
     function migrateTune() {
         const cfg = settings, v = cfg.tuneVersion;
-        if (v >= 4) return;
+        if (v >= 5) return;
         if (v < 1) {          // the magnet held too hard
             if (cfg.magnetDistance === 16) cfg.magnetDistance = 10;
             if (cfg.magnetResist === 48) cfg.magnetResist = 24;
@@ -146,7 +146,11 @@ Item {
         // update 4: KWin's own tiles (experimental) off once - KWin pulled windows
         // back into its tiles in mode 1. Anyone can switch it on again.
         if (v < 4) cfg.tileKwinTiles = false;
-        cfg.tuneVersion = 4;
+        if (v < 5) {          // the snap bar's new look: bigger layouts, further from the edge
+            if (cfg.thumbWidth === 72) cfg.thumbWidth = 96;
+            if (cfg.slideDistance === 12) cfg.slideDistance = 24;
+        }
+        cfg.tuneVersion = 5;
         cfg.save();
     }
     function writeQuickSoon() { quickWriteTimer.restart(); }

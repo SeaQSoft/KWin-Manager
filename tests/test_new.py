@@ -491,8 +491,14 @@ part_call("layouts", "saveLayouts"); wait(50)
 check("tiling: a removed own layout is gone at once", choices() == n0, (n0, choices()))
 # Q10.8: KWin's own tiles (experimental) are switched off once for everyone
 cfg("tuneVersion", 3); cfg("tileKwinTiles", True); qcall("migrateTune")
-check("update 4: KWin's own tiles off once, done flag set", cfg("tileKwinTiles") is False and cfg("tuneVersion") == 4,
+check("update 4: KWin's own tiles off once, done flag set", cfg("tileKwinTiles") is False and cfg("tuneVersion") == 5,
       (cfg("tileKwinTiles"), cfg("tuneVersion")))
+cfg("tuneVersion", 4); cfg("thumbWidth", 72); cfg("slideDistance", 12); qcall("migrateTune")
+check("update 5: old default sizes of the snap bar get the new ones",
+      cfg("thumbWidth") == 96 and cfg("slideDistance") == 24, (cfg("thumbWidth"), cfg("slideDistance")))
+cfg("tuneVersion", 4); cfg("thumbWidth", 104); cfg("slideDistance", 30); qcall("migrateTune")
+check("update 5: sizes the user set stay", cfg("thumbWidth") == 104 and cfg("slideDistance") == 30)
+cfg("thumbWidth", 96); cfg("slideDistance", 24)
 cfg("tileKwinTiles", True); qcall("migrateTune")
 check("update 4 only once: switched on again it stays on", cfg("tileKwinTiles") is True)
 cfg("tileKwinTiles", False)

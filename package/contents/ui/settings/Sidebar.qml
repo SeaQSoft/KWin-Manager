@@ -41,14 +41,22 @@ Rectangle {
 
     ColumnLayout {
         anchors.fill: parent
-        anchors.topMargin: 12
+        anchors.topMargin: 16
         spacing: 8
         RowLayout {
-            spacing: 10
-            Layout.leftMargin: 16
-            Image { source: "../../icons/kwinmanager.png"; sourceSize: Qt.size(26, 26) }
+            objectName: "brand"
+            spacing: 12
+            Layout.leftMargin: 14; Layout.rightMargin: 12
+            Layout.bottomMargin: 14            // room between the name and the search
+            Image {
+                source: "../../icons/kwinmanager.png"
+                sourceSize: Qt.size(88, 88)    // twice the size: sharp on scaled screens
+                Layout.preferredWidth: 44; Layout.preferredHeight: 44
+                smooth: true; mipmap: true
+            }
             Label { text: C.APP_NAME; font.bold: true; Layout.fillWidth: true
-                    font.pointSize: Qt.application.font.pointSize + 1 }
+                    elide: Text.ElideRight
+                    font.pointSize: Qt.application.font.pointSize + 4 }
         }
         TextField {
             id: find

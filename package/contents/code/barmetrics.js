@@ -3,12 +3,15 @@
 // itself (SnapBar.qml) and for finding the zone under the cursor
 // (SnapBarController.qml), so the controller never has to ask the view.
 
+// the thumbnails are a little taller than the screen: easier to hit
+var TALLER = 1.15;
+
 // o: { scale, thumbW, aspect, perRow, showName, count }
 function metrics(o) {
     const s = o.scale;
     const pad = Math.round(12 * s), gap = Math.round(12 * s);
     const tw = Math.max(24, Math.round(o.thumbW * s));
-    const th = Math.max(14, Math.round(tw * o.aspect));
+    const th = Math.max(14, Math.round(tw * o.aspect * TALLER));
     const cols = Math.max(1, o.perRow > 0 ? Math.min(o.perRow, o.count) : o.count);
     const rows = Math.max(1, Math.ceil(o.count / cols));
     const nameH = o.showName ? Math.round(24 * s) : 0;

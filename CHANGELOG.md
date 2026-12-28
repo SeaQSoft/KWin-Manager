@@ -2,6 +2,26 @@
 
 All notable changes to KWin Manager (formerly KSnapUnity). Dates are release dates.
 
+## 2.6.0 – 2026-12-28
+
+**New**
+- **Snap bar with a new look:** zones with a fine outline, round only at the outer corners of a layout, the zone under the cursor in plain accent color, a soft shadow. The layouts are a little bigger and the bar sits a bit further from the top edge
+- **New icon**, and a bigger header with more room in the sidebar of the settings editor
+- **Install Glide:** while KWin Manager Glide is missing, a button on the *General* page opens its page in the KDE Store
+
+**Changed**
+- New defaults for the snap bar: layout width 96 px (was 72), slide distance 24 px (was 12). Values you set yourself stay
+
+**Fixes**
+- The shadow of the snap bar no longer shows a hard line at its lower edge
+- The X on the cards of the Window Picker sits exactly in the middle of its circle, with every font
+- The *General* page notices at once when Glide gets installed or switched on while it is open
+- The links in the README lead to the right GitHub repository
+
+**Inside**
+- KWin Manager Glide is unchanged, only its version number follows
+- 615 automatic tests; the new text in 62 languages
+
 ## 2.5.0 – 2026-12-25 – KWin Manager
 
 **Update note:** KSnapUnity is now **KWin Manager** with the new script id `kwinmanager`. Install it like a new script: on its first start it takes over your settings, layouts and keys from KSnapUnity and switches the old script off. Log out and back in once.

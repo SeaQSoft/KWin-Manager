@@ -143,7 +143,8 @@ def ill_snapbar(p, r):
     rrect(p, bar, 7, QColor(255, 255, 255, 235))
     for i in range(4):
         z = QRectF(bar.x() + 8 + i * 33, bar.y() + 5, 28, 16)
-        rrect(p, z, 3, QColor(TINT["snapbar"]) if i == 1 else QColor("#c7ced6"))
+        rrect(p, z, 3, QColor(TINT["snapbar"]) if i == 1 else QColor("#e1e5ea"),
+              None if i == 1 else QPen(QColor("#98a1ab"), 1))
     zone(p, QRectF(s.x() + 6, s.y() + 42, s.width() * 0.6 - 9, s.height() - 48), "snapbar")
     window(p, QRectF(s.x() + s.width() * 0.34, s.y() + 46, s.width() * 0.38, s.height() * 0.4))
     cursor(p, s.x() + s.width() * 0.5, s.y() + 50)

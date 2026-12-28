@@ -160,6 +160,7 @@ check("bar: per row limits the columns", jj(BM, "metrics({scale: 1, thumbW: 72, 
 check("bar: no layouts still has one cell", jj(BM, "metrics({scale: 1, thumbW: 72, aspect: 0.5, perRow: 0, showName: false, count: 0})")["cols"] == 1)
 L2 = "[{zones: [{x: 0, y: 0, w: 0.5, h: 1}, {x: 0.5, y: 0, w: 0.5, h: 1}]}, {zones: [{x: 0, y: 0, w: 1, h: 1}]}]"
 m2 = "metrics({scale: 1, thumbW: 72, aspect: 0.5, perRow: 0, showName: false, count: 2})"
+check("bar: thumbnails a little taller than the screen", m["tw"] == 72 and m["th"] == 47, m)
 check("bar: left zone of the first layout", jj(BM, "hit(%s, %s, 12 + 10, 12 + 10)" % (m2, L2)) == {"layout": 0, "zone": 0})
 check("bar: right zone of the first layout", jj(BM, "hit(%s, %s, 12 + 60, 12 + 30)" % (m2, L2)) == {"layout": 0, "zone": 1})
 check("bar: second layout", jj(BM, "hit(%s, %s, 12 + 72 + 12 + 5, 15)" % (m2, L2)) == {"layout": 1, "zone": 0})

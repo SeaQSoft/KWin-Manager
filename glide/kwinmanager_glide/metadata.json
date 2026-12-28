@@ -12,7 +12,7 @@
         "Id": "kwinmanager_glide",
         "License": "GPL-3.0-or-later",
         "Name": "KWin Manager Glide",
-        "Version": "2.5.0",
+        "Version": "2.6.0",
         "Website": "https://gitlab.com/seaqstudio/kwinmanager"
     },
     "X-KDE-Ordering": 60,

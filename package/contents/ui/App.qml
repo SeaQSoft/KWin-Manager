@@ -17,7 +17,7 @@ Item {
     objectName: "kwinmanager"
 
     // set from metadata.json by tools/sync_version.py (build.sh) - change it there
-    readonly property string version: "2.5.0"
+    readonly property string version: "2.6.0"
     readonly property string author: "SeaQ"
 
     // ------------------------------------------------------------------ modes

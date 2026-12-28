@@ -53,20 +53,18 @@ Item {
     Behavior on height { NumberAnimation { duration: bar.animDuration;
             easing.type: bar.easingType } }
 
-    // Soft shadow built from a few transparent rings. A real blur would need
-    // an extra layer and costs more than it's worth for a short-lived popup.
+    // Soft shadow: filled shapes, each a little bigger than the one before and
+    // barely visible. They overlap without gaps, so no line shows at the edge.
     Repeater {
-        model: 7
+        model: 14
         Rectangle {
             required property int index
             anchors.fill: parent
-            anchors.margins: -(index + 1) * bar.s
-            anchors.topMargin: -(index + 1) * bar.s + bar.s
-            anchors.bottomMargin: -(index + 1) * bar.s - 2 * bar.s
-            radius: bg.radius + (index + 1) * bar.s
-            color: "transparent"
-            border.width: Math.max(1, bar.s)
-            border.color: Qt.rgba(0, 0, 0, 0.11 * (1 - index / 7))
+            anchors.margins: -index * bar.s
+            anchors.topMargin: (4 - index) * bar.s
+            anchors.bottomMargin: -(index + 4) * bar.s
+            radius: bg.radius + index * bar.s
+            color: Qt.rgba(0, 0, 0, 0.013 * bar.bgOpacity)
         }
     }
 
@@ -85,8 +83,8 @@ Item {
         width: Math.round(36 * bar.s)
         height: Math.max(3, Math.round(4 * bar.s))
         radius: height / 2
-        color: bar.cZone
-        opacity: bar.expanded ? 0 : 1
+        color: bar.cText
+        opacity: bar.expanded ? 0 : 0.45
         Behavior on opacity { NumberAnimation { duration: 120 } }
     }
 
@@ -123,29 +121,45 @@ Item {
                         Repeater {
                             model: thumb.modelData.zones
                             delegate: Rectangle {
+                                id: zone
                                 required property var modelData
                                 required property int index
                                 readonly property bool hot: thumb.layoutHot &&
                                         index === bar.hoverZone
-                                readonly property real g: Math.max(1, Math.round(1.5 * bar.s))
+                                // half the gap between two zones
+                                readonly property real g: Math.max(1, Math.round(2 * bar.s))
+                                readonly property bool atL: modelData.x < 0.001
+                                readonly property bool atT: modelData.y < 0.001
+                                readonly property bool atR: modelData.x + modelData.w > 0.999
+                                readonly property bool atB: modelData.y + modelData.h > 0.999
+                                // round only at the layout's own corners (needs Qt 6.7;
+                                // before that every corner is slightly round)
+                                readonly property real round: Math.round(5 * bar.s)
+                                Component.onCompleted: {
+                                    if (zone.topLeftRadius === undefined) return;
+                                    zone.topLeftRadius = Qt.binding(() => atL && atT ? round : 1);
+                                    zone.topRightRadius = Qt.binding(() => atR && atT ? round : 1);
+                                    zone.bottomLeftRadius = Qt.binding(() =>
+                                            atL && atB ? round : 1);
+                                    zone.bottomRightRadius = Qt.binding(() =>
+                                            atR && atB ? round : 1);
+                                }
                                 readonly property int x1: Math.round(modelData.x * thumb.width +
-                                        (modelData.x > 0.001 ? g : 0))
+                                        (atL ? 0 : g))
                                 readonly property int y1: Math.round(modelData.y * thumb.height +
-                                        (modelData.y > 0.001 ? g : 0))
+                                        (atT ? 0 : g))
                                 readonly property int x2: Math.round((modelData.x +
-                                        modelData.w) * thumb.width - (modelData.x +
-                                        modelData.w < 0.999 ? g : 0))
+                                        modelData.w) * thumb.width - (atR ? 0 : g))
                                 readonly property int y2: Math.round((modelData.y +
-                                        modelData.h) * thumb.height - (modelData.y +
-                                        modelData.h < 0.999 ? g : 0))
+                                        modelData.h) * thumb.height - (atB ? 0 : g))
                                 x: x1
                                 y: y1
                                 width: Math.max(2, x2 - x1)
                                 height: Math.max(2, y2 - y1)
-                                radius: Math.max(2, Math.round(3 * bar.s))
+                                radius: Math.max(1, Math.round(2 * bar.s))
                                 color: hot ? bar.cAccent : bar.cZone
-                                border.width: 1
-                                border.color: hot ? Qt.lighter(bar.cAccent, 1.25) : bar.cZoneBorder
+                                border.width: hot ? 0 : 1
+                                border.color: bar.cZoneBorder
                                 Behavior on color { ColorAnimation { duration: 90 } }
                             }
                         }

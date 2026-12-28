@@ -46,7 +46,17 @@ Item {
             anchors.right: parent.right; anchors.top: parent.top; anchors.margins: 6
             width: 24; height: 24; radius: 12
             color: xArea.containsMouse ? "#e0443e" : Qt.rgba(0, 0, 0, 0.5)
-            Label { anchors.centerIn: parent; text: "✕"; color: "white" }
+            // drawn, not a letter: a letter sits higher or lower with every font
+            Repeater {
+                model: [45, -45]
+                Rectangle {
+                    required property int modelData
+                    objectName: "closeStroke"
+                    x: 6; y: 11; width: 12; height: 2; radius: 1
+                    rotation: modelData; antialiasing: true
+                    color: "white"
+                }
+            }
             MouseArea {
                 id: xArea
                 anchors.fill: parent; hoverEnabled: true

@@ -9,6 +9,10 @@ var OSD_TITLE = APP_NAME + " OSD";
 var ASK_TITLE = APP_NAME + " Ask";
 var OWN_TITLES = [OVERLAY_TITLE, OSD_TITLE, ASK_TITLE];
 
+// KDE Store number of KWin Manager Glide (store.kde.org/p/<number>).
+// Empty: the "Install Glide" button on the General page stays hidden.
+var GLIDE_STORE_ID = "2385323";
+
 // swapping windows
 var SWAP_MIN_MOVE = 40;          // px the cursor has to travel before a drop can swap
 var SWAP_STACKED_SHARE = 0.8;    // covered more than this at the start: stacked, no swap

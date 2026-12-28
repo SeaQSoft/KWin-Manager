@@ -8,6 +8,12 @@ import "../../code/ease.js" as Ease
 // Needs `win` (the SettingsPage) in its context.
 SettingsScroll {
     id: page
+    // Glide can be installed or switched on elsewhere while this page is open
+    Timer {
+        interval: 2000; repeat: true; triggeredOnStart: true
+        running: page.visible && page.Window.visibility !== Window.Hidden
+        onTriggered: win.vm.glide.refresh()
+    }
     PageTitle {
         page: "general"
         title: I.tr("General")
@@ -69,6 +75,8 @@ SettingsScroll {
     NoticeCard {
         visible: win.cfg.tileAnimate && !win.vm.glide.installed
         text: I.tr("KWin Manager Glide is not installed. Windows still glide in automatic tiling and swapping, but not when they snap.")
+        action: win.vm.glide.storeUrl ? I.tr("Install Glide") : ""
+        onTriggered: Qt.openUrlExternally(win.vm.glide.storeUrl)
     }
     NoticeCard {
         visible: win.cfg.tileAnimate && win.vm.glide.installed && !win.vm.glide.loaded

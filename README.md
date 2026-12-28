@@ -7,7 +7,7 @@
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)](LICENSE)
 ![KDE Plasma 6](https://img.shields.io/badge/KDE%20Plasma-6-1d99f3?logo=kde&logoColor=white)
 ![Wayland & X11](https://img.shields.io/badge/Wayland%20%26%20X11-supported-2e9e5b)
-![Version](https://img.shields.io/badge/version-2.5.0-informational)
+![Version](https://img.shields.io/badge/version-2.6.0-informational)
 
 </div>
 
@@ -44,15 +44,15 @@ Every feature can be switched on and off on its own. Each settings page has a li
 **From the KDE Store** – *System Settings* → *Window Management* → *KWin Scripts* →
 **Get New…** → search for **KWin Manager** → **Install**. Tick it and click **Apply**.
 
-**From a file** – download `kwinmanager-2.5.0.kwinscript` from the
-[Releases](https://github.com/SeaQSoft/kwinmanager/releases) page, then *KWin Scripts* →
+**From a file** – download `kwinmanager-2.6.0.kwinscript` from the
+[Releases](https://github.com/SeaQSoft/KWin-Manager/releases) page, then *KWin Scripts* →
 **Install from File…**. Tick **KWin Manager** and click **Apply**.
 
 **From the terminal**
 
 ```bash
-kpackagetool6 --type KWin/Script --install kwinmanager-2.5.0.kwinscript   # first time
-kpackagetool6 --type KWin/Script --upgrade kwinmanager-2.5.0.kwinscript   # update
+kpackagetool6 --type KWin/Script --install kwinmanager-2.6.0.kwinscript   # first time
+kpackagetool6 --type KWin/Script --upgrade kwinmanager-2.6.0.kwinscript   # update
 ```
 
 Then tick **KWin Manager** in *KWin Scripts* and click **Apply**.
@@ -68,8 +68,14 @@ KSnapUnity off. You can remove KSnapUnity afterwards.
 A small KWin effect that lets windows glide and resize smoothly when they snap, swap or
 tile. Without it, tiling and swapping still glide; snapping jumps.
 
+**From the KDE Store** – *System Settings* → *Desktop Effects* → **Get New…** → search for
+**KWin Manager Glide** → **Install**. The button **Install Glide** in the settings editor
+(*General* → *Motion*) opens its [store page](https://store.kde.org/p/2385323).
+
+**From the terminal**
+
 ```bash
-kpackagetool6 --type KWin/Effect --install kwinmanager-glide-2.5.0.tar.gz
+kpackagetool6 --type KWin/Effect --install kwinmanager-glide-2.6.0.tar.gz
 ```
 
 Then open the settings editor → *General* → *Motion* and click **Enable Effect**.
@@ -125,8 +131,8 @@ python3 i18n/build.py     # regenerates the language files of the package
 ## Building from source
 
 ```bash
-git clone https://github.com/SeaQSoft/kwinmanager.git
-cd kwinmanager
+git clone https://github.com/SeaQSoft/KWin-Manager.git
+cd KWin-Manager
 bash build.sh             # → dist/kwinmanager-<version>.kwinscript and the Glide package
 bash install.sh           # install or update on this computer
 bash tests/run.sh         # tests and code checks (needs PySide6)
@@ -134,7 +140,7 @@ bash tests/run.sh         # tests and code checks (needs PySide6)
 
 ## Reporting bugs
 
-Open an [issue](https://github.com/SeaQSoft/kwinmanager/issues) and add the log:
+Open an [issue](https://github.com/SeaQSoft/KWin-Manager/issues) and add the log:
 
 ```bash
 journalctl --user -b | grep "KWin Manager" | tail -n 30

@@ -121,7 +121,7 @@ cfg("snapEnabled",True);cfg("edgeEnabled",False);cfg("twoStage",False); cfg("sho
 bar=J.property("bar"); mt=bar.property("metrics").toVariant(); 
 for p in path((700,318),(960,95),8): sim.move(A,*p,pause=16)
 x=int(960-mt["fullW"]/2+mt["pad"]+10)
-sim.cursor(960,50);sim.move(A,960,50,pause=40); st=bar.property("barState").toNumber(); sh=bar.property("drawnShift").toNumber(); sim.move(A,x,int(62+sh),pause=60); hov=bar.property("hoverZone").toNumber(); sim.release(A,400); say("9 drop on a zone where the sliding bar is drawn does nothing",st==2 and G(A)[2]==800,(st,sh,hov,G(A)))
+sim.cursor(960,50);sim.move(A,960,50,pause=40); st=bar.property("barState").toNumber(); sh=bar.property("drawnShift").toNumber(); sim.move(A,x,int(74+sh),pause=60); hov=bar.property("hoverZone").toNumber(); sim.release(A,400); say("9 drop on a zone where the sliding bar is drawn does nothing",st==2 and G(A)[2]==800,(st,sh,hov,G(A)))
 cfg("snapEnabled",False);cfg("edgeEnabled",True)
 # 10 maximize in tiling
 cfg("tileEnabled",True); cfg("tileMode",True); cfg("tileAnimate",False); reset(); C.setProperty("minimized",True); wait(400); A.setProperty("maximized",True); sim.set_geo(A,0,32,1920,1048)

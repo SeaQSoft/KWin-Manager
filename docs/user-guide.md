@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](user-guide.de.md)
 
-Version 2.5.0. This guide explains every feature and setting of KWin Manager.
+Version 2.6.0. This guide explains every feature and setting of KWin Manager.
 For installation see the [README](../README.md#installation).
 
 - [Opening the settings](#opening-the-settings)
@@ -240,7 +240,8 @@ commas. By default `krunner,yakuake`.
 
 **KWin Manager Glide** is a separate effect package (see the
 [README](../README.md#optional-kwin-manager-glide)). This page shows whether it is installed
-and switched on. **Enable Effect** switches it on. If Plasma's own maximize effect jumps,
+and switched on. While it is missing, **Install Glide** opens its page in the KDE Store.
+**Enable Effect** switches it on. If Plasma's own maximize effect jumps,
 **Let Glide animate maximizing** hands maximizing over to Glide. Nothing changes until you
 click one of these buttons.
 
