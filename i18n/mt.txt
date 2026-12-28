@@ -536,3 +536,4 @@ Kurva
 Apps esklużi
 Mingħajr animazzjoni
 Klassijiet tat-twieqi li KWin Manager Glide ma jmissx, separati b'virgoli.
+Installa Glide

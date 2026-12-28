@@ -536,3 +536,4 @@ Kurve
 Ausgenommene Programme
 Nicht animiert
 Fensterklassen, die KWin Manager Glide in Ruhe lässt, durch Kommas getrennt.
+Glide installieren

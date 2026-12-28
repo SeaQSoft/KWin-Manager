@@ -536,3 +536,4 @@ Kreivė
 Neįtrauktos programos
 Be animacijos
 Langų klasės, kurių KWin Manager Glide neliečia, atskirtos kableliais.
+Įdiegti Glide

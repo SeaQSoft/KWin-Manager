@@ -536,3 +536,4 @@ Curbă
 Aplicații excluse
 Fără animație
 Clase de ferestre pe care KWin Manager Glide nu le animă, separate prin virgulă.
+Instalează Glide

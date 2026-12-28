@@ -536,3 +536,4 @@ Käyrä
 Pois jätetyt sovellukset
 Ei animointia
 Ikkunaluokat, joihin KWin Manager Glide ei koske, pilkuilla erotettuina.
+Asenna Glide

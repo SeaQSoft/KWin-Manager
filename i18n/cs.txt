@@ -536,3 +536,4 @@ Křivka
 Vynechané aplikace
 Bez animace
 Třídy oken, které KWin Manager Glide nechá být, oddělené čárkami.
+Nainstalovat Glide

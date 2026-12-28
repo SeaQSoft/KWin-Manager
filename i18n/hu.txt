@@ -536,3 +536,4 @@ Görbe
 Kihagyott alkalmazások
 Nincs animáció
 Ablakosztályok, amelyeket a KWin Manager Glide békén hagy, vesszővel elválasztva.
+Glide telepítése

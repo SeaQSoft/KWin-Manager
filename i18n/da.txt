@@ -536,3 +536,4 @@ Kurve
 Udeladte programmer
 Ikke animeret
 Vinduesklasser, som KWin Manager Glide lader være, adskilt med kommaer.
+Installer Glide

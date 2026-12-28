@@ -536,3 +536,4 @@ Ferill
 Undanskilin forrit
 Engin hreyfing
 Gluggaflokkar sem KWin Manager Glide lætur í friði, aðskildir með kommum.
+Setja upp Glide

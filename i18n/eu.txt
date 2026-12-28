@@ -536,3 +536,4 @@ Kurba
 Kanpoan utzitako aplikazioak
 Animaziorik gabe
 KWin Manager Glide-k ukitzen ez dituen leiho-klaseak, komaz bereizita.
+Instalatu Glide

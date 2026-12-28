@@ -536,3 +536,4 @@ Kurva
 Aplikasi yang dikecualikan
 Tanpa animasi
 Kelas jendela yang dibiarkan oleh KWin Manager Glide, dipisahkan koma.
+Pasang Glide

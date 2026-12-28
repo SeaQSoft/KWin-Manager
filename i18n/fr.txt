@@ -536,3 +536,4 @@ Courbe
 Applications exclues
 Sans animation
 Classes de fenêtres que KWin Manager Glide n'anime pas, séparées par des virgules.
+Installer Glide

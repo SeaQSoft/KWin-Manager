@@ -536,3 +536,4 @@ Cromlin
 Apiau a adawyd allan
 Heb animeiddio
 Dosbarthiadau ffenestr nad yw KWin Manager Glide yn eu symud, wedi'u gwahanu â choma.
+Gosod Glide

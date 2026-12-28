@@ -536,3 +536,4 @@ Curve
 Uitgesloten programma's
 Niet geanimeerd
 Vensterklassen die KWin Manager Glide met rust laat, gescheiden door komma's.
+Glide installeren

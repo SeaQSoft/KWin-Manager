@@ -536,3 +536,4 @@ Kõver
 Välja jäetud rakendused
 Animeerimata
 Akende klassid, mida KWin Manager Glide ei liiguta, komadega eraldatud.
+Paigalda Glide

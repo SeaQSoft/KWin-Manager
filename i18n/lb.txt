@@ -536,3 +536,4 @@ Kurv
 Ausgeholl Programmer
 Net animéiert
 Fënsterklassen, déi KWin Manager Glide a Rou léisst, mat Kommaen getrennt.
+Glide installéieren

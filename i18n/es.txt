@@ -536,3 +536,4 @@ Curva
 Aplicaciones excluidas
 Sin animación
 Clases de ventana que KWin Manager Glide no anima, separadas por comas.
+Instalar Glide

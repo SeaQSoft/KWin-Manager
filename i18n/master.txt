@@ -536,3 +536,4 @@ Curve
 Apps left out
 Not animated
 Window classes KWin Manager Glide leaves alone, separated by commas.
+Install Glide

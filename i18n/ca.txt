@@ -536,3 +536,4 @@ Corba
 Aplicacions excloses
 Sense animació
 Classes de finestra que KWin Manager Glide no anima, separades per comes.
+Instal·la Glide

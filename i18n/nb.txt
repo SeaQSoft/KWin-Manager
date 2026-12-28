@@ -536,3 +536,4 @@ Kurve
 Utelatte programmer
 Ikke animert
 Vindusklasser som KWin Manager Glide lar være, skilt med komma.
+Installer Glide

@@ -536,3 +536,4 @@ Krzywa
 Pominięte aplikacje
 Bez animacji
 Klasy okien, których KWin Manager Glide nie animuje, oddzielone przecinkami.
+Zainstaluj Glide

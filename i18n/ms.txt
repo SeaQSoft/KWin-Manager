@@ -536,3 +536,4 @@ Lengkung
 Aplikasi dikecualikan
 Tanpa animasi
 Kelas tetingkap yang dibiarkan oleh KWin Manager Glide, dipisahkan dengan koma.
+Pasang Glide

@@ -536,3 +536,4 @@ Phía
 Ứng dụng loại trừ
 Không có hiệu ứng
 Các lớp cửa sổ mà KWin Manager Glide bỏ qua, phân cách bằng dấu phẩy.
+Cài đặt Glide

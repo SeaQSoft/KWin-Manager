@@ -536,3 +536,4 @@ Krivka
 Vynechané aplikácie
 Bez animácie
 Triedy okien, ktoré KWin Manager Glide nechá tak, oddelené čiarkami.
+Nainštalovať Glide

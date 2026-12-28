@@ -536,3 +536,4 @@ Curva
 Aplicacións excluídas
 Sen animación
 Clases de xanela que KWin Manager Glide non anima, separadas por comas.
+Instalar Glide

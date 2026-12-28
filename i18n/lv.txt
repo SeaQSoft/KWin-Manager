@@ -536,3 +536,4 @@ Līkne
 Izslēgtās lietotnes
 Bez animācijas
 Logu klases, kuras KWin Manager Glide neaiztiek, atdalītas ar komatiem.
+Instalēt Glide

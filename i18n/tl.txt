@@ -536,3 +536,4 @@ Kurba
 Mga app na hindi kasama
 Walang animation
 Mga klase ng window na hindi ginagalaw ng KWin Manager Glide, hinihiwalay ng kuwit.
+I-install ang Glide

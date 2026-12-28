@@ -536,3 +536,4 @@ Krivulja
 Izpuščeni programi
 Brez animacije
 Razredi oken, ki se jih KWin Manager Glide ne dotakne, ločeni z vejicami.
+Namesti Glide

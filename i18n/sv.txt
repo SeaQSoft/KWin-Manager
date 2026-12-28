@@ -536,3 +536,4 @@ Kurva
 Undantagna program
 Inte animerad
 Fönsterklasser som KWin Manager Glide låter vara, åtskilda med kommatecken.
+Installera Glide

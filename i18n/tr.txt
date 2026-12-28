@@ -536,3 +536,4 @@ Eğri
 Hariç tutulan uygulamalar
 Animasyonsuz
 KWin Manager Glide'ın dokunmadığı pencere sınıfları, virgülle ayrılmış.
+Glide'ı yükle

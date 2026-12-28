@@ -536,3 +536,4 @@ Kriva
 Izostavljeni programi
 Bez animacije
 Klase prozora koje KWin Manager Glide ne dira, odvojene zarezima.
+Instaliraj Glide
